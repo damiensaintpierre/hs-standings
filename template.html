@@ -35,7 +35,7 @@ h1{margin:6px 0 4px;font-size:30px;line-height:1.15;letter-spacing:-.01em}
 .tn{font-weight:700;font-size:16px}
 .tc,.tr{text-align:right;font-variant-numeric:tabular-nums}
 .tc{color:var(--muted);font-size:14px}.tr{font-weight:800;font-size:17px}
-.chev{display:block;width:24px;height:24px;min-width:24px;min-height:24px;justify-self:end;color:var(--navy);transition:transform .15s;flex:none}
+.chev{display:block;width:20px;height:20px;min-width:20px;min-height:20px;flex:none;justify-self:end;align-self:center;color:var(--navy);overflow:visible;transform-box:view-box;transform-origin:center;transition:transform .15s}
 .team[data-open=true] .chev{transform:rotate(180deg)}
 .sched-box{display:none;background:var(--paper);border-top:1px solid var(--line);padding:6px 14px 12px}
 .team[data-open=true] .sched-box{display:block}
@@ -114,7 +114,7 @@ function sched(t){var h='<div class="row hd"><span>Date</span><span>Opponent</sp
  t.g.forEach(function(g){var tag=g[8]==="D"?'<span class="tag D">District</span>':g[8]==="T"?'<span class="tag T" title="'+esc(g[9])+'">Tournament</span>':'<span class="tag"></span>';
   h+='<div class="row'+(isVoid(g)?" void":"")+'"><span class="d">'+fd(g[0])+'</span><span class="o">'+(g[4]==="A"?"at ":"")+esc(g[2])+(g[3]?" ("+g[3]+")":"")+'</span><span class="res '+resClass(g)+'"'+(g[5]==="P"?' title="LHSAA result code P"':'')+">"+resCell(g)+"</span>"+tag+"</div>"});
  return h}
-var CH='<svg class="chev" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M7.4 9.2a1 1 0 0 1 1.4 0L12 12.4l3.2-3.2a1 1 0 1 1 1.4 1.4l-3.9 3.9a1 1 0 0 1-1.4 0L7.4 10.6a1 1 0 0 1 0-1.4z"/></svg>';
+var CH='<svg class="chev" width="20" height="20" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M2.75 5.25 10 15.25 17.25 5.25" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>';
 function build(g){var el=$("#p-"+g),list=D.data[g],h='<div class="scroller"><div class="colhead"><span>Team</span><span>Dist/Class</span><span>W-L</span><span></span></div>';
  PAR.forEach(function(p){var ts=list.filter(function(t){return t.p===p}).sort(function(a,b){return a.n<b.n?-1:1});if(!ts.length)return;
   h+='<div class="parish" data-p="'+esc(p)+'"><span>'+esc(p)+' Parish</span><i>'+ts.length+' teams</i></div>';

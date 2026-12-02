@@ -1,13 +1,11 @@
 name: Refresh standings
 
-# 12:00 UTC is 6:00 AM America/Chicago during standard time (CST, UTC−6).
-# That covers the basketball season through the second Sunday in March.
-# After daylight time begins, this same cron is 7:00 AM CDT.
-# GitHub may start a scheduled job a few minutes after the hour.
-# Monday–Saturday. Sunday is omitted.
+# 18:00 UTC Friday is 12:00 PM America/Chicago during standard time (CST, UTC-6).
+# During daylight time (CDT) it runs at 1 PM CT.
+# GitHub may start a scheduled job a few minutes late.
 on:
   schedule:
-    - cron: "0 12 * * 1-6"
+    - cron: "0 18 * * 5"
   workflow_dispatch:
 
 permissions:

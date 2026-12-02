@@ -13,7 +13,7 @@ girls list. Those requests are spaced about 0.7s apart.
 Opponents outside that set get a record only when the schedule name matches
 one LHSAA school list entry exactly, for the same gender. Each school id is
 fetched once per run, with a shorter pause, and the extra fetches stop at a
-cap so the daily job stays well inside the workflow limit. Out-of-state and
+cap so the weekly job stays well inside the workflow limit. Out-of-state and
 unmatched names are left blank.
 
 Safety: a team whose fetch fails, whose schedule comes back empty, or whose

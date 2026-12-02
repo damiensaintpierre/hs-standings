@@ -13,6 +13,8 @@ import sys
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
+import scrape
+
 ROOT = Path(__file__).resolve().parent
 PARISHES = ["Lafourche", "Terrebonne", "St. Mary", "St. Charles"]
 GIRLS_NOT_LISTED = {"V.B. Glencoe Charter"}
@@ -33,6 +35,58 @@ def format_stamp(now):
         now.minute,
         now.strftime("%p"),
     )
+
+
+def opponent_label(raw, gender, name):
+    """'2-2' when LHSAA produced a record, otherwise blank. Never a guess."""
+    if scrape.opponent_kind(name) == "out_of_state":
+        return ""
+    info = ((raw.get("opponent_records") or {}).get(gender) or {}).get(name)
+    if not isinstance(info, dict):
+        return ""
+    wins, losses = info.get("w"), info.get("l")
+    if not isinstance(wins, int) or not isinstance(losses, int):
+        return ""
+    return "%d-%d" % (wins, losses)
+
+
+def opponent_report(raw):
+    matched = {"boys": [], "girls": []}
+    unmatched = {"boys": [], "girls": []}
+    out_of_state = {"boys": [], "girls": []}
+    for gender in ("boys", "girls"):
+        seen = []
+        known = set()
+        for entry in (raw.get(gender) or {}).values():
+            for game in entry.get("games") or []:
+                name = game.get("opponent") or ""
+                if not name or name in known:
+                    continue
+                known.add(name)
+                seen.append(name)
+        for name in seen:
+            if scrape.opponent_kind(name) == "out_of_state":
+                out_of_state[gender].append(name)
+            elif opponent_label(raw, gender, name):
+                matched[gender].append(name)
+            else:
+                unmatched[gender].append(name)
+    return matched, unmatched, out_of_state
+
+
+def log_opponents(raw):
+    matched, unmatched, out_of_state = opponent_report(raw)
+    for gender in ("boys", "girls"):
+        print(
+            "%s opponents: %d matched, %d unmatched, %d out of state with no record"
+            % (gender, len(matched[gender]), len(unmatched[gender]), len(out_of_state[gender])),
+            flush=True,
+        )
+        for name in unmatched[gender]:
+            print("unmatched %s %s" % (gender, name), flush=True)
+        for name in out_of_state[gender]:
+            print("out of state %s %s" % (gender, name), flush=True)
+    return matched, unmatched, out_of_state
 
 
 def transform(raw, teams):
@@ -59,6 +113,7 @@ def transform(raw, teams):
                         1 if game["ot"] == "Yes" else 0,
                         game["flag"] or "",
                         game["tournament"] or "",
+                        opponent_label(raw, gender, game["opponent"]),
                     ]
                 )
             rec = scraped["record"]
@@ -131,6 +186,7 @@ def main():
     raw = json.loads(raw_path.read_text())
     teams = json.loads((ROOT / "teams.json").read_text())
     page = transform(raw, teams)
+    log_opponents(raw)
     errors = validate(raw, teams, page)
     html = render(page, (ROOT / "template.html").read_text())
     if "noindex" not in html:

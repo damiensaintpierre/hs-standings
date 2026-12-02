@@ -242,9 +242,72 @@ class BuildTests(unittest.TestCase):
                     "record": {"w": row["w"], "l": row["l"], "other_results": 0},
                 }
         page = build_html.transform(raw, teams)
+        for gender in ("boys", "girls"):
+            for row in page["data"][gender]:
+                for game in row["g"]:
+                    self.assertEqual(game[10], "")
+                    del game[10]
         self.assertEqual(page["data"], approved["data"])
         self.assertEqual(page["meta"]["updated"], approved["meta"]["updated"])
         self.assertEqual(build_html.validate(raw, teams, page), [])
+
+
+class OpponentTests(unittest.TestCase):
+    def test_exact_name_only(self):
+        unique = {"Thibodaux": "10", "St. James": "11", "Brusly": "12"}
+        ambiguous = {"St. James"}
+        self.assertEqual(scrape.lookup_opponent_id("Thibodaux", unique, set()), "10")
+        self.assertIsNone(scrape.lookup_opponent_id("thibodaux", unique, set()))
+        self.assertIsNone(scrape.lookup_opponent_id("Thibodaux High", unique, set()))
+        self.assertIsNone(scrape.lookup_opponent_id("St. James", unique, ambiguous))
+        self.assertIsNone(scrape.lookup_opponent_id("Harrison Central - MS - MHSAA", unique, set()))
+        self.assertEqual(scrape.opponent_kind("Catholic - N.I."), "in_state")
+        self.assertEqual(scrape.unique_directory([("1", "Brusly"), ("2", "Brusly"), ("3", "Jesuit")])[0], {"Jesuit": "3"})
+
+    def test_record_is_attached_and_not_guessed(self):
+        teams = [{"lhsaa_name": "Central Lafourche", "parish": "Lafourche"}]
+        raw = {
+            "scraped_at": "2026-12-01T21:44:00-06:00",
+            "season": "2026-27",
+            "boys": {
+                "Central Lafourche": {
+                    "class_district": "7-5A",
+                    "record": {"w": 1, "l": 0},
+                    "games": [
+                        {"date": "2026-11-24", "time": "7:00 PM", "opponent": "Thibodaux", "ha": "A", "result": "W", "score": "60-50", "ot": "No", "flag": None, "tournament": None},
+                        {"date": "2026-11-25", "time": "2:00 PM", "opponent": "Harrison Central - MS - MHSAA", "ha": "A", "result": None, "score": None, "ot": "No", "flag": "T", "tournament": "Event"},
+                        {"date": "2026-11-26", "time": "7:00 PM", "opponent": "Not A School", "ha": "H", "result": None, "score": None, "ot": "No", "flag": None, "tournament": None},
+                    ],
+                }
+            },
+            "girls": {},
+            "opponent_records": {"boys": {"Thibodaux": {"w": 2, "l": 2}}, "girls": {}},
+        }
+        page = build_html.transform(raw, teams)
+        games = page["data"]["boys"][0]["g"]
+        self.assertEqual(games[0][2], "Thibodaux")
+        self.assertEqual(games[0][10], "2-2")
+        self.assertEqual(games[1][2], "Harrison Central")
+        self.assertEqual(games[1][3], "MS")
+        self.assertEqual(games[1][10], "")
+        self.assertEqual(games[2][10], "")
+        matched, unmatched, out_of_state = build_html.opponent_report(raw)
+        self.assertEqual(matched["boys"], ["Thibodaux"])
+        self.assertEqual(unmatched["boys"], ["Not A School"])
+        self.assertEqual(out_of_state["boys"], ["Harrison Central - MS - MHSAA"])
+
+    def test_bad_opponent_fetch_keeps_previous_count(self):
+        previous = {"w": 5, "l": 1, "school_id": "9"}
+        chosen, note = scrape.accept_opponent_record({"error": "timed out"}, previous)
+        self.assertEqual(chosen["w"], 5)
+        self.assertIn("kept previous", note)
+        kept = {"w": 1, "l": 0, "school_id": "9"}
+        dropped, note = scrape.accept_opponent_record(
+            {"class_district": "8-4A", "games": [], "record": {"w": 0, "l": 0}, "school_id": "9"},
+            kept,
+        )
+        self.assertEqual(dropped, kept)
+        self.assertIn("empty", note)
 
 
 class PageSourceTests(unittest.TestCase):
@@ -257,6 +320,8 @@ class PageSourceTests(unittest.TestCase):
         self.assertIn('America/Chicago', script)
         self.assertIn('name="robots" content="noindex,nofollow"', template)
         self.assertIn("V.B. Glencoe Charter", template)
+        self.assertIn('.orec{color:var(--muted)', template)
+        self.assertIn("min-width:0", template)
         robots = (ROOT / "robots.txt").read_text()
         self.assertIn("Disallow: /", robots)
 

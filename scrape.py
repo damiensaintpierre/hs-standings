@@ -6,9 +6,15 @@ POST https://www.lhsaaonline.org/pr/bbpr/admin/ReportSchedule.asp?p=1&bb=1
 id from that gender's search dropdown (boys and girls ids differ). GET of the
 report URL does not return the schedule.
 
-About 45 requests: two dropdown pages plus one POST per team that LHSAA lists
-(22 boys, 21 girls). V.B. Glencoe Charter is not on the girls list. Requests
-are spaced about 0.7s apart.
+About 45 requests cover the tracked schools: two dropdown pages plus one POST
+per team LHSAA lists (22 boys, 21 girls). V.B. Glencoe Charter is not on the
+girls list. Those requests are spaced about 0.7s apart.
+
+Opponents outside that set get a record only when the schedule name matches
+one LHSAA school list entry exactly, for the same gender. Each school id is
+fetched once per run, with a shorter pause, and the extra fetches stop at a
+cap so the daily job stays well inside the workflow limit. Out-of-state and
+unmatched names are left blank.
 
 Safety: a team whose fetch fails, whose schedule comes back empty, or whose
 counted record (W+L) or game count drops by 3 or more keeps its previous
@@ -40,8 +46,12 @@ SEASON_YEAR = 1  # LHSAA yr=1 == 2026-27. Bump with SEASON_LABEL next season.
 SEASON_LABEL = "2026-27"
 MIN_DROPDOWN = 100
 PAUSE_SECONDS = 0.7
+OPPONENT_PAUSE = 0.5
+OPPONENT_CAP = 320
 SHARP_DROP = 3
 ROOT = os.path.dirname(os.path.abspath(__file__))
+DIRECTORY_PATH = os.path.join(ROOT, "lhsaa_directory.json")
+OUT_OF_STATE_RE = re.compile(r"^(.*?) - ([A-Z]{2}) - \S+$")
 
 
 def http(url, data=None):
@@ -64,19 +74,111 @@ def clean(x):
     return html.unescape(text).replace("\xa0", " ").strip()
 
 
-def school_ids(gender):
+def load_school_list(gender):
+    """Return [(school id, exact LHSAA name), ...] from that gender's dropdown."""
     page = http(BASE + GENDER[gender][1])
     start = page.find('<select size="1" name="n">')
     end = page.find("</select>", start)
     if start < 0 or end < 0:
         raise ValueError("school dropdown missing from the %s search page" % gender)
-    found = {
-        html.unescape(name): sid
+    options = [
+        (sid, html.unescape(name))
         for sid, name in re.findall(r"<option value='(\d+)'>([^<]*)", page[start:end])
-    }
-    if len(found) < MIN_DROPDOWN:
-        raise ValueError("school dropdown for %s looks wrong (%d names)" % (gender, len(found)))
-    return found
+    ]
+    if len(options) < MIN_DROPDOWN:
+        raise ValueError("school dropdown for %s looks wrong (%d names)" % (gender, len(options)))
+    return options
+
+
+def unique_directory(options):
+    """Map a name to one id. A repeated name is ambiguous and is not used."""
+    counts = {}
+    first = {}
+    for sid, name in options:
+        counts[name] = counts.get(name, 0) + 1
+        first.setdefault(name, sid)
+    unique = {name: sid for name, sid in first.items() if counts[name] == 1}
+    ambiguous = {name for name, count in counts.items() if count > 1}
+    return unique, ambiguous
+
+
+def school_ids(gender):
+    unique, _ambiguous = unique_directory(load_school_list(gender))
+    return unique
+
+
+def opponent_kind(name):
+    """Out-of-state schools are named like 'Harrison Central - MS - MHSAA'."""
+    match = OUT_OF_STATE_RE.match(name or "")
+    if match and match.group(2) != "LA":
+        return "out_of_state"
+    return "in_state"
+
+
+def lookup_opponent_id(name, unique, ambiguous):
+    """Exact LHSAA list name only. No case folding and no partial matches."""
+    if opponent_kind(name) != "in_state":
+        return None
+    if not unique or name in ambiguous or name not in unique:
+        return None
+    return unique[name]
+
+
+def directory_from_file(path):
+    """Read lhsaa_directory.json into per-gender unique and ambiguous maps."""
+    if not os.path.exists(path):
+        return {}, {}
+    with open(path) as handle:
+        data = json.load(handle)
+    unique, ambiguous = {}, {}
+    for gender in ("boys", "girls"):
+        options = [(str(row["id"]), row["name"]) for row in data.get(gender) or [] if row.get("name") and row.get("id")]
+        unique[gender], ambiguous[gender] = unique_directory(options)
+    return unique, ambiguous
+
+
+def write_directory(path, lists):
+    payload = {"source": "LHSAA school list (exact names, by gender)", "boys": [], "girls": []}
+    for gender, options in lists.items():
+        payload[gender] = [{"id": sid, "name": name} for sid, name in options]
+    atomic_write(path, payload)
+
+
+def opponent_names(entries):
+    names = []
+    seen = set()
+    for entry in entries.values():
+        for game in entry.get("games") or []:
+            name = game.get("opponent") or ""
+            if name and name not in seen:
+                seen.add(name)
+                names.append(name)
+    return names
+
+
+def stored_record(entry):
+    rec = (entry or {}).get("record") or {}
+    if not isinstance(rec.get("w"), int) or not isinstance(rec.get("l"), int):
+        return None
+    return {"w": rec["w"], "l": rec["l"], "school_id": str(entry.get("school_id") or "")}
+
+
+def accept_opponent_record(new, prev):
+    """Return (record or None, note). A bad fetch keeps the previous LHSAA count."""
+    fresh = stored_record(new) if isinstance(new, dict) and not new.get("error") and new.get("class_district") else None
+    previous = prev if isinstance(prev, dict) and isinstance(prev.get("w"), int) and isinstance(prev.get("l"), int) else None
+    if fresh:
+        if previous:
+            old_total = previous["w"] + previous["l"]
+            new_total = fresh["w"] + fresh["l"]
+            if old_total - new_total >= SHARP_DROP:
+                return previous, "record dropped %d to %d; kept previous" % (old_total, new_total)
+            if not new.get("games") and old_total > 0:
+                return previous, "empty schedule; kept previous"
+        return fresh, None
+    if previous:
+        return previous, "fetch failed; kept previous"
+    return None, (new or {}).get("error") or "no schedule"
 
 
 def fetch_schedule(gender, sid, yr=SEASON_YEAR):
@@ -208,7 +310,84 @@ def pull_team(gender, sid):
     return fetched
 
 
+def collect_opponent_records(result, id_maps, previous_records, file_unique, file_ambiguous):
+    """Fill W-L for every in-state opponent whose LHSAA name matches exactly."""
+    records = {"boys": {}, "girls": {}}
+    unmatched = {"boys": [], "girls": []}
+    out_of_state = {"boys": [], "girls": []}
+    notes = []
+    cache = {}
+    for gender in ("boys", "girls"):
+        for entry in result[gender].values():
+            saved = stored_record(entry)
+            sid = (saved or {}).get("school_id")
+            if sid:
+                cache[(gender, sid)] = entry
+        for name, entry in result[gender].items():
+            saved = stored_record(entry)
+            if saved:
+                records[gender][name] = saved
+
+    pending = []
+    for gender in ("boys", "girls"):
+        unique, ambiguous = id_maps.get(gender) or ({}, set())
+        if not unique:
+            unique = (file_unique or {}).get(gender) or {}
+            ambiguous = (file_ambiguous or {}).get(gender) or set()
+        for name in opponent_names(result[gender]):
+            if name in records[gender]:
+                continue
+            if opponent_kind(name) == "out_of_state":
+                out_of_state[gender].append(name)
+                continue
+            sid = lookup_opponent_id(name, unique, ambiguous)
+            if not sid:
+                unmatched[gender].append(name)
+                print("unmatched %s %s" % (gender, name), flush=True)
+                continue
+            pending.append((gender, name, str(sid)))
+
+    if len(pending) > OPPONENT_CAP:
+        for gender, name, _sid in pending[OPPONENT_CAP:]:
+            unmatched[gender].append(name)
+            print("unmatched %s %s (over the %d fetch cap)" % (gender, name, OPPONENT_CAP), flush=True)
+        pending = pending[:OPPONENT_CAP]
+
+    print("opponent schedules to fetch: %d (cap %d)" % (len(pending), OPPONENT_CAP), flush=True)
+    fetches = 0
+    for gender, name, sid in pending:
+        key = (gender, sid)
+        if key not in cache:
+            if fetches:
+                time.sleep(OPPONENT_PAUSE)
+            cache[key] = pull_team(gender, sid)
+            fetches += 1
+        previous = (previous_records.get(gender) or {}).get(name)
+        chosen, note = accept_opponent_record(cache[key], previous)
+        if chosen:
+            records[gender][name] = chosen
+            if note:
+                notes.append("%s %s: %s" % (gender, name, note))
+                print("KEEP opp %s %s: %s" % (gender, name, note), flush=True)
+            else:
+                print("opp  %s %s %d-%d" % (gender, name, chosen["w"], chosen["l"]), flush=True)
+        else:
+            unmatched[gender].append(name)
+            print("unmatched %s %s (%s)" % (gender, name, note), flush=True)
+
+    for gender in ("boys", "girls"):
+        unmatched[gender].sort()
+        out_of_state[gender].sort()
+    print(
+        "opponents stored boys %d girls %d; unmatched boys %d girls %d; extra fetches %d"
+        % (len(records["boys"]), len(records["girls"]), len(unmatched["boys"]), len(unmatched["girls"]), fetches),
+        flush=True,
+    )
+    return records, unmatched, out_of_state, notes
+
+
 def main():
+    started = time.time()
     os.chdir(ROOT)
     with open("teams.json") as handle:
         teams = json.load(handle)
@@ -227,14 +406,20 @@ def main():
     problems = []
     blocking = []
     fresh = 0
+    school_lists = {}
+    id_maps = {}
 
     for gender in ("boys", "girls"):
         try:
-            ids = school_ids(gender)
+            options = load_school_list(gender)
+            ids, ambiguous = unique_directory(options)
+            school_lists[gender] = options
+            id_maps[gender] = (ids, ambiguous)
             dropdown_error = None
-            print("%s dropdown: %d schools" % (gender, len(ids)), flush=True)
+            print("%s dropdown: %d schools (%d ambiguous names)" % (gender, len(options), len(ambiguous)), flush=True)
         except Exception as e:  # noqa: BLE001
             ids = None
+            id_maps[gender] = ({}, set())
             dropdown_error = str(e)
             print("%s dropdown FAILED: %s" % (gender, dropdown_error), flush=True)
         for team in teams:
@@ -284,11 +469,29 @@ def main():
             print("  no team could be refreshed", flush=True)
         return 2
 
+    if len(school_lists) == 2:
+        write_directory(DIRECTORY_PATH, school_lists)
+        print("wrote %s" % DIRECTORY_PATH, flush=True)
+    file_unique, file_ambiguous = directory_from_file(DIRECTORY_PATH)
+    opponent_records, unmatched, out_of_state, opponent_notes = collect_opponent_records(
+        result, id_maps, previous.get("opponent_records") or {}, file_unique, file_ambiguous
+    )
+    result["opponent_records"] = opponent_records
+    result["unmatched_opponents"] = unmatched
+    result["out_of_state_opponents"] = out_of_state
     result["problems"] = problems
     atomic_write(raw_path, result)
     status["exit"] = 1 if problems else 0
+    status["opponents"] = {
+        "matched": {gender: len(opponent_records[gender]) for gender in ("boys", "girls")},
+        "unmatched": {gender: unmatched[gender] for gender in ("boys", "girls")},
+        "out_of_state": out_of_state,
+        "notes": opponent_notes,
+    }
+    status["seconds"] = round(time.time() - started, 1)
     atomic_write(os.path.join(out_dir, "scrape_status.json"), status)
     print("wrote %s (%d teams refreshed, %d kept)" % (raw_path, fresh, len(problems)), flush=True)
+    print("runtime %.1f seconds" % status["seconds"], flush=True)
     return status["exit"]
 
 

@@ -1,0 +1,3543 @@
+{
+ "source": "LHSAA school list (exact names, by gender)",
+ "boys": [
+  {
+   "id": "757",
+   "name": "180 Degree Academy - TX - TCSSAL"
+  },
+  {
+   "id": "746",
+   "name": "A.C. Reynolds - NC - NCHSAA"
+  },
+  {
+   "id": "112",
+   "name": "A.J. Ellender"
+  },
+  {
+   "id": "384",
+   "name": "Abbeville"
+  },
+  {
+   "id": "401",
+   "name": "Abramson"
+  },
+  {
+   "id": "2",
+   "name": "Acadiana"
+  },
+  {
+   "id": "705",
+   "name": "Acadiana Christian"
+  },
+  {
+   "id": "528",
+   "name": "Acadiana Renaissance Charter"
+  },
+  {
+   "id": "385",
+   "name": "Airline"
+  },
+  {
+   "id": "4",
+   "name": "Albany"
+  },
+  {
+   "id": "5",
+   "name": "Alexandria"
+  },
+  {
+   "id": "6",
+   "name": "Amite"
+  },
+  {
+   "id": "7",
+   "name": "Anacoco"
+  },
+  {
+   "id": "8",
+   "name": "Arcadia"
+  },
+  {
+   "id": "9",
+   "name": "Archbishop Hannan"
+  },
+  {
+   "id": "10",
+   "name": "Archbishop Rummel"
+  },
+  {
+   "id": "11",
+   "name": "Archbishop Shaw"
+  },
+  {
+   "id": "12",
+   "name": "Ascension Catholic"
+  },
+  {
+   "id": "13",
+   "name": "Ascension Christian"
+  },
+  {
+   "id": "14",
+   "name": "Ascension Episcopal"
+  },
+  {
+   "id": "16",
+   "name": "Assumption"
+  },
+  {
+   "id": "19",
+   "name": "Avoyelles"
+  },
+  {
+   "id": "20",
+   "name": "Avoyelles Public Charter"
+  },
+  {
+   "id": "782",
+   "name": "B.C. Rain - AL - AHSAA"
+  },
+  {
+   "id": "21",
+   "name": "Baker"
+  },
+  {
+   "id": "22",
+   "name": "Barbe"
+  },
+  {
+   "id": "804",
+   "name": "Bartram Trail - FL - FHSAA"
+  },
+  {
+   "id": "23",
+   "name": "Basile"
+  },
+  {
+   "id": "24",
+   "name": "Bastrop"
+  },
+  {
+   "id": "771",
+   "name": "Bayside - NY - PSAL"
+  },
+  {
+   "id": "25",
+   "name": "Beau Chene"
+  },
+  {
+   "id": "725",
+   "name": "Beaumont United - TX - UIL"
+  },
+  {
+   "id": "404",
+   "name": "Beekman Charter"
+  },
+  {
+   "id": "26",
+   "name": "Belaire"
+  },
+  {
+   "id": "752",
+   "name": "Belen Jesuit - FL - FHSAA"
+  },
+  {
+   "id": "27",
+   "name": "Bell City"
+  },
+  {
+   "id": "28",
+   "name": "Belle Chasse"
+  },
+  {
+   "id": "134",
+   "name": "Ben Franklin"
+  },
+  {
+   "id": "29",
+   "name": "Benton"
+  },
+  {
+   "id": "522",
+   "name": "Berchmans Academy"
+  },
+  {
+   "id": "31",
+   "name": "Berwick"
+  },
+  {
+   "id": "787",
+   "name": "Bishop Ludden - NY - NYSPHSAA"
+  },
+  {
+   "id": "799",
+   "name": "Bishop Lynch - TX - TAPPS"
+  },
+  {
+   "id": "795",
+   "name": "Bishop O'Connell - VA - VISAA"
+  },
+  {
+   "id": "36",
+   "name": "Block"
+  },
+  {
+   "id": "37",
+   "name": "Bogalusa"
+  },
+  {
+   "id": "534",
+   "name": "Bolton Academy"
+  },
+  {
+   "id": "39",
+   "name": "Bonnabel"
+  },
+  {
+   "id": "418",
+   "name": "Booker T. Washington - N.O."
+  },
+  {
+   "id": "351",
+   "name": "Booker T. Washington - Shr."
+  },
+  {
+   "id": "40",
+   "name": "Bossier"
+  },
+  {
+   "id": "42",
+   "name": "Breaux Bridge"
+  },
+  {
+   "id": "726",
+   "name": "Bridge City - TX - UIL"
+  },
+  {
+   "id": "43",
+   "name": "Broadmoor"
+  },
+  {
+   "id": "728",
+   "name": "Brookeland - TX - UIL"
+  },
+  {
+   "id": "44",
+   "name": "Brother Martin"
+  },
+  {
+   "id": "45",
+   "name": "Brusly"
+  },
+  {
+   "id": "46",
+   "name": "Buckeye"
+  },
+  {
+   "id": "786",
+   "name": "Buffalo Academy of Science - NY - NYSPHSAA"
+  },
+  {
+   "id": "729",
+   "name": "Buna - TX - UIL"
+  },
+  {
+   "id": "47",
+   "name": "Bunkie"
+  },
+  {
+   "id": "48",
+   "name": "C.E. Byrd"
+  },
+  {
+   "id": "49",
+   "name": "Caldwell Parish"
+  },
+  {
+   "id": "50",
+   "name": "Calvary Baptist"
+  },
+  {
+   "id": "51",
+   "name": "Calvin"
+  },
+  {
+   "id": "712",
+   "name": "Camden Fairview"
+  },
+  {
+   "id": "760",
+   "name": "Camden Fairview - AR - AAA"
+  },
+  {
+   "id": "785",
+   "name": "Canisius - NY - NYSCHSAA"
+  },
+  {
+   "id": "721",
+   "name": "Canyon - TX - UIL"
+  },
+  {
+   "id": "52",
+   "name": "Capitol"
+  },
+  {
+   "id": "53",
+   "name": "Captain Shreve"
+  },
+  {
+   "id": "54",
+   "name": "Carencro"
+  },
+  {
+   "id": "55",
+   "name": "Carroll"
+  },
+  {
+   "id": "57",
+   "name": "Castor"
+  },
+  {
+   "id": "798",
+   "name": "Cathedral Preparatory - PA - PIAA"
+  },
+  {
+   "id": "58",
+   "name": "Catholic - B.R."
+  },
+  {
+   "id": "59",
+   "name": "Catholic - N.I."
+  },
+  {
+   "id": "60",
+   "name": "Catholic - P.C."
+  },
+  {
+   "id": "61",
+   "name": "Cecilia"
+  },
+  {
+   "id": "62",
+   "name": "Cedar Creek"
+  },
+  {
+   "id": "715",
+   "name": "Cedar Park - TX -UIL"
+  },
+  {
+   "id": "718",
+   "name": "Cedar Ridge - TX - UIL"
+  },
+  {
+   "id": "63",
+   "name": "Centerville"
+  },
+  {
+   "id": "64",
+   "name": "Central - B.R."
+  },
+  {
+   "id": "66",
+   "name": "Central Catholic"
+  },
+  {
+   "id": "67",
+   "name": "Central Lafourche"
+  },
+  {
+   "id": "510",
+   "name": "Central Private"
+  },
+  {
+   "id": "751",
+   "name": "Central Wise - VA - VHSL"
+  },
+  {
+   "id": "68",
+   "name": "Chalmette"
+  },
+  {
+   "id": "69",
+   "name": "Choudrant"
+  },
+  {
+   "id": "414",
+   "name": "Christ Episcopal School"
+  },
+  {
+   "id": "71",
+   "name": "Church Point"
+  },
+  {
+   "id": "72",
+   "name": "Claiborne Christian"
+  },
+  {
+   "id": "422",
+   "name": "Collegiate Baton Rouge"
+  },
+  {
+   "id": "77",
+   "name": "Converse"
+  },
+  {
+   "id": "749",
+   "name": "Corbin - KY - KHSAA"
+  },
+  {
+   "id": "784",
+   "name": "Corinth  - MS - MHSAA"
+  },
+  {
+   "id": "399",
+   "name": "Covenant Christian"
+  },
+  {
+   "id": "79",
+   "name": "Covington"
+  },
+  {
+   "id": "81",
+   "name": "Crescent City"
+  },
+  {
+   "id": "82",
+   "name": "Crowley"
+  },
+  {
+   "id": "770",
+   "name": "Curtis - NY - PSAL"
+  },
+  {
+   "id": "406",
+   "name": "D'Arbonne Woods Charter"
+  },
+  {
+   "id": "34",
+   "name": "David Thibodaux"
+  },
+  {
+   "id": "730",
+   "name": "Dayton - TX - UIL"
+  },
+  {
+   "id": "84",
+   "name": "De La Salle"
+  },
+  {
+   "id": "85",
+   "name": "Delcambre"
+  },
+  {
+   "id": "86",
+   "name": "Delhi"
+  },
+  {
+   "id": "87",
+   "name": "Delhi Charter"
+  },
+  {
+   "id": "217",
+   "name": "Delta Charter"
+  },
+  {
+   "id": "88",
+   "name": "Denham Springs"
+  },
+  {
+   "id": "89",
+   "name": "DeQuincy"
+  },
+  {
+   "id": "90",
+   "name": "DeRidder"
+  },
+  {
+   "id": "92",
+   "name": "Destrehan"
+  },
+  {
+   "id": "533",
+   "name": "District Tournament - LA"
+  },
+  {
+   "id": "742",
+   "name": "Dobyns Bennett - TN - TSSAA"
+  },
+  {
+   "id": "93",
+   "name": "Dodson"
+  },
+  {
+   "id": "94",
+   "name": "Donaldsonville"
+  },
+  {
+   "id": "96",
+   "name": "Downsville"
+  },
+  {
+   "id": "97",
+   "name": "Doyle"
+  },
+  {
+   "id": "98",
+   "name": "Doyline"
+  },
+  {
+   "id": "764",
+   "name": "Duncanville - TX - UIL"
+  },
+  {
+   "id": "100",
+   "name": "Dunham"
+  },
+  {
+   "id": "101",
+   "name": "Dutchtown"
+  },
+  {
+   "id": "365",
+   "name": "E.D. White"
+  },
+  {
+   "id": "102",
+   "name": "East Ascension"
+  },
+  {
+   "id": "103",
+   "name": "East Beauregard"
+  },
+  {
+   "id": "731",
+   "name": "East Chambers - TX - UIL"
+  },
+  {
+   "id": "74",
+   "name": "East Feliciana"
+  },
+  {
+   "id": "104",
+   "name": "East Iberville"
+  },
+  {
+   "id": "105",
+   "name": "East Jefferson"
+  },
+  {
+   "id": "768",
+   "name": "East Marion - MS - MHSAA"
+  },
+  {
+   "id": "106",
+   "name": "East St. John"
+  },
+  {
+   "id": "716",
+   "name": "Eastlake - TX - UIL"
+  },
+  {
+   "id": "720",
+   "name": "Eastwood - TX - UIL"
+  },
+  {
+   "id": "108",
+   "name": "Ebarb"
+  },
+  {
+   "id": "109",
+   "name": "Ecole Classique"
+  },
+  {
+   "id": "183",
+   "name": "Edna Karr"
+  },
+  {
+   "id": "809",
+   "name": "EG 3 Prep - TX - TCAL"
+  },
+  {
+   "id": "759",
+   "name": "El Dorado - AR - AAA"
+  },
+  {
+   "id": "219",
+   "name": "Eleanor McMain"
+  },
+  {
+   "id": "111",
+   "name": "Elizabeth"
+  },
+  {
+   "id": "113",
+   "name": "Elton"
+  },
+  {
+   "id": "114",
+   "name": "Episcopal"
+  },
+  {
+   "id": "115",
+   "name": "Episcopal of Acadiana"
+  },
+  {
+   "id": "117",
+   "name": "Erath"
+  },
+  {
+   "id": "118",
+   "name": "Eunice"
+  },
+  {
+   "id": "119",
+   "name": "Evangel Christian"
+  },
+  {
+   "id": "120",
+   "name": "Evans"
+  },
+  {
+   "id": "122",
+   "name": "Fairview"
+  },
+  {
+   "id": "515",
+   "name": "False River"
+  },
+  {
+   "id": "124",
+   "name": "Family Christian"
+  },
+  {
+   "id": "402",
+   "name": "Family Community"
+  },
+  {
+   "id": "126",
+   "name": "Ferriday"
+  },
+  {
+   "id": "127",
+   "name": "First Baptist Christian"
+  },
+  {
+   "id": "128",
+   "name": "Fisher"
+  },
+  {
+   "id": "129",
+   "name": "Florien"
+  },
+  {
+   "id": "130",
+   "name": "Fontainebleau"
+  },
+  {
+   "id": "131",
+   "name": "Forest"
+  },
+  {
+   "id": "755",
+   "name": "Fort Bend Marshall - TX - UIL"
+  },
+  {
+   "id": "132",
+   "name": "Franklin"
+  },
+  {
+   "id": "133",
+   "name": "Franklin Parish"
+  },
+  {
+   "id": "135",
+   "name": "Franklinton"
+  },
+  {
+   "id": "136",
+   "name": "French Settlement"
+  },
+  {
+   "id": "783",
+   "name": "Gaston Christian - NC - NCISAA"
+  },
+  {
+   "id": "711",
+   "name": "Gautier High School"
+  },
+  {
+   "id": "193",
+   "name": "General Trass"
+  },
+  {
+   "id": "523",
+   "name": "GEO Next Generation"
+  },
+  {
+   "id": "56",
+   "name": "George Washington Carver"
+  },
+  {
+   "id": "138",
+   "name": "Georgetown"
+  },
+  {
+   "id": "139",
+   "name": "Gibsland-Coleman"
+  },
+  {
+   "id": "140",
+   "name": "Glen Oaks"
+  },
+  {
+   "id": "518",
+   "name": "Glenbrook"
+  },
+  {
+   "id": "141",
+   "name": "Glenmora"
+  },
+  {
+   "id": "540",
+   "name": "Grace Christian"
+  },
+  {
+   "id": "144",
+   "name": "Grand Isle"
+  },
+  {
+   "id": "145",
+   "name": "Grand Lake"
+  },
+  {
+   "id": "146",
+   "name": "Grant"
+  },
+  {
+   "id": "147",
+   "name": "Green Oaks"
+  },
+  {
+   "id": "744",
+   "name": "Greeneville - TN - TSSAA"
+  },
+  {
+   "id": "766",
+   "name": "Grenada - MS - MSHAA"
+  },
+  {
+   "id": "148",
+   "name": "Gueydan"
+  },
+  {
+   "id": "41",
+   "name": "H.L. Bourgeois"
+  },
+  {
+   "id": "149",
+   "name": "Hackberry"
+  },
+  {
+   "id": "150",
+   "name": "Hahnville"
+  },
+  {
+   "id": "152",
+   "name": "Hammond"
+  },
+  {
+   "id": "732",
+   "name": "Hamshire-Fannett - TX - UIL"
+  },
+  {
+   "id": "153",
+   "name": "Hanson Memorial"
+  },
+  {
+   "id": "733",
+   "name": "Hardin-Jefferson - TX - UIL"
+  },
+  {
+   "id": "789",
+   "name": "Harlan - TX - UIL"
+  },
+  {
+   "id": "707",
+   "name": "Harrison Central - MS - MHSAA"
+  },
+  {
+   "id": "154",
+   "name": "Harrisonburg"
+  },
+  {
+   "id": "155",
+   "name": "Hathaway"
+  },
+  {
+   "id": "156",
+   "name": "Haughton"
+  },
+  {
+   "id": "374",
+   "name": "Haynes Academy"
+  },
+  {
+   "id": "157",
+   "name": "Haynesville"
+  },
+  {
+   "id": "403",
+   "name": "Helix Mentorship Academy"
+  },
+  {
+   "id": "158",
+   "name": "Hicks"
+  },
+  {
+   "id": "310",
+   "name": "Highland Baptist"
+  },
+  {
+   "id": "160",
+   "name": "Holden"
+  },
+  {
+   "id": "161",
+   "name": "Holy Cross"
+  },
+  {
+   "id": "163",
+   "name": "Holy Savior Menard"
+  },
+  {
+   "id": "164",
+   "name": "Homer"
+  },
+  {
+   "id": "165",
+   "name": "Hornbeck"
+  },
+  {
+   "id": "167",
+   "name": "Houma Christian"
+  },
+  {
+   "id": "169",
+   "name": "Huntington"
+  },
+  {
+   "id": "792",
+   "name": "Huntsville - AL - AHSAA"
+  },
+  {
+   "id": "779",
+   "name": "Ider - AL - AHSAA"
+  },
+  {
+   "id": "170",
+   "name": "Independence"
+  },
+  {
+   "id": "171",
+   "name": "Iota"
+  },
+  {
+   "id": "172",
+   "name": "Iowa"
+  },
+  {
+   "id": "232",
+   "name": "Isidore Newman"
+  },
+  {
+   "id": "416",
+   "name": "Istrouma"
+  },
+  {
+   "id": "708",
+   "name": "Jackson Academy - MS - MAIS"
+  },
+  {
+   "id": "758",
+   "name": "Jacksonville - TX - UIL"
+  },
+  {
+   "id": "713",
+   "name": "James Bowie - TX - UIL"
+  },
+  {
+   "id": "734",
+   "name": "Jasper - TX - UIL"
+  },
+  {
+   "id": "175",
+   "name": "Jeanerette"
+  },
+  {
+   "id": "753",
+   "name": "Jefferson Country - MS - MHSAA"
+  },
+  {
+   "id": "520",
+   "name": "Jefferson Rise Charter"
+  },
+  {
+   "id": "176",
+   "name": "Jehovah-Jireh"
+  },
+  {
+   "id": "177",
+   "name": "Jena"
+  },
+  {
+   "id": "178",
+   "name": "Jennings"
+  },
+  {
+   "id": "179",
+   "name": "Jesuit"
+  },
+  {
+   "id": "335",
+   "name": "Jewel Sumner"
+  },
+  {
+   "id": "83",
+   "name": "John Curtis Christian"
+  },
+  {
+   "id": "110",
+   "name": "John Ehret"
+  },
+  {
+   "id": "30",
+   "name": "John F. Kennedy"
+  },
+  {
+   "id": "800",
+   "name": "John Paul II - TX -TAPPS"
+  },
+  {
+   "id": "180",
+   "name": "Johnson Bayou"
+  },
+  {
+   "id": "750",
+   "name": "Jonesboro - GA - GHSA"
+  },
+  {
+   "id": "181",
+   "name": "Jonesboro-Hodge"
+  },
+  {
+   "id": "412",
+   "name": "JS Clark Leadership Academy"
+  },
+  {
+   "id": "723",
+   "name": "Junction City - AR - AAA"
+  },
+  {
+   "id": "182",
+   "name": "Kaplan"
+  },
+  {
+   "id": "417",
+   "name": "Kenner Discovery Health Science"
+  },
+  {
+   "id": "184",
+   "name": "Kentwood"
+  },
+  {
+   "id": "186",
+   "name": "Kinder"
+  },
+  {
+   "id": "735",
+   "name": "Kountze - TX - UIL"
+  },
+  {
+   "id": "159",
+   "name": "L. W. Higgins"
+  },
+  {
+   "id": "188",
+   "name": "La. School for Deaf"
+  },
+  {
+   "id": "189",
+   "name": "Lacassine"
+  },
+  {
+   "id": "190",
+   "name": "Lafayette"
+  },
+  {
+   "id": "392",
+   "name": "Lafayette Christian"
+  },
+  {
+   "id": "524",
+   "name": "Lafayette Renaissance Charter Academy"
+  },
+  {
+   "id": "191",
+   "name": "LaGrange"
+  },
+  {
+   "id": "192",
+   "name": "Lake Arthur"
+  },
+  {
+   "id": "408",
+   "name": "Lake Charles College Prep"
+  },
+  {
+   "id": "801",
+   "name": "Lakehill Prep - TX - TAPPS"
+  },
+  {
+   "id": "389",
+   "name": "Lakeshore"
+  },
+  {
+   "id": "194",
+   "name": "Lakeside"
+  },
+  {
+   "id": "780",
+   "name": "Lakeside - GA - GHSA"
+  },
+  {
+   "id": "195",
+   "name": "Lakeview"
+  },
+  {
+   "id": "754",
+   "name": "Lamar Christian - MS - MAIS"
+  },
+  {
+   "id": "196",
+   "name": "LaSalle"
+  },
+  {
+   "id": "794",
+   "name": "Layton - UT - UHSAA"
+  },
+  {
+   "id": "198",
+   "name": "Leesville"
+  },
+  {
+   "id": "791",
+   "name": "LeFlore Magnet - AL - AHSAA"
+  },
+  {
+   "id": "793",
+   "name": "Lehi - UT - UHSAA"
+  },
+  {
+   "id": "197",
+   "name": "Liberty"
+  },
+  {
+   "id": "805",
+   "name": "Lincoln - FL - FHSAA"
+  },
+  {
+   "id": "410",
+   "name": "Lincoln Preparatory School"
+  },
+  {
+   "id": "199",
+   "name": "Live Oak"
+  },
+  {
+   "id": "200",
+   "name": "Livonia"
+  },
+  {
+   "id": "201",
+   "name": "Logansport"
+  },
+  {
+   "id": "722",
+   "name": "Long Beach - MS - MHSAA"
+  },
+  {
+   "id": "202",
+   "name": "Loranger"
+  },
+  {
+   "id": "350",
+   "name": "Lord Beaconsfield Landry"
+  },
+  {
+   "id": "203",
+   "name": "Loreauville"
+  },
+  {
+   "id": "204",
+   "name": "Loyola Prep"
+  },
+  {
+   "id": "206",
+   "name": "Lutcher"
+  },
+  {
+   "id": "521",
+   "name": "Lutheran"
+  },
+  {
+   "id": "525",
+   "name": "Lycee Francais de la Nouvelle Orleans"
+  },
+  {
+   "id": "376",
+   "name": "Madison"
+  },
+  {
+   "id": "390",
+   "name": "Madison Prep"
+  },
+  {
+   "id": "776",
+   "name": "Madison-Ridgeland Academy - MS - MAIS"
+  },
+  {
+   "id": "748",
+   "name": "Mae Jemison - AL - AHSAA"
+  },
+  {
+   "id": "420",
+   "name": "Magnolia School of Excellence"
+  },
+  {
+   "id": "208",
+   "name": "Mamou"
+  },
+  {
+   "id": "209",
+   "name": "Mandeville"
+  },
+  {
+   "id": "210",
+   "name": "Mangham"
+  },
+  {
+   "id": "211",
+   "name": "Mansfield"
+  },
+  {
+   "id": "212",
+   "name": "Many"
+  },
+  {
+   "id": "214",
+   "name": "Marksville"
+  },
+  {
+   "id": "215",
+   "name": "Maurepas"
+  },
+  {
+   "id": "216",
+   "name": "McDonogh #35"
+  },
+  {
+   "id": "775",
+   "name": "Mcgill Toolen - AL - AHSAA"
+  },
+  {
+   "id": "218",
+   "name": "McKinley"
+  },
+  {
+   "id": "220",
+   "name": "Merryville"
+  },
+  {
+   "id": "221",
+   "name": "Metairie Park Country Day"
+  },
+  {
+   "id": "222",
+   "name": "Midland"
+  },
+  {
+   "id": "223",
+   "name": "Minden"
+  },
+  {
+   "id": "745",
+   "name": "Monsignor Scanlan - NY - NYSPHSAA Affiliate"
+  },
+  {
+   "id": "224",
+   "name": "Monterey"
+  },
+  {
+   "id": "225",
+   "name": "Montgomery"
+  },
+  {
+   "id": "226",
+   "name": "Morgan City"
+  },
+  {
+   "id": "423",
+   "name": "Morris Jeff"
+  },
+  {
+   "id": "227",
+   "name": "Mt. Hermon"
+  },
+  {
+   "id": "747",
+   "name": "Myrtle Beach - SC - SCHSL"
+  },
+  {
+   "id": "511",
+   "name": "N.O. Charter Science and Math"
+  },
+  {
+   "id": "228",
+   "name": "Natchitoches Central"
+  },
+  {
+   "id": "229",
+   "name": "Negreet"
+  },
+  {
+   "id": "230",
+   "name": "Neville"
+  },
+  {
+   "id": "231",
+   "name": "New Iberia"
+  },
+  {
+   "id": "517",
+   "name": "New Living Word"
+  },
+  {
+   "id": "532",
+   "name": "New Orleans Military & Maritime"
+  },
+  {
+   "id": "233",
+   "name": "North Caddo"
+  },
+  {
+   "id": "234",
+   "name": "North Central"
+  },
+  {
+   "id": "235",
+   "name": "North DeSoto"
+  },
+  {
+   "id": "529",
+   "name": "North Iberville"
+  },
+  {
+   "id": "237",
+   "name": "North Vermilion"
+  },
+  {
+   "id": "312",
+   "name": "North Webster"
+  },
+  {
+   "id": "238",
+   "name": "Northeast"
+  },
+  {
+   "id": "239",
+   "name": "Northlake Christian"
+  },
+  {
+   "id": "240",
+   "name": "Northshore"
+  },
+  {
+   "id": "241",
+   "name": "Northside"
+  },
+  {
+   "id": "242",
+   "name": "Northside Christian"
+  },
+  {
+   "id": "243",
+   "name": "Northwest"
+  },
+  {
+   "id": "244",
+   "name": "Northwood - Lena"
+  },
+  {
+   "id": "245",
+   "name": "Northwood - Shrev."
+  },
+  {
+   "id": "246",
+   "name": "Notre Dame"
+  },
+  {
+   "id": "247",
+   "name": "Oak Grove"
+  },
+  {
+   "id": "248",
+   "name": "Oak Hill"
+  },
+  {
+   "id": "249",
+   "name": "Oakdale"
+  },
+  {
+   "id": "250",
+   "name": "Oberlin"
+  },
+  {
+   "id": "736",
+   "name": "Onalaska - TX - UIL"
+  },
+  {
+   "id": "251",
+   "name": "Opelousas"
+  },
+  {
+   "id": "378",
+   "name": "Opelousas Catholic"
+  },
+  {
+   "id": "737",
+   "name": "Orangefield - TX - UIL"
+  },
+  {
+   "id": "252",
+   "name": "Ouachita Christian"
+  },
+  {
+   "id": "253",
+   "name": "Ouachita Parish"
+  },
+  {
+   "id": "719",
+   "name": "Parish Episcopal - TX - TAPPS"
+  },
+  {
+   "id": "254",
+   "name": "Parkview Baptist"
+  },
+  {
+   "id": "255",
+   "name": "Parkway"
+  },
+  {
+   "id": "337",
+   "name": "Patrick Taylor - Science/Tech."
+  },
+  {
+   "id": "256",
+   "name": "Patterson"
+  },
+  {
+   "id": "767",
+   "name": "Paul Robeson Business Tech - NY - PSAL"
+  },
+  {
+   "id": "257",
+   "name": "Peabody"
+  },
+  {
+   "id": "258",
+   "name": "Pearl River"
+  },
+  {
+   "id": "781",
+   "name": "Pearl River Central - MS - MHSAA"
+  },
+  {
+   "id": "788",
+   "name": "Pebblebrook - GA - GHSA"
+  },
+  {
+   "id": "260",
+   "name": "Phoenix"
+  },
+  {
+   "id": "261",
+   "name": "Pickering"
+  },
+  {
+   "id": "262",
+   "name": "Pine"
+  },
+  {
+   "id": "263",
+   "name": "Pine Prairie"
+  },
+  {
+   "id": "264",
+   "name": "Pineville"
+  },
+  {
+   "id": "265",
+   "name": "Pitkin"
+  },
+  {
+   "id": "266",
+   "name": "Plain Dealing"
+  },
+  {
+   "id": "267",
+   "name": "Plainview"
+  },
+  {
+   "id": "268",
+   "name": "Plaquemine"
+  },
+  {
+   "id": "379",
+   "name": "Pleasant Hill"
+  },
+  {
+   "id": "270",
+   "name": "Ponchatoula"
+  },
+  {
+   "id": "271",
+   "name": "Pope John Paul II"
+  },
+  {
+   "id": "272",
+   "name": "Port Allen"
+  },
+  {
+   "id": "273",
+   "name": "Port Barre"
+  },
+  {
+   "id": "739",
+   "name": "Port Neches-Groves - TX - UIL"
+  },
+  {
+   "id": "738",
+   "name": "Porter New Caney - TX - UIL"
+  },
+  {
+   "id": "536",
+   "name": "Prairieville"
+  },
+  {
+   "id": "802",
+   "name": "Prestonwood Christian Academy - TX - TAPPS"
+  },
+  {
+   "id": "537",
+   "name": "Providence Classical Academy"
+  },
+  {
+   "id": "274",
+   "name": "Quitman"
+  },
+  {
+   "id": "276",
+   "name": "Rapides"
+  },
+  {
+   "id": "277",
+   "name": "Rayne"
+  },
+  {
+   "id": "278",
+   "name": "Rayville"
+  },
+  {
+   "id": "279",
+   "name": "Red River"
+  },
+  {
+   "id": "282",
+   "name": "Reeves"
+  },
+  {
+   "id": "284",
+   "name": "Richwood"
+  },
+  {
+   "id": "797",
+   "name": "Ridge Point - TX - UIL"
+  },
+  {
+   "id": "286",
+   "name": "Ringgold"
+  },
+  {
+   "id": "287",
+   "name": "Riverdale"
+  },
+  {
+   "id": "288",
+   "name": "Riverside Academy"
+  },
+  {
+   "id": "774",
+   "name": "Ron Brown College Prep - DC - DCIAA"
+  },
+  {
+   "id": "289",
+   "name": "Rosepine"
+  },
+  {
+   "id": "714",
+   "name": "Round Rock - TX - UIL"
+  },
+  {
+   "id": "291",
+   "name": "Ruston"
+  },
+  {
+   "id": "292",
+   "name": "Sacred Heart"
+  },
+  {
+   "id": "777",
+   "name": "Saint Stanislaus - MS - MHSAA"
+  },
+  {
+   "id": "293",
+   "name": "Saline"
+  },
+  {
+   "id": "294",
+   "name": "Salmen"
+  },
+  {
+   "id": "168",
+   "name": "Sam Houston"
+  },
+  {
+   "id": "419",
+   "name": "Sarah T. Reed"
+  },
+  {
+   "id": "765",
+   "name": "Saraland - AL - AHSAA"
+  },
+  {
+   "id": "296",
+   "name": "Scotlandville"
+  },
+  {
+   "id": "778",
+   "name": "Second Baptist School - TX - TAPPS"
+  },
+  {
+   "id": "299",
+   "name": "Simpson"
+  },
+  {
+   "id": "300",
+   "name": "Simsboro"
+  },
+  {
+   "id": "301",
+   "name": "Singer"
+  },
+  {
+   "id": "514",
+   "name": "Slaughter Community Charter"
+  },
+  {
+   "id": "302",
+   "name": "Slidell"
+  },
+  {
+   "id": "395",
+   "name": "Sophie B. Wright"
+  },
+  {
+   "id": "303",
+   "name": "South Beauregard"
+  },
+  {
+   "id": "304",
+   "name": "South Cameron"
+  },
+  {
+   "id": "305",
+   "name": "South Lafourche"
+  },
+  {
+   "id": "717",
+   "name": "South Oak Cliff - TX - UIL"
+  },
+  {
+   "id": "306",
+   "name": "South Plaquemines"
+  },
+  {
+   "id": "307",
+   "name": "South Terrebonne"
+  },
+  {
+   "id": "308",
+   "name": "Southern Lab"
+  },
+  {
+   "id": "509",
+   "name": "Southside"
+  },
+  {
+   "id": "803",
+   "name": "Southwind - TN - TSSAA"
+  },
+  {
+   "id": "309",
+   "name": "Southwood"
+  },
+  {
+   "id": "311",
+   "name": "Springfield"
+  },
+  {
+   "id": "313",
+   "name": "St. Amant"
+  },
+  {
+   "id": "314",
+   "name": "St. Augustine"
+  },
+  {
+   "id": "315",
+   "name": "St. Charles"
+  },
+  {
+   "id": "316",
+   "name": "St. Edmund"
+  },
+  {
+   "id": "773",
+   "name": "St. Edmund Preparatory - NY - NYCHSAA"
+  },
+  {
+   "id": "756",
+   "name": "St. Francis Episcopal - TX - TAPPS"
+  },
+  {
+   "id": "317",
+   "name": "St. Frederick"
+  },
+  {
+   "id": "318",
+   "name": "St. Helena College & Career Acad."
+  },
+  {
+   "id": "319",
+   "name": "St. James"
+  },
+  {
+   "id": "320",
+   "name": "St. John"
+  },
+  {
+   "id": "724",
+   "name": "St. John XXIII - TX -TAPPS"
+  },
+  {
+   "id": "321",
+   "name": "St. Joseph's - Plaucheville"
+  },
+  {
+   "id": "322",
+   "name": "St. Louis Catholic"
+  },
+  {
+   "id": "323",
+   "name": "St. Martin's Episcopal"
+  },
+  {
+   "id": "324",
+   "name": "St. Martinville"
+  },
+  {
+   "id": "325",
+   "name": "St. Mary's"
+  },
+  {
+   "id": "326",
+   "name": "St. Michael the Archangel"
+  },
+  {
+   "id": "327",
+   "name": "St. Paul's"
+  },
+  {
+   "id": "328",
+   "name": "St. Thomas Aquinas"
+  },
+  {
+   "id": "329",
+   "name": "St. Thomas More"
+  },
+  {
+   "id": "330",
+   "name": "Stanley"
+  },
+  {
+   "id": "331",
+   "name": "Starks"
+  },
+  {
+   "id": "772",
+   "name": "Staten Island Academy - NY - NYSAISAA"
+  },
+  {
+   "id": "796",
+   "name": "Sterling - TX - UIL"
+  },
+  {
+   "id": "332",
+   "name": "Sterlington"
+  },
+  {
+   "id": "333",
+   "name": "Sulphur"
+  },
+  {
+   "id": "334",
+   "name": "Summerfield"
+  },
+  {
+   "id": "336",
+   "name": "Tara"
+  },
+  {
+   "id": "338",
+   "name": "Tensas"
+  },
+  {
+   "id": "339",
+   "name": "Terrebonne"
+  },
+  {
+   "id": "340",
+   "name": "Teurlings Catholic"
+  },
+  {
+   "id": "205",
+   "name": "The Willow School"
+  },
+  {
+   "id": "341",
+   "name": "Thibodaux"
+  },
+  {
+   "id": "769",
+   "name": "Thomas A. Edison - NY - PSAL"
+  },
+  {
+   "id": "375",
+   "name": "Thomas Jefferson"
+  },
+  {
+   "id": "424",
+   "name": "Thrive Academy"
+  },
+  {
+   "id": "790",
+   "name": "Timpson - TX - UIL"
+  },
+  {
+   "id": "342",
+   "name": "Tioga"
+  },
+  {
+   "id": "710",
+   "name": "Tylertown - MS - MHSAA"
+  },
+  {
+   "id": "807",
+   "name": "UMS-Wright - AL - AHSAA"
+  },
+  {
+   "id": "125",
+   "name": "Union Parish"
+  },
+  {
+   "id": "343",
+   "name": "University Lab"
+  },
+  {
+   "id": "526",
+   "name": "V.B. Glencoe Charter"
+  },
+  {
+   "id": "344",
+   "name": "Vandebilt Catholic"
+  },
+  {
+   "id": "345",
+   "name": "Varnado"
+  },
+  {
+   "id": "346",
+   "name": "Vermilion Catholic"
+  },
+  {
+   "id": "347",
+   "name": "Vidalia"
+  },
+  {
+   "id": "740",
+   "name": "Vidor - TX - UIL"
+  },
+  {
+   "id": "380",
+   "name": "Ville Platte"
+  },
+  {
+   "id": "348",
+   "name": "Vinton"
+  },
+  {
+   "id": "761",
+   "name": "Waco Meyer - TX - UIL"
+  },
+  {
+   "id": "349",
+   "name": "Walker"
+  },
+  {
+   "id": "762",
+   "name": "Walnut Grove - TX - UIL"
+  },
+  {
+   "id": "519",
+   "name": "Walter L. Cohen"
+  },
+  {
+   "id": "107",
+   "name": "Warren Easton"
+  },
+  {
+   "id": "352",
+   "name": "Washington-Marion"
+  },
+  {
+   "id": "743",
+   "name": "Webb School of Knoxville - TN - TSSAA"
+  },
+  {
+   "id": "353",
+   "name": "Welsh"
+  },
+  {
+   "id": "806",
+   "name": "Wenonah - AL - AHSAA"
+  },
+  {
+   "id": "354",
+   "name": "West Feliciana"
+  },
+  {
+   "id": "355",
+   "name": "West Jefferson"
+  },
+  {
+   "id": "356",
+   "name": "West Monroe"
+  },
+  {
+   "id": "741",
+   "name": "West Orange-Stark - TX - UIL"
+  },
+  {
+   "id": "357",
+   "name": "West Ouachita"
+  },
+  {
+   "id": "358",
+   "name": "West St. John"
+  },
+  {
+   "id": "359",
+   "name": "West St. Mary"
+  },
+  {
+   "id": "360",
+   "name": "Westgate"
+  },
+  {
+   "id": "361",
+   "name": "Westlake"
+  },
+  {
+   "id": "362",
+   "name": "Westminster Christian"
+  },
+  {
+   "id": "527",
+   "name": "Westminster Christian - Lafayette"
+  },
+  {
+   "id": "363",
+   "name": "Weston"
+  },
+  {
+   "id": "364",
+   "name": "White Castle"
+  },
+  {
+   "id": "366",
+   "name": "Winnfield"
+  },
+  {
+   "id": "367",
+   "name": "Woodlawn - B.R."
+  },
+  {
+   "id": "368",
+   "name": "Woodlawn - Shrev."
+  },
+  {
+   "id": "706",
+   "name": "Word of God Academy"
+  },
+  {
+   "id": "369",
+   "name": "Wossman"
+  },
+  {
+   "id": "531",
+   "name": "Young Audiences Charter"
+  },
+  {
+   "id": "370",
+   "name": "Zachary"
+  },
+  {
+   "id": "371",
+   "name": "Zwolle"
+  }
+ ],
+ "girls": [
+  {
+   "id": "334",
+   "name": "A.J. Ellender"
+  },
+  {
+   "id": "227",
+   "name": "Abbeville"
+  },
+  {
+   "id": "623",
+   "name": "Abramson"
+  },
+  {
+   "id": "605",
+   "name": "Acad. of Sacred Heart - G.C."
+  },
+  {
+   "id": "229",
+   "name": "Acad. of Sacred Heart - N.O."
+  },
+  {
+   "id": "228",
+   "name": "Academy of Our Lady"
+  },
+  {
+   "id": "230",
+   "name": "Acadiana"
+  },
+  {
+   "id": "803",
+   "name": "Acadiana Christian"
+  },
+  {
+   "id": "710",
+   "name": "Acadiana Renaissance Charter"
+  },
+  {
+   "id": "231",
+   "name": "Airline"
+  },
+  {
+   "id": "232",
+   "name": "Albany"
+  },
+  {
+   "id": "233",
+   "name": "Alexandria"
+  },
+  {
+   "id": "234",
+   "name": "Amite"
+  },
+  {
+   "id": "218",
+   "name": "Anacoco"
+  },
+  {
+   "id": "236",
+   "name": "Arcadia"
+  },
+  {
+   "id": "237",
+   "name": "Archbishop Chapelle"
+  },
+  {
+   "id": "238",
+   "name": "Archbishop Hannan"
+  },
+  {
+   "id": "239",
+   "name": "Ascension Catholic"
+  },
+  {
+   "id": "240",
+   "name": "Ascension Christian"
+  },
+  {
+   "id": "597",
+   "name": "Ascension Episcopal"
+  },
+  {
+   "id": "241",
+   "name": "Assumption"
+  },
+  {
+   "id": "244",
+   "name": "Avoyelles"
+  },
+  {
+   "id": "220",
+   "name": "Avoyelles Public Charter"
+  },
+  {
+   "id": "246",
+   "name": "Baker"
+  },
+  {
+   "id": "247",
+   "name": "Barbe"
+  },
+  {
+   "id": "248",
+   "name": "Basile"
+  },
+  {
+   "id": "249",
+   "name": "Bastrop"
+  },
+  {
+   "id": "250",
+   "name": "Beau Chene"
+  },
+  {
+   "id": "627",
+   "name": "Beekman Charter"
+  },
+  {
+   "id": "251",
+   "name": "Belaire"
+  },
+  {
+   "id": "221",
+   "name": "Bell City"
+  },
+  {
+   "id": "253",
+   "name": "Belle Chasse"
+  },
+  {
+   "id": "355",
+   "name": "Ben Franklin"
+  },
+  {
+   "id": "215",
+   "name": "Benton"
+  },
+  {
+   "id": "832",
+   "name": "Berea-Midpark - OH - OHSAA"
+  },
+  {
+   "id": "256",
+   "name": "Berwick"
+  },
+  {
+   "id": "812",
+   "name": "Biloxi - MS - MHSAA"
+  },
+  {
+   "id": "827",
+   "name": "Bishop Eustace Preparatory - NJ - NJSIAA"
+  },
+  {
+   "id": "217",
+   "name": "Block"
+  },
+  {
+   "id": "819",
+   "name": "Blount - AL - AHSAA"
+  },
+  {
+   "id": "261",
+   "name": "Bogalusa"
+  },
+  {
+   "id": "718",
+   "name": "Bolton Academy"
+  },
+  {
+   "id": "263",
+   "name": "Bonnabel"
+  },
+  {
+   "id": "646",
+   "name": "Booker T. Washington - N.O."
+  },
+  {
+   "id": "568",
+   "name": "Booker T. Washington - Shr."
+  },
+  {
+   "id": "224",
+   "name": "Bossier"
+  },
+  {
+   "id": "266",
+   "name": "Breaux Bridge"
+  },
+  {
+   "id": "267",
+   "name": "Broadmoor"
+  },
+  {
+   "id": "268",
+   "name": "Brusly"
+  },
+  {
+   "id": "225",
+   "name": "Buckeye"
+  },
+  {
+   "id": "226",
+   "name": "Bunkie"
+  },
+  {
+   "id": "271",
+   "name": "C.E. Byrd"
+  },
+  {
+   "id": "272",
+   "name": "Cabrini"
+  },
+  {
+   "id": "273",
+   "name": "Caldwell Parish"
+  },
+  {
+   "id": "274",
+   "name": "Calvary Baptist"
+  },
+  {
+   "id": "275",
+   "name": "Calvin"
+  },
+  {
+   "id": "614",
+   "name": "Capitol"
+  },
+  {
+   "id": "277",
+   "name": "Captain Shreve"
+  },
+  {
+   "id": "278",
+   "name": "Carencro"
+  },
+  {
+   "id": "279",
+   "name": "Carroll"
+  },
+  {
+   "id": "281",
+   "name": "Castor"
+  },
+  {
+   "id": "282",
+   "name": "Catholic - N.I."
+  },
+  {
+   "id": "283",
+   "name": "Catholic - P.C."
+  },
+  {
+   "id": "284",
+   "name": "Cecilia"
+  },
+  {
+   "id": "285",
+   "name": "Cedar Creek"
+  },
+  {
+   "id": "692",
+   "name": "Centerville"
+  },
+  {
+   "id": "287",
+   "name": "Central - B.R."
+  },
+  {
+   "id": "288",
+   "name": "Central Catholic"
+  },
+  {
+   "id": "289",
+   "name": "Central Lafourche"
+  },
+  {
+   "id": "694",
+   "name": "Central Private"
+  },
+  {
+   "id": "837",
+   "name": "Central-Milton - FL - FHSAA"
+  },
+  {
+   "id": "290",
+   "name": "Chalmette"
+  },
+  {
+   "id": "291",
+   "name": "Choudrant"
+  },
+  {
+   "id": "293",
+   "name": "Church Point"
+  },
+  {
+   "id": "294",
+   "name": "Claiborne Christian"
+  },
+  {
+   "id": "828",
+   "name": "Clear Creek - TX - UIL"
+  },
+  {
+   "id": "650",
+   "name": "Collegiate Baton Rouge"
+  },
+  {
+   "id": "299",
+   "name": "Converse"
+  },
+  {
+   "id": "622",
+   "name": "Covenant Christian"
+  },
+  {
+   "id": "301",
+   "name": "Covington"
+  },
+  {
+   "id": "304",
+   "name": "Crowley"
+  },
+  {
+   "id": "631",
+   "name": "D'Arbonne Woods Charter"
+  },
+  {
+   "id": "222",
+   "name": "David Thibodaux"
+  },
+  {
+   "id": "306",
+   "name": "De La Salle"
+  },
+  {
+   "id": "307",
+   "name": "Delcambre"
+  },
+  {
+   "id": "308",
+   "name": "Delhi"
+  },
+  {
+   "id": "309",
+   "name": "Delhi Charter"
+  },
+  {
+   "id": "431",
+   "name": "Delta Charter"
+  },
+  {
+   "id": "310",
+   "name": "Denham Springs"
+  },
+  {
+   "id": "311",
+   "name": "DeQuincy"
+  },
+  {
+   "id": "312",
+   "name": "DeRidder"
+  },
+  {
+   "id": "805",
+   "name": "Dermott - AR - AHSAA"
+  },
+  {
+   "id": "313",
+   "name": "Destrehan"
+  },
+  {
+   "id": "835",
+   "name": "D'Iberville - MS - MHSAA"
+  },
+  {
+   "id": "716",
+   "name": "District Tournament - LA"
+  },
+  {
+   "id": "314",
+   "name": "Dodson"
+  },
+  {
+   "id": "315",
+   "name": "Dominican"
+  },
+  {
+   "id": "316",
+   "name": "Donaldsonville"
+  },
+  {
+   "id": "318",
+   "name": "Downsville"
+  },
+  {
+   "id": "319",
+   "name": "Doyle"
+  },
+  {
+   "id": "320",
+   "name": "Doyline"
+  },
+  {
+   "id": "322",
+   "name": "Dunham"
+  },
+  {
+   "id": "323",
+   "name": "Dutchtown"
+  },
+  {
+   "id": "582",
+   "name": "E.D. White"
+  },
+  {
+   "id": "324",
+   "name": "East Ascension"
+  },
+  {
+   "id": "325",
+   "name": "East Beauregard"
+  },
+  {
+   "id": "296",
+   "name": "East Feliciana"
+  },
+  {
+   "id": "326",
+   "name": "East Iberville"
+  },
+  {
+   "id": "327",
+   "name": "East Jefferson"
+  },
+  {
+   "id": "328",
+   "name": "East St. John"
+  },
+  {
+   "id": "330",
+   "name": "Ebarb"
+  },
+  {
+   "id": "695",
+   "name": "Ecole Classique"
+  },
+  {
+   "id": "398",
+   "name": "Edna Karr"
+  },
+  {
+   "id": "434",
+   "name": "Eleanor McMain"
+  },
+  {
+   "id": "333",
+   "name": "Elizabeth"
+  },
+  {
+   "id": "335",
+   "name": "Elton"
+  },
+  {
+   "id": "336",
+   "name": "Episcopal"
+  },
+  {
+   "id": "338",
+   "name": "Erath"
+  },
+  {
+   "id": "339",
+   "name": "Eunice"
+  },
+  {
+   "id": "340",
+   "name": "Evangel Christian"
+  },
+  {
+   "id": "341",
+   "name": "Evans"
+  },
+  {
+   "id": "343",
+   "name": "Fairview"
+  },
+  {
+   "id": "344",
+   "name": "False River"
+  },
+  {
+   "id": "345",
+   "name": "Family Christian"
+  },
+  {
+   "id": "624",
+   "name": "Family Community"
+  },
+  {
+   "id": "347",
+   "name": "Ferriday"
+  },
+  {
+   "id": "349",
+   "name": "Fisher"
+  },
+  {
+   "id": "350",
+   "name": "Florien"
+  },
+  {
+   "id": "351",
+   "name": "Fontainebleau"
+  },
+  {
+   "id": "352",
+   "name": "Forest"
+  },
+  {
+   "id": "353",
+   "name": "Franklin"
+  },
+  {
+   "id": "354",
+   "name": "Franklin Parish"
+  },
+  {
+   "id": "356",
+   "name": "Franklinton"
+  },
+  {
+   "id": "357",
+   "name": "French Settlement"
+  },
+  {
+   "id": "408",
+   "name": "General Trass"
+  },
+  {
+   "id": "711",
+   "name": "GEO Next Generation"
+  },
+  {
+   "id": "280",
+   "name": "George Washington Carver"
+  },
+  {
+   "id": "358",
+   "name": "Georgetown"
+  },
+  {
+   "id": "359",
+   "name": "Gibsland-Coleman"
+  },
+  {
+   "id": "360",
+   "name": "Glen Oaks"
+  },
+  {
+   "id": "701",
+   "name": "Glenbrook"
+  },
+  {
+   "id": "361",
+   "name": "Glenmora"
+  },
+  {
+   "id": "726",
+   "name": "Grace Christian"
+  },
+  {
+   "id": "364",
+   "name": "Grand Isle"
+  },
+  {
+   "id": "365",
+   "name": "Grand Lake"
+  },
+  {
+   "id": "366",
+   "name": "Grant"
+  },
+  {
+   "id": "367",
+   "name": "Green Oaks"
+  },
+  {
+   "id": "368",
+   "name": "Gueydan"
+  },
+  {
+   "id": "265",
+   "name": "H.L. Bourgeois"
+  },
+  {
+   "id": "369",
+   "name": "Hackberry"
+  },
+  {
+   "id": "370",
+   "name": "Hahnville"
+  },
+  {
+   "id": "372",
+   "name": "Hammond"
+  },
+  {
+   "id": "373",
+   "name": "Hanson Memorial"
+  },
+  {
+   "id": "824",
+   "name": "Harrison Central - MS - MHSAA"
+  },
+  {
+   "id": "374",
+   "name": "Harrisonburg"
+  },
+  {
+   "id": "375",
+   "name": "Hathaway"
+  },
+  {
+   "id": "376",
+   "name": "Haughton"
+  },
+  {
+   "id": "599",
+   "name": "Haynes Academy"
+  },
+  {
+   "id": "377",
+   "name": "Haynesville"
+  },
+  {
+   "id": "724",
+   "name": "Helix Mentorship Academy"
+  },
+  {
+   "id": "378",
+   "name": "Hicks"
+  },
+  {
+   "id": "526",
+   "name": "Highland Baptist"
+  },
+  {
+   "id": "380",
+   "name": "Holden"
+  },
+  {
+   "id": "381",
+   "name": "Holy Savior Menard"
+  },
+  {
+   "id": "382",
+   "name": "Homer"
+  },
+  {
+   "id": "383",
+   "name": "Hornbeck"
+  },
+  {
+   "id": "619",
+   "name": "Houma Christian"
+  },
+  {
+   "id": "386",
+   "name": "Huntington"
+  },
+  {
+   "id": "387",
+   "name": "Independence"
+  },
+  {
+   "id": "388",
+   "name": "Iota"
+  },
+  {
+   "id": "389",
+   "name": "Iowa"
+  },
+  {
+   "id": "448",
+   "name": "Isidore Newman"
+  },
+  {
+   "id": "644",
+   "name": "Istrouma"
+  },
+  {
+   "id": "392",
+   "name": "Jeanerette"
+  },
+  {
+   "id": "814",
+   "name": "Jefferson Country - MS - MHSAA"
+  },
+  {
+   "id": "702",
+   "name": "Jefferson Rise Charter"
+  },
+  {
+   "id": "393",
+   "name": "Jena"
+  },
+  {
+   "id": "394",
+   "name": "Jennings"
+  },
+  {
+   "id": "552",
+   "name": "Jewel Sumner"
+  },
+  {
+   "id": "305",
+   "name": "John Curtis Christian"
+  },
+  {
+   "id": "332",
+   "name": "John Ehret"
+  },
+  {
+   "id": "216",
+   "name": "John F. Kennedy"
+  },
+  {
+   "id": "831",
+   "name": "Johnsburg - IL - IHSA"
+  },
+  {
+   "id": "395",
+   "name": "Johnson Bayou"
+  },
+  {
+   "id": "396",
+   "name": "Jonesboro-Hodge"
+  },
+  {
+   "id": "640",
+   "name": "JS Clark Leadership Academy"
+  },
+  {
+   "id": "397",
+   "name": "Kaplan"
+  },
+  {
+   "id": "645",
+   "name": "Kenner Discovery Health Science"
+  },
+  {
+   "id": "399",
+   "name": "Kentwood"
+  },
+  {
+   "id": "401",
+   "name": "Kinder"
+  },
+  {
+   "id": "379",
+   "name": "L. W. Higgins"
+  },
+  {
+   "id": "403",
+   "name": "La. School for Deaf"
+  },
+  {
+   "id": "404",
+   "name": "Lacassine"
+  },
+  {
+   "id": "405",
+   "name": "Lafayette"
+  },
+  {
+   "id": "613",
+   "name": "Lafayette Christian"
+  },
+  {
+   "id": "717",
+   "name": "Lafayette Renaissance Charter Academy"
+  },
+  {
+   "id": "406",
+   "name": "LaGrange"
+  },
+  {
+   "id": "407",
+   "name": "Lake Arthur"
+  },
+  {
+   "id": "633",
+   "name": "Lake Charles College Prep"
+  },
+  {
+   "id": "611",
+   "name": "Lakeshore"
+  },
+  {
+   "id": "409",
+   "name": "Lakeside"
+  },
+  {
+   "id": "410",
+   "name": "Lakeview"
+  },
+  {
+   "id": "817",
+   "name": "Lamar Christian - MS - MAIS"
+  },
+  {
+   "id": "411",
+   "name": "LaSalle"
+  },
+  {
+   "id": "413",
+   "name": "Leesville"
+  },
+  {
+   "id": "412",
+   "name": "Liberty"
+  },
+  {
+   "id": "636",
+   "name": "Lincoln Preparatory School"
+  },
+  {
+   "id": "414",
+   "name": "Live Oak"
+  },
+  {
+   "id": "415",
+   "name": "Livonia"
+  },
+  {
+   "id": "416",
+   "name": "Logansport"
+  },
+  {
+   "id": "823",
+   "name": "Long Beach - MS - MHSAA"
+  },
+  {
+   "id": "417",
+   "name": "Loranger"
+  },
+  {
+   "id": "567",
+   "name": "Lord Beaconsfield Landry"
+  },
+  {
+   "id": "432",
+   "name": "Louise McGehee"
+  },
+  {
+   "id": "419",
+   "name": "Loyola Prep"
+  },
+  {
+   "id": "826",
+   "name": "Lumberton - MS - MHSAA"
+  },
+  {
+   "id": "420",
+   "name": "Lutcher"
+  },
+  {
+   "id": "591",
+   "name": "Madison"
+  },
+  {
+   "id": "626",
+   "name": "Madison Prep"
+  },
+  {
+   "id": "821",
+   "name": "Madison-Ridgeland Academy - MS - MAIS"
+  },
+  {
+   "id": "648",
+   "name": "Magnolia School of Excellence"
+  },
+  {
+   "id": "422",
+   "name": "Mamou"
+  },
+  {
+   "id": "423",
+   "name": "Mandeville"
+  },
+  {
+   "id": "424",
+   "name": "Mangham"
+  },
+  {
+   "id": "425",
+   "name": "Mansfield"
+  },
+  {
+   "id": "426",
+   "name": "Many"
+  },
+  {
+   "id": "428",
+   "name": "Marksville"
+  },
+  {
+   "id": "429",
+   "name": "Maurepas"
+  },
+  {
+   "id": "430",
+   "name": "McDonogh #35"
+  },
+  {
+   "id": "808",
+   "name": "McGill - Toolen - AL - AHSAA"
+  },
+  {
+   "id": "433",
+   "name": "McKinley"
+  },
+  {
+   "id": "435",
+   "name": "Merryville"
+  },
+  {
+   "id": "436",
+   "name": "Metairie Park Country Day"
+  },
+  {
+   "id": "437",
+   "name": "Midland"
+  },
+  {
+   "id": "438",
+   "name": "Minden"
+  },
+  {
+   "id": "439",
+   "name": "Monterey"
+  },
+  {
+   "id": "440",
+   "name": "Montgomery"
+  },
+  {
+   "id": "441",
+   "name": "Morgan City"
+  },
+  {
+   "id": "652",
+   "name": "Morris Jeff"
+  },
+  {
+   "id": "442",
+   "name": "Mt. Carmel"
+  },
+  {
+   "id": "725",
+   "name": "N.O. Charter Science and Math"
+  },
+  {
+   "id": "444",
+   "name": "Natchitoches Central"
+  },
+  {
+   "id": "445",
+   "name": "Negreet"
+  },
+  {
+   "id": "446",
+   "name": "Neville"
+  },
+  {
+   "id": "447",
+   "name": "New Iberia"
+  },
+  {
+   "id": "449",
+   "name": "North Caddo"
+  },
+  {
+   "id": "450",
+   "name": "North Central"
+  },
+  {
+   "id": "451",
+   "name": "North DeSoto"
+  },
+  {
+   "id": "712",
+   "name": "North Iberville"
+  },
+  {
+   "id": "453",
+   "name": "North Vermilion"
+  },
+  {
+   "id": "528",
+   "name": "North Webster"
+  },
+  {
+   "id": "454",
+   "name": "Northeast"
+  },
+  {
+   "id": "455",
+   "name": "Northlake Christian"
+  },
+  {
+   "id": "456",
+   "name": "Northshore"
+  },
+  {
+   "id": "634",
+   "name": "Northside"
+  },
+  {
+   "id": "704",
+   "name": "Northside Christian"
+  },
+  {
+   "id": "459",
+   "name": "Northwest"
+  },
+  {
+   "id": "460",
+   "name": "Northwood - Lena"
+  },
+  {
+   "id": "461",
+   "name": "Northwood - Shrev."
+  },
+  {
+   "id": "463",
+   "name": "Oak Grove"
+  },
+  {
+   "id": "834",
+   "name": "Oak Grove - MS - MHSAA"
+  },
+  {
+   "id": "464",
+   "name": "Oak Hill"
+  },
+  {
+   "id": "465",
+   "name": "Oakdale"
+  },
+  {
+   "id": "466",
+   "name": "Oberlin"
+  },
+  {
+   "id": "467",
+   "name": "Opelousas"
+  },
+  {
+   "id": "603",
+   "name": "Opelousas Catholic"
+  },
+  {
+   "id": "807",
+   "name": "Orange Beach - AL - AHSAA"
+  },
+  {
+   "id": "838",
+   "name": "Orange Beach - AL - AHSAA"
+  },
+  {
+   "id": "468",
+   "name": "Ouachita Christian"
+  },
+  {
+   "id": "469",
+   "name": "Ouachita Parish"
+  },
+  {
+   "id": "470",
+   "name": "Parkview Baptist"
+  },
+  {
+   "id": "471",
+   "name": "Parkway"
+  },
+  {
+   "id": "641",
+   "name": "Patrick Taylor - Science/Tech."
+  },
+  {
+   "id": "472",
+   "name": "Patterson"
+  },
+  {
+   "id": "473",
+   "name": "Peabody"
+  },
+  {
+   "id": "474",
+   "name": "Pearl River"
+  },
+  {
+   "id": "825",
+   "name": "Pearl River Central - MS - MHSAA"
+  },
+  {
+   "id": "836",
+   "name": "Pensacola Catholic - FL - FHSAA"
+  },
+  {
+   "id": "829",
+   "name": "Perkiomen Valley - PA - PIAA"
+  },
+  {
+   "id": "476",
+   "name": "Phoenix"
+  },
+  {
+   "id": "810",
+   "name": "Picayune - MS - MHSAA"
+  },
+  {
+   "id": "477",
+   "name": "Pickering"
+  },
+  {
+   "id": "478",
+   "name": "Pine"
+  },
+  {
+   "id": "479",
+   "name": "Pine Prairie"
+  },
+  {
+   "id": "480",
+   "name": "Pineville"
+  },
+  {
+   "id": "481",
+   "name": "Pitkin"
+  },
+  {
+   "id": "482",
+   "name": "Plain Dealing"
+  },
+  {
+   "id": "483",
+   "name": "Plainview"
+  },
+  {
+   "id": "484",
+   "name": "Plaquemine"
+  },
+  {
+   "id": "592",
+   "name": "Pleasant Hill"
+  },
+  {
+   "id": "486",
+   "name": "Ponchatoula"
+  },
+  {
+   "id": "487",
+   "name": "Pope John Paul II"
+  },
+  {
+   "id": "488",
+   "name": "Port Allen"
+  },
+  {
+   "id": "489",
+   "name": "Port Barre"
+  },
+  {
+   "id": "720",
+   "name": "Prairieville"
+  },
+  {
+   "id": "721",
+   "name": "Providence Classical Academy"
+  },
+  {
+   "id": "490",
+   "name": "Quitman"
+  },
+  {
+   "id": "492",
+   "name": "Rapides"
+  },
+  {
+   "id": "493",
+   "name": "Rayne"
+  },
+  {
+   "id": "494",
+   "name": "Rayville"
+  },
+  {
+   "id": "495",
+   "name": "Red River"
+  },
+  {
+   "id": "498",
+   "name": "Reeves"
+  },
+  {
+   "id": "500",
+   "name": "Richwood"
+  },
+  {
+   "id": "502",
+   "name": "Ringgold"
+  },
+  {
+   "id": "503",
+   "name": "Riverdale"
+  },
+  {
+   "id": "504",
+   "name": "Riverside Academy"
+  },
+  {
+   "id": "505",
+   "name": "Rosepine"
+  },
+  {
+   "id": "507",
+   "name": "Ruston"
+  },
+  {
+   "id": "508",
+   "name": "Sacred Heart"
+  },
+  {
+   "id": "509",
+   "name": "Saline"
+  },
+  {
+   "id": "510",
+   "name": "Salmen"
+  },
+  {
+   "id": "385",
+   "name": "Sam Houston"
+  },
+  {
+   "id": "647",
+   "name": "Sarah T. Reed"
+  },
+  {
+   "id": "512",
+   "name": "Scotlandville"
+  },
+  {
+   "id": "515",
+   "name": "Simpson"
+  },
+  {
+   "id": "516",
+   "name": "Simsboro"
+  },
+  {
+   "id": "517",
+   "name": "Singer"
+  },
+  {
+   "id": "491",
+   "name": "Slaughter Community Charter"
+  },
+  {
+   "id": "518",
+   "name": "Slidell"
+  },
+  {
+   "id": "616",
+   "name": "Sophie B. Wright"
+  },
+  {
+   "id": "519",
+   "name": "South Beauregard"
+  },
+  {
+   "id": "520",
+   "name": "South Cameron"
+  },
+  {
+   "id": "521",
+   "name": "South Lafourche"
+  },
+  {
+   "id": "522",
+   "name": "South Plaquemines"
+  },
+  {
+   "id": "523",
+   "name": "South Terrebonne"
+  },
+  {
+   "id": "524",
+   "name": "Southern Lab"
+  },
+  {
+   "id": "697",
+   "name": "Southside"
+  },
+  {
+   "id": "525",
+   "name": "Southwood"
+  },
+  {
+   "id": "818",
+   "name": "Spanish Fort - AL - AHSAA"
+  },
+  {
+   "id": "527",
+   "name": "Springfield"
+  },
+  {
+   "id": "529",
+   "name": "St. Amant"
+  },
+  {
+   "id": "530",
+   "name": "St. Charles"
+  },
+  {
+   "id": "531",
+   "name": "St. Edmund"
+  },
+  {
+   "id": "532",
+   "name": "St. Frederick"
+  },
+  {
+   "id": "533",
+   "name": "St. Helena College & Career Acad."
+  },
+  {
+   "id": "534",
+   "name": "St. James"
+  },
+  {
+   "id": "535",
+   "name": "St. John"
+  },
+  {
+   "id": "536",
+   "name": "St. Joseph's - Plaucheville"
+  },
+  {
+   "id": "537",
+   "name": "St. Joseph's Academy"
+  },
+  {
+   "id": "587",
+   "name": "St. Katharine Drexel"
+  },
+  {
+   "id": "538",
+   "name": "St. Louis Catholic"
+  },
+  {
+   "id": "539",
+   "name": "St. Martin's Episcopal"
+  },
+  {
+   "id": "540",
+   "name": "St. Martinville"
+  },
+  {
+   "id": "541",
+   "name": "St. Mary's"
+  },
+  {
+   "id": "542",
+   "name": "St. Mary's Academy"
+  },
+  {
+   "id": "543",
+   "name": "St. Michael the Archangel"
+  },
+  {
+   "id": "815",
+   "name": "St. Pius X - GA - GHSA"
+  },
+  {
+   "id": "544",
+   "name": "St. Scholastica"
+  },
+  {
+   "id": "545",
+   "name": "St. Thomas Aquinas"
+  },
+  {
+   "id": "546",
+   "name": "St. Thomas More"
+  },
+  {
+   "id": "547",
+   "name": "Stanley"
+  },
+  {
+   "id": "548",
+   "name": "Starks"
+  },
+  {
+   "id": "549",
+   "name": "Sterlington"
+  },
+  {
+   "id": "550",
+   "name": "Sulphur"
+  },
+  {
+   "id": "551",
+   "name": "Summerfield"
+  },
+  {
+   "id": "830",
+   "name": "Sunlake - FL - FHSAA"
+  },
+  {
+   "id": "554",
+   "name": "Tensas"
+  },
+  {
+   "id": "555",
+   "name": "Terrebonne"
+  },
+  {
+   "id": "809",
+   "name": "Terry - MS - MHSAA"
+  },
+  {
+   "id": "556",
+   "name": "Teurlings Catholic"
+  },
+  {
+   "id": "601",
+   "name": "The Willow School"
+  },
+  {
+   "id": "557",
+   "name": "Thibodaux"
+  },
+  {
+   "id": "715",
+   "name": "Thomas Jefferson"
+  },
+  {
+   "id": "822",
+   "name": "Timpson - TX - UIL"
+  },
+  {
+   "id": "558",
+   "name": "Tioga"
+  },
+  {
+   "id": "820",
+   "name": "Tishomingo County - MS - MHSAA"
+  },
+  {
+   "id": "816",
+   "name": "Tylertown - MS - MHSAA"
+  },
+  {
+   "id": "346",
+   "name": "Union Parish"
+  },
+  {
+   "id": "559",
+   "name": "University Lab"
+  },
+  {
+   "id": "560",
+   "name": "Ursuline Academy"
+  },
+  {
+   "id": "561",
+   "name": "Vandebilt Catholic"
+  },
+  {
+   "id": "562",
+   "name": "Varnado"
+  },
+  {
+   "id": "563",
+   "name": "Vermilion Catholic"
+  },
+  {
+   "id": "564",
+   "name": "Vidalia"
+  },
+  {
+   "id": "593",
+   "name": "Ville Platte"
+  },
+  {
+   "id": "565",
+   "name": "Vinton"
+  },
+  {
+   "id": "566",
+   "name": "Walker"
+  },
+  {
+   "id": "703",
+   "name": "Walter L. Cohen"
+  },
+  {
+   "id": "329",
+   "name": "Warren Easton"
+  },
+  {
+   "id": "569",
+   "name": "Washington-Marion"
+  },
+  {
+   "id": "806",
+   "name": "Waskom - TX - UIL"
+  },
+  {
+   "id": "570",
+   "name": "Welsh"
+  },
+  {
+   "id": "571",
+   "name": "West Feliciana"
+  },
+  {
+   "id": "572",
+   "name": "West Jefferson"
+  },
+  {
+   "id": "573",
+   "name": "West Monroe"
+  },
+  {
+   "id": "811",
+   "name": "West Orange-Stark - TX - UIL"
+  },
+  {
+   "id": "574",
+   "name": "West Ouachita"
+  },
+  {
+   "id": "575",
+   "name": "West St. John"
+  },
+  {
+   "id": "576",
+   "name": "West St. Mary"
+  },
+  {
+   "id": "577",
+   "name": "Westgate"
+  },
+  {
+   "id": "578",
+   "name": "Westlake"
+  },
+  {
+   "id": "579",
+   "name": "Westminster Christian"
+  },
+  {
+   "id": "580",
+   "name": "Weston"
+  },
+  {
+   "id": "581",
+   "name": "White Castle"
+  },
+  {
+   "id": "583",
+   "name": "Winnfield"
+  },
+  {
+   "id": "584",
+   "name": "Woodlawn - B.R."
+  },
+  {
+   "id": "585",
+   "name": "Woodlawn - Shrev."
+  },
+  {
+   "id": "813",
+   "name": "Word of God Academy"
+  },
+  {
+   "id": "586",
+   "name": "Wossman"
+  },
+  {
+   "id": "833",
+   "name": "Xaverian - NY - NYCHSAA"
+  },
+  {
+   "id": "722",
+   "name": "Young Audiences Charter"
+  },
+  {
+   "id": "588",
+   "name": "Zachary"
+  },
+  {
+   "id": "589",
+   "name": "Zwolle"
+  }
+ ]
+}

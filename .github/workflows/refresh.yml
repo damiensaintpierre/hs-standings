@@ -59,7 +59,7 @@ jobs:
               raise SystemExit("robots.txt does not disallow indexing")
           print("page checks ok", len(html))
           PY
-          git add index.html data/standings.json data/raw_all.json
+          git add index.html data/standings.json data/raw_all.json lhsaa_directory.json
           if git diff --cached --quiet; then
             echo "No change in the published files."
           else

@@ -14,6 +14,8 @@ python3 scrape.py && python3 build_html.py
 
 Records count games LHSAA lists as W or L, including tournament games. Cancelled and postponed (LHSAA code P) are not counted. Any other result code is shown as LHSAA sent it and is not counted. A past date with no result is labeled pending.
 
+An expanded schedule shows the opponent's overall W-L for the same gender when that opponent's name matches one LHSAA school exactly (`at Thibodaux (2-2)`). Schools outside the four parishes are included. Out-of-state and unmatched names are left blank, and those names are printed when the page is built. `lhsaa_directory.json` is the school list from the latest scrape.
+
 If a school's fetch fails, the schedule comes back empty, or the counted record or the number of games drops by 3 or more, that school keeps its previous data. A run that had to do that still publishes the complete page, then exits with an error so the failure is visible. If a school would be missing entirely, or if LHSAA could not be refreshed at all, nothing is written and the live page stays as it was.
 
 V.B. Glencoe Charter is on the boys list only. LHSAA does not list a girls team.

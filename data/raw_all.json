@@ -1,5 +1,5 @@
 {
- "scraped_at": "2026-12-02T04:31:12+00:00",
+ "scraped_at": "2026-12-02T06:02:52+00:00",
  "season": "2026-27",
  "source": "LHSAA (lhsaaonline.org)",
  "boys": {
@@ -12401,11 +12401,11 @@
      "flag": null,
      "tournament": null,
      "ha": "H",
-     "result": null,
+     "result": "W",
      "ot": "No",
-     "score": null,
-     "pts_for": null,
-     "pts_against": null,
+     "score": "60-16",
+     "pts_for": 60,
+     "pts_against": 16,
      "raw": [
       "3.",
       "Central Lafourche",
@@ -12417,9 +12417,9 @@
       "",
       "1",
       "H",
-      "",
+      "W",
       "No",
-      ""
+      "60-16"
      ]
     },
     {
@@ -13113,10 +13113,10 @@
      ]
     }
    ],
-   "html_len": 44425,
+   "html_len": 44431,
    "school_id": "289",
    "record": {
-    "w": 1,
+    "w": 2,
     "l": 1,
     "other_results": 1
    }
@@ -21149,11 +21149,11 @@
      "flag": null,
      "tournament": null,
      "ha": "A",
-     "result": null,
+     "result": "L",
      "ot": "No",
-     "score": null,
-     "pts_for": null,
-     "pts_against": null,
+     "score": "16-60",
+     "pts_for": 16,
+     "pts_against": 60,
      "raw": [
       "1.",
       "Morgan City",
@@ -21165,9 +21165,9 @@
       "",
       "1",
       "A",
-      "",
+      "L",
       "No",
-      ""
+      "16-60"
      ]
     },
     {
@@ -21741,11 +21741,11 @@
      ]
     }
    ],
-   "html_len": 35548,
+   "html_len": 35554,
    "school_id": "441",
    "record": {
     "w": 0,
-    "l": 0,
+    "l": 1,
     "other_results": 0
    }
   },
@@ -25241,6 +25241,1229 @@
     "other_results": 0
    }
   }
+ },
+ "opponent_records": {
+  "boys": {
+   "Central Lafourche": {
+    "w": 4,
+    "l": 0,
+    "school_id": "67"
+   },
+   "South Lafourche": {
+    "w": 1,
+    "l": 2,
+    "school_id": "305"
+   },
+   "Thibodaux": {
+    "w": 2,
+    "l": 2,
+    "school_id": "341"
+   },
+   "E.D. White": {
+    "w": 0,
+    "l": 0,
+    "school_id": "365"
+   },
+   "A.J. Ellender": {
+    "w": 2,
+    "l": 1,
+    "school_id": "112"
+   },
+   "H.L. Bourgeois": {
+    "w": 0,
+    "l": 3,
+    "school_id": "41"
+   },
+   "South Terrebonne": {
+    "w": 1,
+    "l": 0,
+    "school_id": "307"
+   },
+   "Terrebonne": {
+    "w": 0,
+    "l": 2,
+    "school_id": "339"
+   },
+   "Vandebilt Catholic": {
+    "w": 0,
+    "l": 0,
+    "school_id": "344"
+   },
+   "Houma Christian": {
+    "w": 0,
+    "l": 0,
+    "school_id": "167"
+   },
+   "Covenant Christian": {
+    "w": 0,
+    "l": 0,
+    "school_id": "399"
+   },
+   "Berwick": {
+    "w": 1,
+    "l": 0,
+    "school_id": "31"
+   },
+   "Centerville": {
+    "w": 0,
+    "l": 1,
+    "school_id": "63"
+   },
+   "Franklin": {
+    "w": 0,
+    "l": 0,
+    "school_id": "132"
+   },
+   "Morgan City": {
+    "w": 0,
+    "l": 1,
+    "school_id": "226"
+   },
+   "Patterson": {
+    "w": 2,
+    "l": 2,
+    "school_id": "256"
+   },
+   "West St. Mary": {
+    "w": 0,
+    "l": 0,
+    "school_id": "359"
+   },
+   "Central Catholic": {
+    "w": 0,
+    "l": 0,
+    "school_id": "66"
+   },
+   "Hanson Memorial": {
+    "w": 0,
+    "l": 1,
+    "school_id": "153"
+   },
+   "V.B. Glencoe Charter": {
+    "w": 0,
+    "l": 3,
+    "school_id": "526"
+   },
+   "Destrehan": {
+    "w": 1,
+    "l": 1,
+    "school_id": "92"
+   },
+   "Hahnville": {
+    "w": 0,
+    "l": 0,
+    "school_id": "150"
+   },
+   "Brusly": {
+    "w": 3,
+    "l": 1,
+    "school_id": "45"
+   },
+   "Crescent City": {
+    "w": 0,
+    "l": 1,
+    "school_id": "81"
+   },
+   "Assumption": {
+    "w": 1,
+    "l": 0,
+    "school_id": "16"
+   },
+   "Maurepas": {
+    "w": 0,
+    "l": 6,
+    "school_id": "215"
+   },
+   "St. James": {
+    "w": 0,
+    "l": 0,
+    "school_id": "319"
+   },
+   "Catholic - N.I.": {
+    "w": 2,
+    "l": 1,
+    "school_id": "59"
+   },
+   "Grand Isle": {
+    "w": 0,
+    "l": 0,
+    "school_id": "144"
+   },
+   "East St. John": {
+    "w": 2,
+    "l": 1,
+    "school_id": "106"
+   },
+   "St. John": {
+    "w": 1,
+    "l": 0,
+    "school_id": "320"
+   },
+   "Denham Springs": {
+    "w": 2,
+    "l": 1,
+    "school_id": "88"
+   },
+   "Southside": {
+    "w": 0,
+    "l": 2,
+    "school_id": "509"
+   },
+   "Covington": {
+    "w": 2,
+    "l": 1,
+    "school_id": "79"
+   },
+   "Salmen": {
+    "w": 0,
+    "l": 4,
+    "school_id": "294"
+   },
+   "Pearl River": {
+    "w": 3,
+    "l": 1,
+    "school_id": "258"
+   },
+   "The Willow School": {
+    "w": 1,
+    "l": 3,
+    "school_id": "205"
+   },
+   "St. Amant": {
+    "w": 1,
+    "l": 1,
+    "school_id": "313"
+   },
+   "Slidell": {
+    "w": 2,
+    "l": 0,
+    "school_id": "302"
+   },
+   "St. Augustine": {
+    "w": 1,
+    "l": 1,
+    "school_id": "314"
+   },
+   "Thrive Academy": {
+    "w": 1,
+    "l": 1,
+    "school_id": "424"
+   },
+   "East Ascension": {
+    "w": 0,
+    "l": 1,
+    "school_id": "102"
+   },
+   "Lutcher": {
+    "w": 0,
+    "l": 0,
+    "school_id": "206"
+   },
+   "St. Martin's Episcopal": {
+    "w": 4,
+    "l": 0,
+    "school_id": "323"
+   },
+   "Walter L. Cohen": {
+    "w": 1,
+    "l": 1,
+    "school_id": "519"
+   },
+   "North Vermilion": {
+    "w": 2,
+    "l": 2,
+    "school_id": "237"
+   },
+   "Haynes Academy": {
+    "w": 3,
+    "l": 1,
+    "school_id": "374"
+   },
+   "Jewel Sumner": {
+    "w": 0,
+    "l": 4,
+    "school_id": "335"
+   },
+   "Kenner Discovery Health Science": {
+    "w": 0,
+    "l": 4,
+    "school_id": "417"
+   },
+   "Riverside Academy": {
+    "w": 0,
+    "l": 0,
+    "school_id": "288"
+   },
+   "Patrick Taylor - Science/Tech.": {
+    "w": 1,
+    "l": 0,
+    "school_id": "337"
+   },
+   "St. Charles": {
+    "w": 1,
+    "l": 0,
+    "school_id": "315"
+   },
+   "Pope John Paul II": {
+    "w": 2,
+    "l": 2,
+    "school_id": "271"
+   },
+   "Beau Chene": {
+    "w": 0,
+    "l": 3,
+    "school_id": "25"
+   },
+   "West Feliciana": {
+    "w": 0,
+    "l": 1,
+    "school_id": "354"
+   },
+   "Plaquemine": {
+    "w": 1,
+    "l": 1,
+    "school_id": "268"
+   },
+   "Donaldsonville": {
+    "w": 1,
+    "l": 1,
+    "school_id": "94"
+   },
+   "Parkview Baptist": {
+    "w": 0,
+    "l": 1,
+    "school_id": "254"
+   },
+   "Natchitoches Central": {
+    "w": 3,
+    "l": 0,
+    "school_id": "228"
+   },
+   "Sulphur": {
+    "w": 3,
+    "l": 0,
+    "school_id": "333"
+   },
+   "Archbishop Rummel": {
+    "w": 1,
+    "l": 0,
+    "school_id": "10"
+   },
+   "Jesuit": {
+    "w": 1,
+    "l": 2,
+    "school_id": "179"
+   },
+   "Sarah T. Reed": {
+    "w": 0,
+    "l": 0,
+    "school_id": "419"
+   },
+   "Lakeshore": {
+    "w": 1,
+    "l": 2,
+    "school_id": "389"
+   },
+   "East Iberville": {
+    "w": 2,
+    "l": 0,
+    "school_id": "104"
+   },
+   "John F. Kennedy": {
+    "w": 0,
+    "l": 2,
+    "school_id": "30"
+   },
+   "Lord Beaconsfield Landry": {
+    "w": 0,
+    "l": 2,
+    "school_id": "350"
+   },
+   "West St. John": {
+    "w": 0,
+    "l": 0,
+    "school_id": "358"
+   },
+   "Bonnabel": {
+    "w": 2,
+    "l": 0,
+    "school_id": "39"
+   },
+   "Belle Chasse": {
+    "w": 1,
+    "l": 3,
+    "school_id": "28"
+   },
+   "Tara": {
+    "w": 0,
+    "l": 3,
+    "school_id": "336"
+   },
+   "Ascension Christian": {
+    "w": 1,
+    "l": 3,
+    "school_id": "13"
+   },
+   "Northlake Christian": {
+    "w": 1,
+    "l": 0,
+    "school_id": "239"
+   },
+   "Phoenix": {
+    "w": 2,
+    "l": 4,
+    "school_id": "260"
+   },
+   "Prairieville": {
+    "w": 4,
+    "l": 0,
+    "school_id": "536"
+   },
+   "Thomas Jefferson": {
+    "w": 0,
+    "l": 1,
+    "school_id": "375"
+   },
+   "Helix Mentorship Academy": {
+    "w": 0,
+    "l": 1,
+    "school_id": "403"
+   },
+   "Central Private": {
+    "w": 0,
+    "l": 0,
+    "school_id": "510"
+   },
+   "Pine": {
+    "w": 0,
+    "l": 1,
+    "school_id": "262"
+   },
+   "Ascension Catholic": {
+    "w": 0,
+    "l": 0,
+    "school_id": "12"
+   },
+   "Sophie B. Wright": {
+    "w": 1,
+    "l": 0,
+    "school_id": "395"
+   },
+   "Jefferson Rise Charter": {
+    "w": 0,
+    "l": 1,
+    "school_id": "520"
+   },
+   "Highland Baptist": {
+    "w": 1,
+    "l": 2,
+    "school_id": "310"
+   },
+   "La. School for Deaf": {
+    "w": 1,
+    "l": 5,
+    "school_id": "188"
+   },
+   "False River": {
+    "w": 0,
+    "l": 3,
+    "school_id": "515"
+   },
+   "Delcambre": {
+    "w": 1,
+    "l": 0,
+    "school_id": "85"
+   },
+   "Dunham": {
+    "w": 0,
+    "l": 0,
+    "school_id": "100"
+   },
+   "Erath": {
+    "w": 3,
+    "l": 0,
+    "school_id": "117"
+   },
+   "Acadiana Christian": {
+    "w": 0,
+    "l": 2,
+    "school_id": "705"
+   },
+   "Jeanerette": {
+    "w": 0,
+    "l": 0,
+    "school_id": "175"
+   },
+   "Westminster Christian - Lafayette": {
+    "w": 0,
+    "l": 0,
+    "school_id": "527"
+   },
+   "Vermilion Catholic": {
+    "w": 0,
+    "l": 1,
+    "school_id": "346"
+   },
+   "Ascension Episcopal": {
+    "w": 1,
+    "l": 2,
+    "school_id": "14"
+   },
+   "New Iberia": {
+    "w": 0,
+    "l": 0,
+    "school_id": "231"
+   },
+   "St. Martinville": {
+    "w": 0,
+    "l": 2,
+    "school_id": "324"
+   },
+   "Loreauville": {
+    "w": 0,
+    "l": 0,
+    "school_id": "203"
+   },
+   "Lafayette Christian": {
+    "w": 0,
+    "l": 0,
+    "school_id": "392"
+   },
+   "Abramson": {
+    "w": 0,
+    "l": 2,
+    "school_id": "401"
+   },
+   "Acadiana": {
+    "w": 0,
+    "l": 0,
+    "school_id": "2"
+   },
+   "White Castle": {
+    "w": 0,
+    "l": 3,
+    "school_id": "364"
+   },
+   "Peabody": {
+    "w": 2,
+    "l": 0,
+    "school_id": "257"
+   },
+   "LaGrange": {
+    "w": 0,
+    "l": 4,
+    "school_id": "191"
+   },
+   "David Thibodaux": {
+    "w": 2,
+    "l": 1,
+    "school_id": "34"
+   },
+   "Port Allen": {
+    "w": 2,
+    "l": 0,
+    "school_id": "272"
+   },
+   "Dutchtown": {
+    "w": 1,
+    "l": 2,
+    "school_id": "101"
+   },
+   "Isidore Newman": {
+    "w": 1,
+    "l": 3,
+    "school_id": "232"
+   },
+   "Acadiana Renaissance Charter": {
+    "w": 1,
+    "l": 3,
+    "school_id": "528"
+   },
+   "Abbeville": {
+    "w": 4,
+    "l": 0,
+    "school_id": "384"
+   },
+   "Gueydan": {
+    "w": 0,
+    "l": 1,
+    "school_id": "148"
+   },
+   "Kaplan": {
+    "w": 0,
+    "l": 0,
+    "school_id": "182"
+   },
+   "South Cameron": {
+    "w": 1,
+    "l": 1,
+    "school_id": "304"
+   },
+   "South Beauregard": {
+    "w": 0,
+    "l": 1,
+    "school_id": "303"
+   },
+   "Episcopal of Acadiana": {
+    "w": 1,
+    "l": 7,
+    "school_id": "115"
+   },
+   "Lacassine": {
+    "w": 6,
+    "l": 1,
+    "school_id": "189"
+   },
+   "Hathaway": {
+    "w": 8,
+    "l": 1,
+    "school_id": "155"
+   },
+   "McDonogh #35": {
+    "w": 5,
+    "l": 0,
+    "school_id": "216"
+   },
+   "De La Salle": {
+    "w": 2,
+    "l": 1,
+    "school_id": "84"
+   },
+   "Brother Martin": {
+    "w": 2,
+    "l": 0,
+    "school_id": "44"
+   },
+   "Central - B.R.": {
+    "w": 1,
+    "l": 1,
+    "school_id": "64"
+   },
+   "Woodlawn - B.R.": {
+    "w": 1,
+    "l": 2,
+    "school_id": "367"
+   },
+   "George Washington Carver": {
+    "w": 1,
+    "l": 1,
+    "school_id": "56"
+   },
+   "Riverdale": {
+    "w": 0,
+    "l": 2,
+    "school_id": "287"
+   },
+   "Edna Karr": {
+    "w": 1,
+    "l": 1,
+    "school_id": "183"
+   },
+   "Amite": {
+    "w": 0,
+    "l": 0,
+    "school_id": "6"
+   },
+   "Archbishop Shaw": {
+    "w": 3,
+    "l": 1,
+    "school_id": "11"
+   }
+  },
+  "girls": {
+   "Central Lafourche": {
+    "w": 2,
+    "l": 1,
+    "school_id": "289"
+   },
+   "South Lafourche": {
+    "w": 1,
+    "l": 1,
+    "school_id": "521"
+   },
+   "Thibodaux": {
+    "w": 2,
+    "l": 0,
+    "school_id": "557"
+   },
+   "E.D. White": {
+    "w": 3,
+    "l": 0,
+    "school_id": "582"
+   },
+   "A.J. Ellender": {
+    "w": 0,
+    "l": 0,
+    "school_id": "334"
+   },
+   "H.L. Bourgeois": {
+    "w": 2,
+    "l": 1,
+    "school_id": "265"
+   },
+   "South Terrebonne": {
+    "w": 2,
+    "l": 0,
+    "school_id": "523"
+   },
+   "Terrebonne": {
+    "w": 0,
+    "l": 0,
+    "school_id": "555"
+   },
+   "Vandebilt Catholic": {
+    "w": 0,
+    "l": 3,
+    "school_id": "561"
+   },
+   "Houma Christian": {
+    "w": 0,
+    "l": 0,
+    "school_id": "619"
+   },
+   "Covenant Christian": {
+    "w": 0,
+    "l": 1,
+    "school_id": "622"
+   },
+   "Berwick": {
+    "w": 2,
+    "l": 0,
+    "school_id": "256"
+   },
+   "Centerville": {
+    "w": 0,
+    "l": 1,
+    "school_id": "692"
+   },
+   "Franklin": {
+    "w": 0,
+    "l": 1,
+    "school_id": "353"
+   },
+   "Morgan City": {
+    "w": 0,
+    "l": 1,
+    "school_id": "441"
+   },
+   "Patterson": {
+    "w": 0,
+    "l": 1,
+    "school_id": "472"
+   },
+   "West St. Mary": {
+    "w": 0,
+    "l": 0,
+    "school_id": "576"
+   },
+   "Central Catholic": {
+    "w": 0,
+    "l": 1,
+    "school_id": "288"
+   },
+   "Hanson Memorial": {
+    "w": 1,
+    "l": 0,
+    "school_id": "373"
+   },
+   "Destrehan": {
+    "w": 3,
+    "l": 0,
+    "school_id": "313"
+   },
+   "Hahnville": {
+    "w": 1,
+    "l": 1,
+    "school_id": "370"
+   },
+   "Carencro": {
+    "w": 2,
+    "l": 1,
+    "school_id": "278"
+   },
+   "West St. John": {
+    "w": 0,
+    "l": 1,
+    "school_id": "575"
+   },
+   "East Iberville": {
+    "w": 0,
+    "l": 2,
+    "school_id": "326"
+   },
+   "Salmen": {
+    "w": 2,
+    "l": 1,
+    "school_id": "510"
+   },
+   "Booker T. Washington - N.O.": {
+    "w": 2,
+    "l": 0,
+    "school_id": "646"
+   },
+   "St. Scholastica": {
+    "w": 0,
+    "l": 1,
+    "school_id": "544"
+   },
+   "St. Mary's Academy": {
+    "w": 0,
+    "l": 1,
+    "school_id": "542"
+   },
+   "Maurepas": {
+    "w": 0,
+    "l": 2,
+    "school_id": "429"
+   },
+   "St. James": {
+    "w": 1,
+    "l": 2,
+    "school_id": "534"
+   },
+   "Jennings": {
+    "w": 4,
+    "l": 0,
+    "school_id": "394"
+   },
+   "East St. John": {
+    "w": 0,
+    "l": 4,
+    "school_id": "328"
+   },
+   "St. John": {
+    "w": 2,
+    "l": 0,
+    "school_id": "535"
+   },
+   "John F. Kennedy": {
+    "w": 0,
+    "l": 3,
+    "school_id": "216"
+   },
+   "Madison Prep": {
+    "w": 3,
+    "l": 1,
+    "school_id": "626"
+   },
+   "Kenner Discovery Health Science": {
+    "w": 1,
+    "l": 3,
+    "school_id": "645"
+   },
+   "Mt. Carmel": {
+    "w": 2,
+    "l": 2,
+    "school_id": "442"
+   },
+   "Lutcher": {
+    "w": 1,
+    "l": 1,
+    "school_id": "420"
+   },
+   "Chalmette": {
+    "w": 0,
+    "l": 4,
+    "school_id": "290"
+   },
+   "Albany": {
+    "w": 2,
+    "l": 2,
+    "school_id": "232"
+   },
+   "Southside": {
+    "w": 2,
+    "l": 1,
+    "school_id": "697"
+   },
+   "Assumption": {
+    "w": 1,
+    "l": 1,
+    "school_id": "241"
+   },
+   "Isidore Newman": {
+    "w": 2,
+    "l": 1,
+    "school_id": "448"
+   },
+   "Archbishop Chapelle": {
+    "w": 1,
+    "l": 2,
+    "school_id": "237"
+   },
+   "Dominican": {
+    "w": 0,
+    "l": 4,
+    "school_id": "315"
+   },
+   "Lakeshore": {
+    "w": 1,
+    "l": 2,
+    "school_id": "611"
+   },
+   "Fontainebleau": {
+    "w": 5,
+    "l": 0,
+    "school_id": "351"
+   },
+   "East Ascension": {
+    "w": 2,
+    "l": 1,
+    "school_id": "324"
+   },
+   "Walker": {
+    "w": 2,
+    "l": 1,
+    "school_id": "566"
+   },
+   "Edna Karr": {
+    "w": 1,
+    "l": 2,
+    "school_id": "398"
+   },
+   "Slidell": {
+    "w": 3,
+    "l": 0,
+    "school_id": "518"
+   },
+   "St. Amant": {
+    "w": 3,
+    "l": 1,
+    "school_id": "529"
+   },
+   "Glen Oaks": {
+    "w": 1,
+    "l": 0,
+    "school_id": "360"
+   },
+   "Lafayette": {
+    "w": 1,
+    "l": 3,
+    "school_id": "405"
+   },
+   "Dunham": {
+    "w": 3,
+    "l": 2,
+    "school_id": "322"
+   },
+   "New Iberia": {
+    "w": 1,
+    "l": 0,
+    "school_id": "447"
+   },
+   "Haynes Academy": {
+    "w": 0,
+    "l": 0,
+    "school_id": "599"
+   },
+   "Warren Easton": {
+    "w": 0,
+    "l": 2,
+    "school_id": "329"
+   },
+   "De La Salle": {
+    "w": 1,
+    "l": 0,
+    "school_id": "306"
+   },
+   "Westgate": {
+    "w": 1,
+    "l": 1,
+    "school_id": "577"
+   },
+   "Plaquemine": {
+    "w": 0,
+    "l": 4,
+    "school_id": "484"
+   },
+   "Riverside Academy": {
+    "w": 0,
+    "l": 0,
+    "school_id": "504"
+   },
+   "Donaldsonville": {
+    "w": 0,
+    "l": 1,
+    "school_id": "316"
+   },
+   "John Curtis Christian": {
+    "w": 2,
+    "l": 1,
+    "school_id": "305"
+   },
+   "Mandeville": {
+    "w": 2,
+    "l": 2,
+    "school_id": "423"
+   },
+   "Covington": {
+    "w": 1,
+    "l": 2,
+    "school_id": "301"
+   },
+   "Dutchtown": {
+    "w": 1,
+    "l": 3,
+    "school_id": "323"
+   },
+   "Sophie B. Wright": {
+    "w": 1,
+    "l": 2,
+    "school_id": "616"
+   },
+   "Baker": {
+    "w": 0,
+    "l": 2,
+    "school_id": "246"
+   },
+   "Prairieville": {
+    "w": 1,
+    "l": 3,
+    "school_id": "720"
+   },
+   "Ponchatoula": {
+    "w": 3,
+    "l": 1,
+    "school_id": "486"
+   },
+   "Zachary": {
+    "w": 1,
+    "l": 2,
+    "school_id": "588"
+   },
+   "North Vermilion": {
+    "w": 3,
+    "l": 1,
+    "school_id": "453"
+   },
+   "St. Thomas More": {
+    "w": 4,
+    "l": 0,
+    "school_id": "546"
+   },
+   "White Castle": {
+    "w": 1,
+    "l": 3,
+    "school_id": "581"
+   },
+   "George Washington Carver": {
+    "w": 2,
+    "l": 1,
+    "school_id": "280"
+   },
+   "Central Private": {
+    "w": 1,
+    "l": 0,
+    "school_id": "694"
+   },
+   "Northshore": {
+    "w": 3,
+    "l": 1,
+    "school_id": "456"
+   },
+   "St. Charles": {
+    "w": 1,
+    "l": 0,
+    "school_id": "530"
+   },
+   "Ascension Christian": {
+    "w": 1,
+    "l": 0,
+    "school_id": "240"
+   },
+   "Northlake Christian": {
+    "w": 1,
+    "l": 1,
+    "school_id": "455"
+   },
+   "Phoenix": {
+    "w": 1,
+    "l": 4,
+    "school_id": "476"
+   },
+   "Acadiana Christian": {
+    "w": 0,
+    "l": 1,
+    "school_id": "803"
+   },
+   "Acadiana": {
+    "w": 3,
+    "l": 0,
+    "school_id": "230"
+   },
+   "Helix Mentorship Academy": {
+    "w": 0,
+    "l": 0,
+    "school_id": "724"
+   },
+   "Metairie Park Country Day": {
+    "w": 0,
+    "l": 0,
+    "school_id": "436"
+   },
+   "Ascension Catholic": {
+    "w": 1,
+    "l": 2,
+    "school_id": "239"
+   },
+   "East Jefferson": {
+    "w": 3,
+    "l": 0,
+    "school_id": "327"
+   },
+   "Walter L. Cohen": {
+    "w": 0,
+    "l": 1,
+    "school_id": "703"
+   },
+   "Highland Baptist": {
+    "w": 0,
+    "l": 2,
+    "school_id": "526"
+   },
+   "La. School for Deaf": {
+    "w": 0,
+    "l": 2,
+    "school_id": "403"
+   },
+   "Capitol": {
+    "w": 2,
+    "l": 0,
+    "school_id": "614"
+   },
+   "False River": {
+    "w": 0,
+    "l": 0,
+    "school_id": "344"
+   },
+   "Delcambre": {
+    "w": 0,
+    "l": 1,
+    "school_id": "307"
+   },
+   "The Willow School": {
+    "w": 0,
+    "l": 1,
+    "school_id": "601"
+   },
+   "Ascension Episcopal": {
+    "w": 0,
+    "l": 1,
+    "school_id": "597"
+   },
+   "Erath": {
+    "w": 1,
+    "l": 2,
+    "school_id": "338"
+   },
+   "David Thibodaux": {
+    "w": 3,
+    "l": 0,
+    "school_id": "222"
+   },
+   "Catholic - N.I.": {
+    "w": 0,
+    "l": 1,
+    "school_id": "282"
+   },
+   "Jeanerette": {
+    "w": 0,
+    "l": 2,
+    "school_id": "392"
+   },
+   "Vermilion Catholic": {
+    "w": 2,
+    "l": 1,
+    "school_id": "563"
+   },
+   "Gueydan": {
+    "w": 0,
+    "l": 1,
+    "school_id": "368"
+   },
+   "St. Martinville": {
+    "w": 0,
+    "l": 1,
+    "school_id": "540"
+   },
+   "Lafayette Christian": {
+    "w": 2,
+    "l": 0,
+    "school_id": "613"
+   },
+   "Port Allen": {
+    "w": 0,
+    "l": 1,
+    "school_id": "488"
+   },
+   "Lafayette Renaissance Charter Academy": {
+    "w": 0,
+    "l": 0,
+    "school_id": "717"
+   },
+   "Acadiana Renaissance Charter": {
+    "w": 2,
+    "l": 1,
+    "school_id": "710"
+   },
+   "North Iberville": {
+    "w": 0,
+    "l": 0,
+    "school_id": "712"
+   },
+   "Cabrini": {
+    "w": 2,
+    "l": 1,
+    "school_id": "272"
+   },
+   "John Ehret": {
+    "w": 2,
+    "l": 0,
+    "school_id": "332"
+   },
+   "Ursuline Academy": {
+    "w": 0,
+    "l": 1,
+    "school_id": "560"
+   },
+   "Hammond": {
+    "w": 0,
+    "l": 3,
+    "school_id": "372"
+   },
+   "McDonogh #35": {
+    "w": 0,
+    "l": 2,
+    "school_id": "430"
+   },
+   "McKinley": {
+    "w": 1,
+    "l": 2,
+    "school_id": "433"
+   },
+   "Eleanor McMain": {
+    "w": 0,
+    "l": 2,
+    "school_id": "434"
+   },
+   "Acad. of Sacred Heart - N.O.": {
+    "w": 2,
+    "l": 0,
+    "school_id": "229"
+   }
+  }
+ },
+ "unmatched_opponents": {
+  "boys": [],
+  "girls": []
+ },
+ "out_of_state_opponents": {
+  "boys": [
+   "Harrison Central - MS - MHSAA"
+  ],
+  "girls": [
+   "Spanish Fort - AL - AHSAA"
+  ]
  },
  "problems": []
 }

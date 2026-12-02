@@ -1,0 +1,222 @@
+[
+ {
+  "lhsaa_name": "Central Lafourche",
+  "parish": "Lafourche",
+  "city": "Raceland",
+  "type": "public",
+  "sources": [
+   "LHSAA School Directory (https://www.lhsaa.org/school-directory) city field",
+   "https://en.wikipedia.org/wiki/List_of_high_schools_in_Louisiana"
+  ]
+ },
+ {
+  "lhsaa_name": "South Lafourche",
+  "parish": "Lafourche",
+  "city": "Cut Off",
+  "type": "public",
+  "sources": [
+   "LHSAA School Directory (https://www.lhsaa.org/school-directory) city field",
+   "https://en.wikipedia.org/wiki/List_of_high_schools_in_Louisiana"
+  ]
+ },
+ {
+  "lhsaa_name": "Thibodaux",
+  "parish": "Lafourche",
+  "city": "Thibodaux",
+  "type": "public",
+  "sources": [
+   "LHSAA School Directory (https://www.lhsaa.org/school-directory) city field",
+   "https://en.wikipedia.org/wiki/List_of_high_schools_in_Louisiana"
+  ]
+ },
+ {
+  "lhsaa_name": "E.D. White",
+  "parish": "Lafourche",
+  "city": "Thibodaux",
+  "type": "private",
+  "sources": [
+   "LHSAA School Directory (https://www.lhsaa.org/school-directory) city field",
+   "https://en.wikipedia.org/wiki/List_of_high_schools_in_Louisiana"
+  ]
+ },
+ {
+  "lhsaa_name": "A.J. Ellender",
+  "parish": "Terrebonne",
+  "city": "Houma",
+  "type": "public",
+  "sources": [
+   "LHSAA School Directory (https://www.lhsaa.org/school-directory) city field",
+   "https://en.wikipedia.org/wiki/List_of_high_schools_in_Louisiana"
+  ]
+ },
+ {
+  "lhsaa_name": "H.L. Bourgeois",
+  "parish": "Terrebonne",
+  "city": "Gray",
+  "type": "public",
+  "sources": [
+   "LHSAA School Directory (https://www.lhsaa.org/school-directory) city field",
+   "https://en.wikipedia.org/wiki/List_of_high_schools_in_Louisiana"
+  ]
+ },
+ {
+  "lhsaa_name": "South Terrebonne",
+  "parish": "Terrebonne",
+  "city": "Bourg",
+  "type": "public",
+  "sources": [
+   "LHSAA School Directory (https://www.lhsaa.org/school-directory) city field",
+   "https://en.wikipedia.org/wiki/List_of_high_schools_in_Louisiana"
+  ]
+ },
+ {
+  "lhsaa_name": "Terrebonne",
+  "parish": "Terrebonne",
+  "city": "Houma",
+  "type": "public",
+  "sources": [
+   "LHSAA School Directory (https://www.lhsaa.org/school-directory) city field",
+   "https://en.wikipedia.org/wiki/List_of_high_schools_in_Louisiana"
+  ]
+ },
+ {
+  "lhsaa_name": "Vandebilt Catholic",
+  "parish": "Terrebonne",
+  "city": "Houma",
+  "type": "private",
+  "sources": [
+   "LHSAA School Directory (https://www.lhsaa.org/school-directory) city field",
+   "https://en.wikipedia.org/wiki/List_of_high_schools_in_Louisiana"
+  ]
+ },
+ {
+  "lhsaa_name": "Houma Christian",
+  "parish": "Terrebonne",
+  "city": "Houma",
+  "type": "private",
+  "sources": [
+   "LHSAA School Directory (https://www.lhsaa.org/school-directory) city field",
+   "https://en.wikipedia.org/wiki/List_of_high_schools_in_Louisiana"
+  ]
+ },
+ {
+  "lhsaa_name": "Covenant Christian",
+  "parish": "Terrebonne",
+  "city": "Houma",
+  "type": "private",
+  "sources": [
+   "LHSAA School Directory (https://www.lhsaa.org/school-directory) city field",
+   "https://en.wikipedia.org/wiki/List_of_high_schools_in_Louisiana"
+  ]
+ },
+ {
+  "lhsaa_name": "Berwick",
+  "parish": "St. Mary",
+  "city": "Berwick",
+  "type": "public",
+  "sources": [
+   "LHSAA School Directory (https://www.lhsaa.org/school-directory) city field",
+   "https://en.wikipedia.org/wiki/List_of_high_schools_in_Louisiana"
+  ]
+ },
+ {
+  "lhsaa_name": "Centerville",
+  "parish": "St. Mary",
+  "city": "Centerville",
+  "type": "public",
+  "sources": [
+   "LHSAA School Directory (https://www.lhsaa.org/school-directory) city field",
+   "https://en.wikipedia.org/wiki/List_of_high_schools_in_Louisiana"
+  ]
+ },
+ {
+  "lhsaa_name": "Franklin",
+  "parish": "St. Mary",
+  "city": "Franklin",
+  "type": "public",
+  "sources": [
+   "LHSAA School Directory (https://www.lhsaa.org/school-directory) city field",
+   "https://en.wikipedia.org/wiki/List_of_high_schools_in_Louisiana"
+  ]
+ },
+ {
+  "lhsaa_name": "Morgan City",
+  "parish": "St. Mary",
+  "city": "Morgan City",
+  "type": "public",
+  "sources": [
+   "LHSAA School Directory (https://www.lhsaa.org/school-directory) city field",
+   "https://en.wikipedia.org/wiki/List_of_high_schools_in_Louisiana"
+  ]
+ },
+ {
+  "lhsaa_name": "Patterson",
+  "parish": "St. Mary",
+  "city": "Patterson",
+  "type": "public",
+  "sources": [
+   "LHSAA School Directory (https://www.lhsaa.org/school-directory) city field",
+   "https://en.wikipedia.org/wiki/List_of_high_schools_in_Louisiana"
+  ]
+ },
+ {
+  "lhsaa_name": "West St. Mary",
+  "parish": "St. Mary",
+  "city": "Baldwin",
+  "type": "public",
+  "sources": [
+   "LHSAA School Directory (https://www.lhsaa.org/school-directory) city field",
+   "https://en.wikipedia.org/wiki/List_of_high_schools_in_Louisiana"
+  ]
+ },
+ {
+  "lhsaa_name": "Central Catholic",
+  "parish": "St. Mary",
+  "city": "Morgan City",
+  "type": "private",
+  "sources": [
+   "LHSAA School Directory (https://www.lhsaa.org/school-directory) city field",
+   "https://en.wikipedia.org/wiki/List_of_high_schools_in_Louisiana"
+  ]
+ },
+ {
+  "lhsaa_name": "Hanson Memorial",
+  "parish": "St. Mary",
+  "city": "Franklin",
+  "type": "private",
+  "sources": [
+   "LHSAA School Directory (https://www.lhsaa.org/school-directory) city field",
+   "https://en.wikipedia.org/wiki/List_of_high_schools_in_Louisiana"
+  ]
+ },
+ {
+  "lhsaa_name": "V.B. Glencoe Charter",
+  "parish": "St. Mary",
+  "city": "Franklin",
+  "type": "charter",
+  "sources": [
+   "LHSAA School Directory (https://www.lhsaa.org/school-directory) city field",
+   "https://en.wikipedia.org/wiki/List_of_high_schools_in_Louisiana"
+  ]
+ },
+ {
+  "lhsaa_name": "Destrehan",
+  "parish": "St. Charles",
+  "city": "Destrehan",
+  "type": "public",
+  "sources": [
+   "LHSAA School Directory (https://www.lhsaa.org/school-directory) city field",
+   "https://en.wikipedia.org/wiki/List_of_high_schools_in_Louisiana"
+  ]
+ },
+ {
+  "lhsaa_name": "Hahnville",
+  "parish": "St. Charles",
+  "city": "Boutte",
+  "type": "public",
+  "sources": [
+   "LHSAA School Directory (https://www.lhsaa.org/school-directory) city field",
+   "https://en.wikipedia.org/wiki/List_of_high_schools_in_Louisiana"
+  ]
+ }
+]

@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+*.tmp
+data/*.tmp
+data/scrape_status.json
+index.html.tmp

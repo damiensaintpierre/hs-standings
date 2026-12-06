@@ -1,11 +1,14 @@
 name: Refresh standings
 
-# 18:00 UTC Friday is 12:00 PM America/Chicago during standard time (CST, UTC-6).
-# During daylight time (CDT) it runs at 1 PM CT.
+# Every day at 10:00 PM America/Chicago. GitHub accepts an IANA timezone on a
+# schedule, so this cron is Central time, not UTC, and it follows daylight
+# saving time (10 PM CST in winter, 10 PM CDT in summer). 10 PM is outside
+# the spring-forward gap, so the clock change does not move this run.
 # GitHub may start a scheduled job a few minutes late.
 on:
   schedule:
-    - cron: "0 18 * * 5"
+    - cron: "0 22 * * *"
+      timezone: "America/Chicago"
   workflow_dispatch:
 
 permissions:

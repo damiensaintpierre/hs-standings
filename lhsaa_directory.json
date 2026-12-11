@@ -690,6 +690,10 @@
    "name": "Gibsland-Coleman"
   },
   {
+   "id": "818",
+   "name": "Giles County - TN - TSSAA"
+  },
+  {
    "id": "140",
    "name": "Glen Oaks"
   },
@@ -1034,6 +1038,10 @@
    "name": "LaSalle"
   },
   {
+   "id": "819",
+   "name": "Lawrence County - TN - TSSAA"
+  },
+  {
    "id": "794",
    "name": "Layton - UT - UHSAA"
   },
@@ -1046,12 +1054,20 @@
    "name": "LeFlore Magnet - AL - AHSAA"
   },
   {
+   "id": "823",
+   "name": "Legacy School of Sport Sciences - TX - TCSAAL"
+  },
+  {
    "id": "793",
    "name": "Lehi - UT - UHSAA"
   },
   {
    "id": "197",
    "name": "Liberty"
+  },
+  {
+   "id": "821",
+   "name": "Liberty-Eylau - TX - UIL"
   },
   {
    "id": "805",
@@ -1148,6 +1164,10 @@
   {
    "id": "214",
    "name": "Marksville"
+  },
+  {
+   "id": "820",
+   "name": "Marshall - TX - UIL"
   },
   {
    "id": "215",
@@ -1354,6 +1374,10 @@
    "name": "Parkway"
   },
   {
+   "id": "816",
+   "name": "Pass Christian - MS - MHSAA"
+  },
+  {
    "id": "337",
    "name": "Patrick Taylor - Science/Tech."
   },
@@ -1392,6 +1416,10 @@
   {
    "id": "262",
    "name": "Pine"
+  },
+  {
+   "id": "822",
+   "name": "Pine Bluff - AR - AAA"
   },
   {
    "id": "263",
@@ -1624,6 +1652,10 @@
   {
    "id": "309",
    "name": "Southwood"
+  },
+  {
+   "id": "817",
+   "name": "Spencer County - KY - KHSAA"
   },
   {
    "id": "311",
@@ -3038,6 +3070,10 @@
   {
    "id": "469",
    "name": "Ouachita Parish"
+  },
+  {
+   "id": "841",
+   "name": "Our Lady Academy - MS - MHSAA"
   },
   {
    "id": "470",

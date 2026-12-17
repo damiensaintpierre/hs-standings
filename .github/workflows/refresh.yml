@@ -1,11 +1,13 @@
 name: Refresh standings
 
-# 18:00 UTC Friday is 12:00 PM America/Chicago during standard time (CST, UTC-6).
-# During daylight time (CDT) it runs at 1 PM CT.
+# Nightly at 8:00 PM America/Chicago. GitHub cron is UTC only, so two entries:
+# 02:00 UTC = 8 PM CST (Nov-Mar), 01:00 UTC = 8 PM CDT (Mar-Nov).
+# The guard step below skips whichever one is not 8 PM local that night.
 # GitHub may start a scheduled job a few minutes late.
 on:
   schedule:
-    - cron: "0 18 * * 5"
+    - cron: "0 2 * * *"
+    - cron: "0 1 * * *"
   workflow_dispatch:
 
 permissions:
@@ -20,15 +22,29 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
+      - name: Only run at 8 PM Central
+        id: gate
+        run: |
+          off=$(TZ=America/Chicago date +%z)
+          sched="${{ github.event.schedule }}"
+          skip=false
+          if [ "$sched" = "0 2 * * *" ] && [ "$off" != "-0600" ]; then skip=true; fi
+          if [ "$sched" = "0 1 * * *" ] && [ "$off" != "-0500" ]; then skip=true; fi
+          echo "skip=$skip" >> "$GITHUB_OUTPUT"
+          echo "schedule='$sched' offset=$off skip=$skip"
+
       - name: Checkout
+        if: steps.gate.outputs.skip != 'true'
         uses: actions/checkout@v4
         with:
           ref: main
 
       - name: Check the safety tests
+        if: steps.gate.outputs.skip != 'true'
         run: python3 -m unittest discover -s tests -v
 
       - name: Scrape LHSAA and rebuild
+        if: steps.gate.outputs.skip != 'true'
         run: |
           set -uo pipefail
           python3 -u scrape.py

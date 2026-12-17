@@ -1,5 +1,5 @@
 {
- "scraped_at": "2026-12-11T19:06:22+00:00",
+ "scraped_at": "2026-12-17T04:12:26+00:00",
  "season": "2026-27",
  "source": "LHSAA (lhsaaonline.org)",
  "boys": {
@@ -255,11 +255,11 @@
      "flag": null,
      "tournament": null,
      "ha": "H",
-     "result": null,
+     "result": "W",
      "ot": "No",
-     "score": null,
-     "pts_for": null,
-     "pts_against": null,
+     "score": "64-40",
+     "pts_for": 64,
+     "pts_against": 40,
      "raw": [
       "9.",
       "Central Lafourche",
@@ -271,9 +271,9 @@
       "",
       "1",
       "H",
-      "",
+      "W",
       "No",
-      ""
+      "64-40"
      ]
     },
     {
@@ -285,11 +285,11 @@
      "flag": null,
      "tournament": null,
      "ha": "H",
-     "result": null,
+     "result": "W",
      "ot": "No",
-     "score": null,
-     "pts_for": null,
-     "pts_against": null,
+     "score": "59-47",
+     "pts_for": 59,
+     "pts_against": 47,
      "raw": [
       "10.",
       "Central Lafourche",
@@ -301,9 +301,9 @@
       "",
       "1",
       "H",
-      "",
+      "W",
       "No",
-      ""
+      "59-47"
      ]
     },
     {
@@ -727,10 +727,10 @@
      ]
     }
    ],
-   "html_len": 42879,
+   "html_len": 42892,
    "school_id": "67",
    "record": {
-    "w": 7,
+    "w": 9,
     "l": 0,
     "other_results": 2
    }
@@ -897,11 +897,11 @@
      "flag": null,
      "tournament": null,
      "ha": "H",
-     "result": null,
+     "result": "L",
      "ot": "No",
-     "score": null,
-     "pts_for": null,
-     "pts_against": null,
+     "score": "49-72",
+     "pts_for": 49,
+     "pts_against": 72,
      "raw": [
       "6.",
       "South Lafourche",
@@ -913,9 +913,9 @@
       "",
       "1",
       "H",
-      "",
+      "L",
       "No",
-      ""
+      "49-72"
      ]
     },
     {
@@ -927,11 +927,11 @@
      "flag": null,
      "tournament": null,
      "ha": "A",
-     "result": null,
+     "result": "L",
      "ot": "No",
-     "score": null,
-     "pts_for": null,
-     "pts_against": null,
+     "score": "47-59",
+     "pts_for": 47,
+     "pts_against": 59,
      "raw": [
       "7.",
       "South Lafourche",
@@ -943,9 +943,9 @@
       "",
       "1",
       "A",
-      "",
+      "L",
       "No",
-      ""
+      "47-59"
      ]
     },
     {
@@ -1429,11 +1429,11 @@
      ]
     }
    ],
-   "html_len": 40740,
+   "html_len": 40753,
    "school_id": "305",
    "record": {
     "w": 1,
-    "l": 4,
+    "l": 6,
     "other_results": 0
    }
   },
@@ -1621,6 +1621,66 @@
      ]
     },
     {
+     "date": "2026-12-11",
+     "time": "4:00 PM",
+     "dow": "Fri",
+     "opponent": "St. Amant",
+     "opp_class": "5-5A",
+     "flag": "T",
+     "tournament": "East Ascension 12/10/26 - 12/12/26 (612 East Worthy Street Gonzales, LA 70737)",
+     "ha": "A",
+     "result": "L",
+     "ot": "No",
+     "score": "45-62",
+     "pts_for": 45,
+     "pts_against": 62,
+     "raw": [
+      "7.",
+      "Thibodaux",
+      "7-5A",
+      "12/11/2026 4:00:00 PM Fri",
+      "St. Amant",
+      "5-5A",
+      "T",
+      "East Ascension 12/10/26 - 12/12/26 (612 East Worthy Street Gonzales, LA 70737)",
+      "1",
+      "A",
+      "L",
+      "No",
+      "45-62"
+     ]
+    },
+    {
+     "date": "2026-12-12",
+     "time": "4:30 PM",
+     "dow": "Sat",
+     "opponent": "Donaldsonville",
+     "opp_class": "9-2A",
+     "flag": "T",
+     "tournament": "East Ascension 12/10/26 - 12/12/26 (612 East Worthy Street Gonzales, LA 70737)",
+     "ha": "A",
+     "result": "W",
+     "ot": "No",
+     "score": "48-57",
+     "pts_for": 48,
+     "pts_against": 57,
+     "raw": [
+      "8.",
+      "Thibodaux",
+      "7-5A",
+      "12/12/2026 4:30:00 PM Sat",
+      "Donaldsonville",
+      "9-2A",
+      "T",
+      "East Ascension 12/10/26 - 12/12/26 (612 East Worthy Street Gonzales, LA 70737)",
+      "1",
+      "A",
+      "W",
+      "No",
+      "48-57"
+     ]
+    },
+    {
      "date": "2026-12-15",
      "time": "7:00 PM",
      "dow": "Tue",
@@ -1629,13 +1689,13 @@
      "flag": null,
      "tournament": null,
      "ha": "A",
-     "result": null,
+     "result": "L",
      "ot": "No",
-     "score": null,
-     "pts_for": null,
-     "pts_against": null,
+     "score": "26-65",
+     "pts_for": 26,
+     "pts_against": 65,
      "raw": [
-      "7.",
+      "9.",
       "Thibodaux",
       "7-5A",
       "12/15/2026 7:00:00 PM Tue",
@@ -1645,9 +1705,9 @@
       "",
       "1",
       "A",
-      "",
+      "L",
       "No",
-      ""
+      "26-65"
      ]
     },
     {
@@ -1665,7 +1725,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "8.",
+      "10.",
       "Thibodaux",
       "7-5A",
       "12/21/2026 6:00:00 PM Mon",
@@ -1695,7 +1755,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "9.",
+      "11.",
       "Thibodaux",
       "7-5A",
       "1/11/2027 6:30:00 PM Mon",
@@ -1725,7 +1785,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "10.",
+      "12.",
       "Thibodaux",
       "7-5A",
       "1/12/2027 6:00:00 PM Tue",
@@ -1755,7 +1815,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "11.",
+      "13.",
       "Thibodaux",
       "7-5A",
       "1/15/2027 7:00:00 PM Fri",
@@ -1785,7 +1845,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "12.",
+      "14.",
       "Thibodaux",
       "7-5A",
       "1/20/2027 6:00:00 PM Wed",
@@ -1815,7 +1875,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "13.",
+      "15.",
       "Thibodaux",
       "7-5A",
       "1/22/2027 6:00:00 PM Fri",
@@ -1845,7 +1905,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "14.",
+      "16.",
       "Thibodaux",
       "7-5A",
       "1/26/2027 7:30:00 PM Tue",
@@ -1875,7 +1935,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "15.",
+      "17.",
       "Thibodaux",
       "7-5A",
       "1/28/2027 7:00:00 PM Thu",
@@ -1905,7 +1965,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "16.",
+      "18.",
       "Thibodaux",
       "7-5A",
       "2/2/2027 7:00:00 PM Tue",
@@ -1935,7 +1995,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "17.",
+      "19.",
       "Thibodaux",
       "7-5A",
       "2/5/2027 7:00:00 PM Fri",
@@ -1965,7 +2025,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "18.",
+      "20.",
       "Thibodaux",
       "7-5A",
       "2/8/2027 7:00:00 PM Mon",
@@ -1995,7 +2055,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "19.",
+      "21.",
       "Thibodaux",
       "7-5A",
       "2/12/2027 7:30:00 PM Fri",
@@ -2025,7 +2085,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "20.",
+      "22.",
       "Thibodaux",
       "7-5A",
       "2/16/2027 7:00:00 PM Tue",
@@ -2055,7 +2115,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "21.",
+      "23.",
       "Thibodaux",
       "7-5A",
       "2/18/2027 5:30:00 PM Thu",
@@ -2071,11 +2131,11 @@
      ]
     }
    ],
-   "html_len": 38879,
+   "html_len": 42025,
    "school_id": "341",
    "record": {
-    "w": 4,
-    "l": 2,
+    "w": 5,
+    "l": 4,
     "other_results": 0
    }
   },
@@ -2683,7 +2743,7 @@
      ]
     }
    ],
-   "html_len": 36087,
+   "html_len": 36088,
    "school_id": "365",
    "record": {
     "w": 0,
@@ -2883,11 +2943,11 @@
      "flag": "T",
      "tournament": "Centerville 12/09/26 - 12/11/26 (9225 HWY 182 Centerville, LA 70522)",
      "ha": "A",
-     "result": null,
+     "result": "W",
      "ot": "No",
-     "score": null,
-     "pts_for": null,
-     "pts_against": null,
+     "score": "58-44",
+     "pts_for": 58,
+     "pts_against": 44,
      "raw": [
       "7.",
       "A.J. Ellender",
@@ -2899,9 +2959,9 @@
       "Centerville 12/09/26 - 12/11/26 (9225 HWY 182 Centerville, LA 70522)",
       "1",
       "A",
-      "",
+      "W",
       "No",
-      ""
+      "58-44"
      ]
     },
     {
@@ -2913,11 +2973,11 @@
      "flag": null,
      "tournament": null,
      "ha": "A",
-     "result": null,
+     "result": "L",
      "ot": "No",
-     "score": null,
-     "pts_for": null,
-     "pts_against": null,
+     "score": "44-47",
+     "pts_for": 44,
+     "pts_against": 47,
      "raw": [
       "8.",
       "A.J. Ellender",
@@ -2929,9 +2989,9 @@
       "",
       "1",
       "A",
-      "",
+      "L",
       "No",
-      ""
+      "44-47"
      ]
     },
     {
@@ -3265,11 +3325,11 @@
      ]
     }
    ],
-   "html_len": 37031,
+   "html_len": 37044,
    "school_id": "112",
    "record": {
-    "w": 3,
-    "l": 2,
+    "w": 4,
+    "l": 3,
     "other_results": 1
    }
   },
@@ -3487,6 +3547,36 @@
      ]
     },
     {
+     "date": "2026-12-18",
+     "time": "8:00 PM",
+     "dow": "Fri",
+     "opponent": "C.E. Byrd",
+     "opp_class": "1-5A",
+     "flag": "T",
+     "tournament": "H.L. Bourgeois 12/17/26 - 12/19/26 (#1 Reservation Court Gray, LA 70359)",
+     "ha": "A",
+     "result": null,
+     "ot": "No",
+     "score": null,
+     "pts_for": null,
+     "pts_against": null,
+     "raw": [
+      "8.",
+      "H.L. Bourgeois",
+      "7-5A",
+      "12/18/2026 8:00:00 PM Fri",
+      "C.E. Byrd",
+      "1-5A",
+      "T",
+      "H.L. Bourgeois 12/17/26 - 12/19/26 (#1 Reservation Court Gray, LA 70359)",
+      "1",
+      "A",
+      "",
+      "No",
+      ""
+     ]
+    },
+    {
      "date": "2026-12-22",
      "time": "7:00 PM",
      "dow": "Tue",
@@ -3501,7 +3591,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "8.",
+      "9.",
       "H.L. Bourgeois",
       "7-5A",
       "12/22/2026 7:00:00 PM Tue",
@@ -3531,7 +3621,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "9.",
+      "10.",
       "H.L. Bourgeois",
       "7-5A",
       "1/5/2027 6:30:00 PM Tue",
@@ -3561,7 +3651,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "10.",
+      "11.",
       "H.L. Bourgeois",
       "7-5A",
       "1/8/2027 7:30:00 PM Fri",
@@ -3591,7 +3681,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "11.",
+      "12.",
       "H.L. Bourgeois",
       "7-5A",
       "1/12/2027 5:30:00 PM Tue",
@@ -3621,7 +3711,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "12.",
+      "13.",
       "H.L. Bourgeois",
       "7-5A",
       "1/15/2027 7:30:00 PM Fri",
@@ -3651,7 +3741,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "13.",
+      "14.",
       "H.L. Bourgeois",
       "7-5A",
       "1/19/2027 7:30:00 PM Tue",
@@ -3681,7 +3771,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "14.",
+      "15.",
       "H.L. Bourgeois",
       "7-5A",
       "1/22/2027 7:30:00 PM Fri",
@@ -3711,7 +3801,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "15.",
+      "16.",
       "H.L. Bourgeois",
       "7-5A",
       "1/26/2027 7:30:00 PM Tue",
@@ -3741,7 +3831,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "16.",
+      "17.",
       "H.L. Bourgeois",
       "7-5A",
       "1/29/2027 7:30:00 PM Fri",
@@ -3771,7 +3861,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "17.",
+      "18.",
       "H.L. Bourgeois",
       "7-5A",
       "2/2/2027 7:30:00 PM Tue",
@@ -3801,7 +3891,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "18.",
+      "19.",
       "H.L. Bourgeois",
       "7-5A",
       "2/4/2027 7:30:00 PM Thu",
@@ -3831,7 +3921,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "19.",
+      "20.",
       "H.L. Bourgeois",
       "7-5A",
       "2/10/2027 7:30:00 PM Wed",
@@ -3861,7 +3951,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "20.",
+      "21.",
       "H.L. Bourgeois",
       "7-5A",
       "2/12/2027 7:30:00 PM Fri",
@@ -3891,7 +3981,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "21.",
+      "22.",
       "H.L. Bourgeois",
       "7-5A",
       "2/16/2027 7:00:00 PM Tue",
@@ -3921,7 +4011,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "22.",
+      "23.",
       "H.L. Bourgeois",
       "7-5A",
       "2/19/2027 6:00:00 PM Fri",
@@ -3937,7 +4027,7 @@
      ]
     }
    ],
-   "html_len": 41118,
+   "html_len": 43205,
    "school_id": "41",
    "record": {
     "w": 3,
@@ -4107,11 +4197,11 @@
      "flag": null,
      "tournament": null,
      "ha": "H",
-     "result": null,
+     "result": "L",
      "ot": "No",
-     "score": null,
-     "pts_for": null,
-     "pts_against": null,
+     "score": "53-59",
+     "pts_for": 53,
+     "pts_against": 59,
      "raw": [
       "6.",
       "South Terrebonne",
@@ -4123,9 +4213,9 @@
       "",
       "1",
       "H",
-      "",
+      "L",
       "No",
-      ""
+      "53-59"
      ]
     },
     {
@@ -4519,11 +4609,11 @@
      ]
     }
    ],
-   "html_len": 34868,
+   "html_len": 34875,
    "school_id": "307",
    "record": {
     "w": 3,
-    "l": 2,
+    "l": 3,
     "other_results": 0
    }
   },
@@ -4681,6 +4771,36 @@
      ]
     },
     {
+     "date": "2026-12-11",
+     "time": "5:15 PM",
+     "dow": "Fri",
+     "opponent": "Acadiana",
+     "opp_class": "3-5A",
+     "flag": "T",
+     "tournament": "Centerville 12/09/26 - 12/11/26 (9225 HWY 182 Centerville, LA 70522)",
+     "ha": "A",
+     "result": "L",
+     "ot": "No",
+     "score": "42-47",
+     "pts_for": 42,
+     "pts_against": 47,
+     "raw": [
+      "6.",
+      "Terrebonne",
+      "7-5A",
+      "12/11/2026 5:15:00 PM Fri",
+      "Acadiana",
+      "3-5A",
+      "T",
+      "Centerville 12/09/26 - 12/11/26 (9225 HWY 182 Centerville, LA 70522)",
+      "1",
+      "A",
+      "L",
+      "No",
+      "42-47"
+     ]
+    },
+    {
      "date": "2026-12-15",
      "time": "7:00 PM",
      "dow": "Tue",
@@ -4689,13 +4809,13 @@
      "flag": null,
      "tournament": null,
      "ha": "A",
-     "result": null,
+     "result": "L",
      "ot": "No",
-     "score": null,
-     "pts_for": null,
-     "pts_against": null,
+     "score": "57-58",
+     "pts_for": 57,
+     "pts_against": 58,
      "raw": [
-      "6.",
+      "7.",
       "Terrebonne",
       "7-5A",
       "12/15/2026 7:00:00 PM Tue",
@@ -4703,6 +4823,36 @@
       "9-4A",
       "",
       "",
+      "1",
+      "A",
+      "L",
+      "No",
+      "57-58"
+     ]
+    },
+    {
+     "date": "2026-12-19",
+     "time": "3:00 PM",
+     "dow": "Sat",
+     "opponent": "C.E. Byrd",
+     "opp_class": "1-5A",
+     "flag": "T",
+     "tournament": "H.L. Bourgeois 12/17/26 - 12/19/26 (#1 Reservation Court Gray, LA 70359)",
+     "ha": "A",
+     "result": null,
+     "ot": "No",
+     "score": null,
+     "pts_for": null,
+     "pts_against": null,
+     "raw": [
+      "8.",
+      "Terrebonne",
+      "7-5A",
+      "12/19/2026 3:00:00 PM Sat",
+      "C.E. Byrd",
+      "1-5A",
+      "T",
+      "H.L. Bourgeois 12/17/26 - 12/19/26 (#1 Reservation Court Gray, LA 70359)",
       "1",
       "A",
       "",
@@ -4725,7 +4875,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "7.",
+      "9.",
       "Terrebonne",
       "7-5A",
       "1/5/2027 6:00:00 PM Tue",
@@ -4755,7 +4905,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "8.",
+      "10.",
       "Terrebonne",
       "7-5A",
       "1/12/2027 6:00:00 PM Tue",
@@ -4785,7 +4935,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "9.",
+      "11.",
       "Terrebonne",
       "7-5A",
       "1/19/2027 6:00:00 PM Tue",
@@ -4815,7 +4965,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "10.",
+      "12.",
       "Terrebonne",
       "7-5A",
       "1/22/2027 7:30:00 PM Fri",
@@ -4845,7 +4995,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "11.",
+      "13.",
       "Terrebonne",
       "7-5A",
       "1/25/2027 7:00:00 PM Mon",
@@ -4875,7 +5025,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "12.",
+      "14.",
       "Terrebonne",
       "7-5A",
       "1/26/2027 7:00:00 PM Tue",
@@ -4905,7 +5055,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "13.",
+      "15.",
       "Terrebonne",
       "7-5A",
       "1/28/2027 7:00:00 PM Thu",
@@ -4935,7 +5085,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "14.",
+      "16.",
       "Terrebonne",
       "7-5A",
       "2/1/2027 6:30:00 PM Mon",
@@ -4965,7 +5115,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "15.",
+      "17.",
       "Terrebonne",
       "7-5A",
       "2/5/2027 7:00:00 PM Fri",
@@ -4995,7 +5145,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "16.",
+      "18.",
       "Terrebonne",
       "7-5A",
       "2/10/2027 7:00:00 PM Wed",
@@ -5025,7 +5175,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "17.",
+      "19.",
       "Terrebonne",
       "7-5A",
       "2/12/2027 6:00:00 PM Fri",
@@ -5055,7 +5205,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "18.",
+      "20.",
       "Terrebonne",
       "7-5A",
       "2/16/2027 7:00:00 PM Tue",
@@ -5071,11 +5221,11 @@
      ]
     }
    ],
-   "html_len": 33912,
+   "html_len": 37032,
    "school_id": "339",
    "record": {
     "w": 2,
-    "l": 3,
+    "l": 5,
     "other_results": 0
    }
   },
@@ -5173,6 +5323,36 @@
      ]
     },
     {
+     "date": "2026-12-11",
+     "time": "4:00 PM",
+     "dow": "Fri",
+     "opponent": "Franklin",
+     "opp_class": "8-2A",
+     "flag": "T",
+     "tournament": "Centerville 12/09/26 - 12/11/26 (9225 HWY 182 Centerville, LA 70522)",
+     "ha": "A",
+     "result": "L",
+     "ot": "No",
+     "score": "58-63",
+     "pts_for": 58,
+     "pts_against": 63,
+     "raw": [
+      "4.",
+      "Vandebilt Catholic",
+      "9-3A",
+      "12/11/2026 4:00:00 PM Fri",
+      "Franklin",
+      "8-2A",
+      "T",
+      "Centerville 12/09/26 - 12/11/26 (9225 HWY 182 Centerville, LA 70522)",
+      "1",
+      "A",
+      "L",
+      "No",
+      "58-63"
+     ]
+    },
+    {
      "date": "2026-12-14",
      "time": "5:30 PM",
      "dow": "Mon",
@@ -5181,13 +5361,13 @@
      "flag": null,
      "tournament": null,
      "ha": "H",
-     "result": null,
+     "result": "L",
      "ot": "No",
-     "score": null,
-     "pts_for": null,
-     "pts_against": null,
+     "score": "60-63",
+     "pts_for": 60,
+     "pts_against": 63,
      "raw": [
-      "4.",
+      "5.",
       "Vandebilt Catholic",
       "9-3A",
       "12/14/2026 5:30:00 PM Mon",
@@ -5197,9 +5377,9 @@
       "",
       "1",
       "H",
-      "",
+      "L",
       "No",
-      ""
+      "60-63"
      ]
     },
     {
@@ -5211,13 +5391,13 @@
      "flag": null,
      "tournament": null,
      "ha": "H",
-     "result": null,
+     "result": "W",
      "ot": "No",
-     "score": null,
-     "pts_for": null,
-     "pts_against": null,
+     "score": "79-47",
+     "pts_for": 79,
+     "pts_against": 47,
      "raw": [
-      "5.",
+      "6.",
       "Vandebilt Catholic",
       "9-3A",
       "12/15/2026 6:00:00 PM Tue",
@@ -5227,9 +5407,9 @@
       "",
       "1",
       "H",
-      "",
+      "W",
       "No",
-      ""
+      "79-47"
      ]
     },
     {
@@ -5247,7 +5427,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "6.",
+      "7.",
       "Vandebilt Catholic",
       "9-3A",
       "12/22/2026 6:00:00 PM Tue",
@@ -5277,7 +5457,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "7.",
+      "8.",
       "Vandebilt Catholic",
       "9-3A",
       "1/5/2027 6:00:00 PM Tue",
@@ -5307,7 +5487,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "8.",
+      "9.",
       "Vandebilt Catholic",
       "9-3A",
       "1/8/2027 7:30:00 PM Fri",
@@ -5337,7 +5517,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "9.",
+      "10.",
       "Vandebilt Catholic",
       "9-3A",
       "1/12/2027 7:00:00 PM Tue",
@@ -5367,7 +5547,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "10.",
+      "11.",
       "Vandebilt Catholic",
       "9-3A",
       "1/19/2027 6:00:00 PM Tue",
@@ -5397,7 +5577,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "11.",
+      "12.",
       "Vandebilt Catholic",
       "9-3A",
       "1/20/2027 6:00:00 PM Wed",
@@ -5427,7 +5607,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "12.",
+      "13.",
       "Vandebilt Catholic",
       "9-3A",
       "1/22/2027 6:00:00 PM Fri",
@@ -5457,7 +5637,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "13.",
+      "14.",
       "Vandebilt Catholic",
       "9-3A",
       "1/26/2027 7:00:00 PM Tue",
@@ -5487,7 +5667,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "14.",
+      "15.",
       "Vandebilt Catholic",
       "9-3A",
       "1/29/2027 7:00:00 PM Fri",
@@ -5517,7 +5697,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "15.",
+      "16.",
       "Vandebilt Catholic",
       "9-3A",
       "2/2/2027 7:00:00 PM Tue",
@@ -5547,7 +5727,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "16.",
+      "17.",
       "Vandebilt Catholic",
       "9-3A",
       "2/5/2027 7:00:00 PM Fri",
@@ -5577,7 +5757,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "17.",
+      "18.",
       "Vandebilt Catholic",
       "9-3A",
       "2/12/2027 7:00:00 PM Fri",
@@ -5607,7 +5787,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "18.",
+      "19.",
       "Vandebilt Catholic",
       "9-3A",
       "2/16/2027 6:00:00 PM Tue",
@@ -5623,11 +5803,11 @@
      ]
     }
    ],
-   "html_len": 35072,
+   "html_len": 36650,
    "school_id": "344",
    "record": {
-    "w": 2,
-    "l": 1,
+    "w": 3,
+    "l": 3,
     "other_results": 0
    }
   },
@@ -5763,11 +5943,11 @@
      "flag": null,
      "tournament": null,
      "ha": "A",
-     "result": null,
+     "result": "L",
      "ot": "No",
-     "score": null,
-     "pts_for": null,
-     "pts_against": null,
+     "score": "49-57",
+     "pts_for": 49,
+     "pts_against": 57,
      "raw": [
       "5.",
       "Houma Christian",
@@ -5779,9 +5959,9 @@
       "",
       "1",
       "A",
-      "",
+      "L",
       "No",
-      ""
+      "49-57"
      ]
     },
     {
@@ -5793,11 +5973,11 @@
      "flag": null,
      "tournament": null,
      "ha": "H",
-     "result": null,
+     "result": "W",
      "ot": "No",
-     "score": null,
-     "pts_for": null,
-     "pts_against": null,
+     "score": "39-38",
+     "pts_for": 39,
+     "pts_against": 38,
      "raw": [
       "6.",
       "Houma Christian",
@@ -5809,9 +5989,9 @@
       "",
       "1",
       "H",
-      "",
+      "W",
       "No",
-      ""
+      "39-38"
      ]
     },
     {
@@ -6205,11 +6385,11 @@
      ]
     }
    ],
-   "html_len": 34356,
+   "html_len": 34369,
    "school_id": "167",
    "record": {
-    "w": 0,
-    "l": 3,
+    "w": 1,
+    "l": 4,
     "other_results": 1
    }
   },
@@ -6285,11 +6465,11 @@
      "flag": null,
      "tournament": null,
      "ha": "A",
-     "result": null,
+     "result": "W",
      "ot": "No",
-     "score": null,
-     "pts_for": null,
-     "pts_against": null,
+     "score": "59-53",
+     "pts_for": 59,
+     "pts_against": 53,
      "raw": [
       "3.",
       "Covenant Christian",
@@ -6301,9 +6481,9 @@
       "",
       "1",
       "A",
-      "",
+      "W",
       "No",
-      ""
+      "59-53"
      ]
     },
     {
@@ -6847,10 +7027,10 @@
      ]
     }
    ],
-   "html_len": 38536,
+   "html_len": 38543,
    "school_id": "399",
    "record": {
-    "w": 0,
+    "w": 1,
     "l": 2,
     "other_results": 0
    }
@@ -6957,11 +7137,11 @@
      "flag": null,
      "tournament": null,
      "ha": "H",
-     "result": null,
+     "result": "W",
      "ot": "No",
-     "score": null,
-     "pts_for": null,
-     "pts_against": null,
+     "score": "64-25",
+     "pts_for": 64,
+     "pts_against": 25,
      "raw": [
       "4.",
       "Berwick",
@@ -6973,9 +7153,9 @@
       "",
       "1",
       "H",
-      "",
+      "W",
       "No",
-      ""
+      "64-25"
      ]
     },
     {
@@ -6987,11 +7167,11 @@
      "flag": null,
      "tournament": null,
      "ha": "A",
-     "result": null,
+     "result": "W",
      "ot": "No",
-     "score": null,
-     "pts_for": null,
-     "pts_against": null,
+     "score": "68-51",
+     "pts_for": 68,
+     "pts_against": 51,
      "raw": [
       "5.",
       "Berwick",
@@ -7003,9 +7183,9 @@
       "",
       "1",
       "A",
-      "",
+      "W",
       "No",
-      ""
+      "68-51"
      ]
     },
     {
@@ -7017,11 +7197,11 @@
      "flag": null,
      "tournament": null,
      "ha": "A",
-     "result": null,
+     "result": "W",
      "ot": "No",
-     "score": null,
-     "pts_for": null,
-     "pts_against": null,
+     "score": "49-45",
+     "pts_for": 49,
+     "pts_against": 45,
      "raw": [
       "6.",
       "Berwick",
@@ -7033,9 +7213,39 @@
       "",
       "1",
       "A",
-      "",
+      "W",
       "No",
-      ""
+      "49-45"
+     ]
+    },
+    {
+     "date": "2026-12-16",
+     "time": "6:40 PM",
+     "dow": "Wed",
+     "opponent": "Central Catholic",
+     "opp_class": "7-1A",
+     "flag": "T",
+     "tournament": "Hanson Memorial 12/16/26 - 12/19/26 (903 Anderson Street Franklin, LA 70538)",
+     "ha": "A",
+     "result": "L",
+     "ot": "No",
+     "score": "43-80",
+     "pts_for": 43,
+     "pts_against": 80,
+     "raw": [
+      "7.",
+      "Berwick",
+      "9-3A",
+      "12/16/2026 6:40:00 PM Wed",
+      "Central Catholic",
+      "7-1A",
+      "T",
+      "Hanson Memorial 12/16/26 - 12/19/26 (903 Anderson Street Franklin, LA 70538)",
+      "1",
+      "A",
+      "L",
+      "No",
+      "43-80"
      ]
     },
     {
@@ -7053,7 +7263,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "7.",
+      "8.",
       "Berwick",
       "9-3A",
       "1/5/2027 6:30:00 AM Tue",
@@ -7083,7 +7293,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "8.",
+      "9.",
       "Berwick",
       "9-3A",
       "1/8/2027 6:00:00 PM Fri",
@@ -7113,7 +7323,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "9.",
+      "10.",
       "Berwick",
       "9-3A",
       "1/12/2027 7:00:00 PM Tue",
@@ -7143,7 +7353,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "10.",
+      "11.",
       "Berwick",
       "9-3A",
       "1/14/2027 7:00:00 PM Thu",
@@ -7173,7 +7383,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "11.",
+      "12.",
       "Berwick",
       "9-3A",
       "1/18/2027 2:00:00 PM Mon",
@@ -7203,7 +7413,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "12.",
+      "13.",
       "Berwick",
       "9-3A",
       "1/19/2027 5:00:00 PM Tue",
@@ -7233,7 +7443,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "13.",
+      "14.",
       "Berwick",
       "9-3A",
       "1/21/2027 Thu",
@@ -7263,7 +7473,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "14.",
+      "15.",
       "Berwick",
       "9-3A",
       "1/22/2027 7:00:00 PM Fri",
@@ -7293,7 +7503,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "15.",
+      "16.",
       "Berwick",
       "9-3A",
       "1/26/2027 5:30:00 PM Tue",
@@ -7323,7 +7533,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "16.",
+      "17.",
       "Berwick",
       "9-3A",
       "1/28/2027 5:00:00 PM Thu",
@@ -7353,7 +7563,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "17.",
+      "18.",
       "Berwick",
       "9-3A",
       "1/29/2027 7:00:00 PM Fri",
@@ -7383,7 +7593,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "18.",
+      "19.",
       "Berwick",
       "9-3A",
       "2/2/2027 7:00:00 PM Tue",
@@ -7413,7 +7623,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "19.",
+      "20.",
       "Berwick",
       "9-3A",
       "2/3/2027 6:00:00 PM Wed",
@@ -7443,7 +7653,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "20.",
+      "21.",
       "Berwick",
       "9-3A",
       "2/5/2027 7:00:00 PM Fri",
@@ -7473,7 +7683,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "21.",
+      "22.",
       "Berwick",
       "9-3A",
       "2/8/2027 6:15:00 PM Mon",
@@ -7503,7 +7713,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "22.",
+      "23.",
       "Berwick",
       "9-3A",
       "2/11/2027 7:00:00 PM Thu",
@@ -7533,7 +7743,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "23.",
+      "24.",
       "Berwick",
       "9-3A",
       "2/12/2027 7:00:00 PM Fri",
@@ -7549,11 +7759,11 @@
      ]
     }
    ],
-   "html_len": 40396,
+   "html_len": 41985,
    "school_id": "31",
    "record": {
-    "w": 3,
-    "l": 0,
+    "w": 6,
+    "l": 1,
     "other_results": 0
    }
   },
@@ -7681,6 +7891,36 @@
      ]
     },
     {
+     "date": "2026-12-11",
+     "time": "6:30 PM",
+     "dow": "Fri",
+     "opponent": "Morgan City",
+     "opp_class": "8-4A",
+     "flag": "T",
+     "tournament": "Centerville 12/09/26 - 12/11/26 (9225 HWY 182 Centerville, LA 70522)",
+     "ha": "A",
+     "result": "W",
+     "ot": "No",
+     "score": "55-44",
+     "pts_for": 55,
+     "pts_against": 44,
+     "raw": [
+      "5.",
+      "Centerville",
+      "7-1A",
+      "12/11/2026 6:30:00 PM Fri",
+      "Morgan City",
+      "8-4A",
+      "T",
+      "Centerville 12/09/26 - 12/11/26 (9225 HWY 182 Centerville, LA 70522)",
+      "1",
+      "A",
+      "W",
+      "No",
+      "55-44"
+     ]
+    },
+    {
      "date": "2026-12-15",
      "time": "5:30 PM",
      "dow": "Tue",
@@ -7689,13 +7929,13 @@
      "flag": null,
      "tournament": null,
      "ha": "H",
-     "result": null,
+     "result": "L",
      "ot": "No",
-     "score": null,
-     "pts_for": null,
-     "pts_against": null,
+     "score": "45-49",
+     "pts_for": 45,
+     "pts_against": 49,
      "raw": [
-      "5.",
+      "6.",
       "Centerville",
       "7-1A",
       "12/15/2026 5:30:00 PM Tue",
@@ -7705,9 +7945,9 @@
       "",
       "1",
       "H",
-      "",
+      "L",
       "No",
-      ""
+      "45-49"
      ]
     },
     {
@@ -7725,7 +7965,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "6.",
+      "7.",
       "Centerville",
       "7-1A",
       "12/17/2026 6:00:00 PM Thu",
@@ -7755,7 +7995,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "7.",
+      "8.",
       "Centerville",
       "7-1A",
       "1/5/2027 6:30:00 PM Tue",
@@ -7785,7 +8025,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "8.",
+      "9.",
       "Centerville",
       "7-1A",
       "1/8/2027 Fri",
@@ -7815,7 +8055,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "9.",
+      "10.",
       "Centerville",
       "7-1A",
       "1/19/2027 7:00:00 PM Tue",
@@ -7845,7 +8085,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "10.",
+      "11.",
       "Centerville",
       "7-1A",
       "1/22/2027 6:00:00 PM Fri",
@@ -7875,7 +8115,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "11.",
+      "12.",
       "Centerville",
       "7-1A",
       "1/26/2027 Tue",
@@ -7905,7 +8145,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "12.",
+      "13.",
       "Centerville",
       "7-1A",
       "1/29/2027 7:00:00 PM Fri",
@@ -7935,7 +8175,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "13.",
+      "14.",
       "Centerville",
       "7-1A",
       "2/2/2027 5:30:00 PM Tue",
@@ -7965,7 +8205,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "14.",
+      "15.",
       "Centerville",
       "7-1A",
       "2/5/2027 6:30:00 PM Fri",
@@ -7995,7 +8235,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "15.",
+      "16.",
       "Centerville",
       "7-1A",
       "2/8/2027 7:30:00 PM Mon",
@@ -8025,7 +8265,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "16.",
+      "17.",
       "Centerville",
       "7-1A",
       "2/11/2027 7:00:00 PM Thu",
@@ -8055,7 +8295,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "17.",
+      "18.",
       "Centerville",
       "7-1A",
       "2/16/2027 5:30:00 PM Tue",
@@ -8085,7 +8325,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "18.",
+      "19.",
       "Centerville",
       "7-1A",
       "2/19/2027 6:30:00 PM Fri",
@@ -8101,11 +8341,11 @@
      ]
     }
    ],
-   "html_len": 33832,
+   "html_len": 35400,
    "school_id": "63",
    "record": {
-    "w": 1,
-    "l": 3,
+    "w": 2,
+    "l": 4,
     "other_results": 0
    }
   },
@@ -8233,6 +8473,36 @@
      ]
     },
     {
+     "date": "2026-12-11",
+     "time": "4:00 PM",
+     "dow": "Fri",
+     "opponent": "Vandebilt Catholic",
+     "opp_class": "9-3A",
+     "flag": "T",
+     "tournament": "Centerville 12/09/26 - 12/11/26 (9225 HWY 182 Centerville, LA 70522)",
+     "ha": "A",
+     "result": "W",
+     "ot": "No",
+     "score": "63-58",
+     "pts_for": 63,
+     "pts_against": 58,
+     "raw": [
+      "5.",
+      "Franklin",
+      "8-2A",
+      "12/11/2026 4:00:00 PM Fri",
+      "Vandebilt Catholic",
+      "9-3A",
+      "T",
+      "Centerville 12/09/26 - 12/11/26 (9225 HWY 182 Centerville, LA 70522)",
+      "1",
+      "A",
+      "W",
+      "No",
+      "63-58"
+     ]
+    },
+    {
      "date": "2027-01-05",
      "time": "6:00 PM",
      "dow": "Tue",
@@ -8247,7 +8517,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "5.",
+      "6.",
       "Franklin",
       "8-2A",
       "1/5/2027 6:00:00 PM Tue",
@@ -8277,7 +8547,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "6.",
+      "7.",
       "Franklin",
       "8-2A",
       "1/8/2027 6:00:00 PM Fri",
@@ -8307,7 +8577,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "7.",
+      "8.",
       "Franklin",
       "8-2A",
       "1/12/2027 7:00:00 PM Tue",
@@ -8337,7 +8607,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "8.",
+      "9.",
       "Franklin",
       "8-2A",
       "1/22/2027 7:00:00 PM Fri",
@@ -8367,7 +8637,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "9.",
+      "10.",
       "Franklin",
       "8-2A",
       "1/26/2027 6:00:00 PM Tue",
@@ -8397,7 +8667,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "10.",
+      "11.",
       "Franklin",
       "8-2A",
       "1/29/2027 5:30:00 PM Fri",
@@ -8427,7 +8697,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "11.",
+      "12.",
       "Franklin",
       "8-2A",
       "2/5/2027 6:00:00 PM Fri",
@@ -8457,7 +8727,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "12.",
+      "13.",
       "Franklin",
       "8-2A",
       "2/9/2027 7:00:00 PM Tue",
@@ -8487,7 +8757,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "13.",
+      "14.",
       "Franklin",
       "8-2A",
       "2/12/2027 5:30:00 PM Fri",
@@ -8517,7 +8787,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "14.",
+      "15.",
       "Franklin",
       "8-2A",
       "2/16/2027 6:00:00 PM Tue",
@@ -8547,7 +8817,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "15.",
+      "16.",
       "Franklin",
       "8-2A",
       "2/19/2027 5:30:00 PM Fri",
@@ -8563,10 +8833,10 @@
      ]
     }
    ],
-   "html_len": 29856,
+   "html_len": 31422,
    "school_id": "132",
    "record": {
-    "w": 1,
+    "w": 2,
     "l": 3,
     "other_results": 0
    }
@@ -8725,6 +8995,36 @@
      ]
     },
     {
+     "date": "2026-12-11",
+     "time": "6:30 PM",
+     "dow": "Fri",
+     "opponent": "Centerville",
+     "opp_class": "7-1A",
+     "flag": "T",
+     "tournament": "Centerville 12/09/26 - 12/11/26 (9225 HWY 182 Centerville, LA 70522)",
+     "ha": "A",
+     "result": "L",
+     "ot": "No",
+     "score": "44-55",
+     "pts_for": 44,
+     "pts_against": 55,
+     "raw": [
+      "6.",
+      "Morgan City",
+      "8-4A",
+      "12/11/2026 6:30:00 PM Fri",
+      "Centerville",
+      "7-1A",
+      "T",
+      "Centerville 12/09/26 - 12/11/26 (9225 HWY 182 Centerville, LA 70522)",
+      "1",
+      "A",
+      "L",
+      "No",
+      "44-55"
+     ]
+    },
+    {
      "date": "2026-12-14",
      "time": "6:30 PM",
      "dow": "Mon",
@@ -8733,13 +9033,13 @@
      "flag": null,
      "tournament": null,
      "ha": "H",
-     "result": null,
+     "result": "W",
      "ot": "No",
-     "score": null,
-     "pts_for": null,
-     "pts_against": null,
+     "score": "51-41",
+     "pts_for": 51,
+     "pts_against": 41,
      "raw": [
-      "6.",
+      "7.",
       "Morgan City",
       "8-4A",
       "12/14/2026 6:30:00 PM Mon",
@@ -8749,9 +9049,9 @@
       "",
       "1",
       "H",
-      "",
+      "W",
       "No",
-      ""
+      "51-41"
      ]
     },
     {
@@ -8763,13 +9063,13 @@
      "flag": null,
      "tournament": null,
      "ha": "A",
-     "result": null,
+     "result": "L",
      "ot": "No",
-     "score": null,
-     "pts_for": null,
-     "pts_against": null,
+     "score": "47-79",
+     "pts_for": 47,
+     "pts_against": 79,
      "raw": [
-      "7.",
+      "8.",
       "Morgan City",
       "8-4A",
       "12/15/2026 6:00:00 PM Tue",
@@ -8779,9 +9079,9 @@
       "",
       "1",
       "A",
-      "",
+      "L",
       "No",
-      ""
+      "47-79"
      ]
     },
     {
@@ -8793,13 +9093,13 @@
      "flag": null,
      "tournament": null,
      "ha": "H",
-     "result": null,
+     "result": "L",
      "ot": "No",
-     "score": null,
-     "pts_for": null,
-     "pts_against": null,
+     "score": "57-59",
+     "pts_for": 57,
+     "pts_against": 59,
      "raw": [
-      "8.",
+      "9.",
       "Morgan City",
       "8-4A",
       "12/16/2026 6:00:00 PM Wed",
@@ -8809,9 +9109,9 @@
       "",
       "1",
       "H",
-      "",
+      "L",
       "No",
-      ""
+      "57-59"
      ]
     },
     {
@@ -8829,7 +9129,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "9.",
+      "10.",
       "Morgan City",
       "8-4A",
       "1/4/2027 7:00:00 PM Mon",
@@ -8859,7 +9159,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "10.",
+      "11.",
       "Morgan City",
       "8-4A",
       "1/5/2027 7:00:00 PM Tue",
@@ -8889,7 +9189,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "11.",
+      "12.",
       "Morgan City",
       "8-4A",
       "1/8/2027 6:00:00 PM Fri",
@@ -8919,7 +9219,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "12.",
+      "13.",
       "Morgan City",
       "8-4A",
       "1/11/2027 6:30:00 PM Mon",
@@ -8949,7 +9249,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "13.",
+      "14.",
       "Morgan City",
       "8-4A",
       "1/12/2027 7:00:00 PM Tue",
@@ -8979,7 +9279,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "14.",
+      "15.",
       "Morgan City",
       "8-4A",
       "1/15/2027 6:30:00 PM Fri",
@@ -9009,7 +9309,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "15.",
+      "16.",
       "Morgan City",
       "8-4A",
       "1/22/2027 7:00:00 PM Fri",
@@ -9039,7 +9339,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "16.",
+      "17.",
       "Morgan City",
       "8-4A",
       "1/25/2027 7:00:00 PM Mon",
@@ -9069,7 +9369,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "17.",
+      "18.",
       "Morgan City",
       "8-4A",
       "1/26/2027 7:00:00 PM Tue",
@@ -9099,7 +9399,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "18.",
+      "19.",
       "Morgan City",
       "8-4A",
       "1/29/2027 7:00:00 PM Fri",
@@ -9129,7 +9429,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "19.",
+      "20.",
       "Morgan City",
       "8-4A",
       "2/1/2027 6:30:00 PM Mon",
@@ -9159,7 +9459,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "20.",
+      "21.",
       "Morgan City",
       "8-4A",
       "2/4/2027 7:00:00 PM Thu",
@@ -9189,7 +9489,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "21.",
+      "22.",
       "Morgan City",
       "8-4A",
       "2/12/2027 7:00:00 PM Fri",
@@ -9219,7 +9519,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "22.",
+      "23.",
       "Morgan City",
       "8-4A",
       "2/16/2027 6:00:00 PM Tue",
@@ -9249,7 +9549,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "23.",
+      "24.",
       "Morgan City",
       "8-4A",
       "2/19/2027 7:15:00 PM Fri",
@@ -9265,11 +9565,11 @@
      ]
     }
    ],
-   "html_len": 40072,
+   "html_len": 41652,
    "school_id": "226",
    "record": {
-    "w": 2,
-    "l": 3,
+    "w": 3,
+    "l": 6,
     "other_results": 0
    }
   },
@@ -9495,11 +9795,11 @@
      "flag": null,
      "tournament": null,
      "ha": "A",
-     "result": null,
+     "result": "W",
      "ot": "No",
-     "score": null,
-     "pts_for": null,
-     "pts_against": null,
+     "score": "52-37",
+     "pts_for": 52,
+     "pts_against": 37,
      "raw": [
       "8.",
       "Patterson",
@@ -9511,9 +9811,9 @@
       "",
       "1",
       "A",
-      "",
+      "W",
       "No",
-      ""
+      "52-37"
      ]
     },
     {
@@ -9937,10 +10237,10 @@
      ]
     }
    ],
-   "html_len": 40295,
+   "html_len": 40302,
    "school_id": "256",
    "record": {
-    "w": 5,
+    "w": 6,
     "l": 2,
     "other_results": 0
    }
@@ -10137,11 +10437,11 @@
      "flag": null,
      "tournament": null,
      "ha": "A",
-     "result": null,
+     "result": "W",
      "ot": "No",
-     "score": null,
-     "pts_for": null,
-     "pts_against": null,
+     "score": "63-60",
+     "pts_for": 63,
+     "pts_against": 60,
      "raw": [
       "7.",
       "West St. Mary",
@@ -10153,9 +10453,9 @@
       "",
       "1",
       "A",
-      "",
+      "W",
       "No",
-      ""
+      "63-60"
      ]
     },
     {
@@ -10579,10 +10879,10 @@
      ]
     }
    ],
-   "html_len": 39532,
+   "html_len": 39539,
    "school_id": "359",
    "record": {
-    "w": 5,
+    "w": 6,
     "l": 1,
     "other_results": 0
    }
@@ -10689,11 +10989,11 @@
      "flag": null,
      "tournament": null,
      "ha": "A",
-     "result": null,
+     "result": "L",
      "ot": "No",
-     "score": null,
-     "pts_for": null,
-     "pts_against": null,
+     "score": "53-61",
+     "pts_for": 53,
+     "pts_against": 61,
      "raw": [
       "4.",
       "Central Catholic",
@@ -10705,9 +11005,39 @@
       "",
       "1",
       "A",
-      "",
+      "L",
       "No",
-      ""
+      "53-61"
+     ]
+    },
+    {
+     "date": "2026-12-16",
+     "time": "6:40 PM",
+     "dow": "Wed",
+     "opponent": "Berwick",
+     "opp_class": "9-3A",
+     "flag": "T",
+     "tournament": "Hanson Memorial 12/16/26 - 12/19/26 (903 Anderson Street Franklin, LA 70538)",
+     "ha": "A",
+     "result": "W",
+     "ot": "No",
+     "score": "80-43",
+     "pts_for": 80,
+     "pts_against": 43,
+     "raw": [
+      "5.",
+      "Central Catholic",
+      "7-1A",
+      "12/16/2026 6:40:00 PM Wed",
+      "Berwick",
+      "9-3A",
+      "T",
+      "Hanson Memorial 12/16/26 - 12/19/26 (903 Anderson Street Franklin, LA 70538)",
+      "1",
+      "A",
+      "W",
+      "No",
+      "80-43"
      ]
     },
     {
@@ -10725,7 +11055,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "5.",
+      "6.",
       "Central Catholic",
       "7-1A",
       "12/21/2026 6:30:00 PM Mon",
@@ -10755,7 +11085,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "6.",
+      "7.",
       "Central Catholic",
       "7-1A",
       "1/5/2027 6:00:00 PM Tue",
@@ -10785,7 +11115,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "7.",
+      "8.",
       "Central Catholic",
       "7-1A",
       "1/12/2027 5:30:00 PM Tue",
@@ -10815,7 +11145,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "8.",
+      "9.",
       "Central Catholic",
       "7-1A",
       "1/19/2027 7:00:00 PM Tue",
@@ -10845,7 +11175,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "9.",
+      "10.",
       "Central Catholic",
       "7-1A",
       "1/22/2027 5:00:00 PM Fri",
@@ -10875,7 +11205,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "10.",
+      "11.",
       "Central Catholic",
       "7-1A",
       "1/26/2027 6:30:00 PM Tue",
@@ -10905,7 +11235,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "11.",
+      "12.",
       "Central Catholic",
       "7-1A",
       "1/29/2027 5:30:00 PM Fri",
@@ -10935,7 +11265,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "12.",
+      "13.",
       "Central Catholic",
       "7-1A",
       "2/2/2027 5:30:00 PM Tue",
@@ -10965,7 +11295,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "13.",
+      "14.",
       "Central Catholic",
       "7-1A",
       "2/5/2027 7:30:00 PM Fri",
@@ -10995,7 +11325,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "14.",
+      "15.",
       "Central Catholic",
       "7-1A",
       "2/8/2027 7:00:00 PM Mon",
@@ -11025,7 +11355,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "15.",
+      "16.",
       "Central Catholic",
       "7-1A",
       "2/16/2027 5:30:00 PM Tue",
@@ -11055,7 +11385,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "16.",
+      "17.",
       "Central Catholic",
       "7-1A",
       "2/18/2027 5:30:00 PM Thu",
@@ -11085,7 +11415,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "17.",
+      "18.",
       "Central Catholic",
       "7-1A",
       "2/19/2027 5:30:00 PM Fri",
@@ -11101,11 +11431,11 @@
      ]
     }
    ],
-   "html_len": 33461,
+   "html_len": 35038,
    "school_id": "66",
    "record": {
-    "w": 1,
-    "l": 2,
+    "w": 2,
+    "l": 3,
     "other_results": 0
    }
   },
@@ -11211,11 +11541,11 @@
      "flag": null,
      "tournament": null,
      "ha": "H",
-     "result": null,
+     "result": "W",
      "ot": "No",
-     "score": null,
-     "pts_for": null,
-     "pts_against": null,
+     "score": "47-11",
+     "pts_for": 47,
+     "pts_against": 11,
      "raw": [
       "4.",
       "Hanson Memorial",
@@ -11227,9 +11557,9 @@
       "",
       "1",
       "H",
-      "",
+      "W",
       "No",
-      ""
+      "47-11"
      ]
     },
     {
@@ -11623,10 +11953,10 @@
      ]
     }
    ],
-   "html_len": 31206,
+   "html_len": 31213,
    "school_id": "153",
    "record": {
-    "w": 0,
+    "w": 1,
     "l": 3,
     "other_results": 0
    }
@@ -11725,36 +12055,6 @@
      ]
     },
     {
-     "date": "2026-12-01",
-     "time": "6:30 PM",
-     "dow": "Tue",
-     "opponent": "Kaplan",
-     "opp_class": "5-3A",
-     "flag": null,
-     "tournament": null,
-     "ha": "A",
-     "result": "P",
-     "ot": "No",
-     "score": null,
-     "pts_for": null,
-     "pts_against": null,
-     "raw": [
-      "4.",
-      "V.B. Glencoe Charter",
-      "6-B",
-      "12/1/2026 6:30:00 PM Tue",
-      "Kaplan",
-      "5-3A",
-      "",
-      "",
-      "1",
-      "A",
-      "P",
-      "No",
-      ""
-     ]
-    },
-    {
      "date": "2026-12-03",
      "time": "5:30 PM",
      "dow": "Thu",
@@ -11769,7 +12069,7 @@
      "pts_for": 17,
      "pts_against": 63,
      "raw": [
-      "5.",
+      "4.",
       "V.B. Glencoe Charter",
       "6-B",
       "12/3/2026 5:30:00 PM Thu",
@@ -11799,7 +12099,7 @@
      "pts_for": 14,
      "pts_against": 53,
      "raw": [
-      "6.",
+      "5.",
       "V.B. Glencoe Charter",
       "6-B",
       "12/8/2026 6:30:00 PM Tue",
@@ -11829,7 +12129,7 @@
      "pts_for": 13,
      "pts_against": 62,
      "raw": [
-      "7.",
+      "6.",
       "V.B. Glencoe Charter",
       "6-B",
       "12/9/2026 5:30:00 PM Wed",
@@ -11859,7 +12159,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "8.",
+      "7.",
       "V.B. Glencoe Charter",
       "6-B",
       "12/11/2026 6:30:00 PM Fri",
@@ -11883,13 +12183,13 @@
      "flag": null,
      "tournament": null,
      "ha": "A",
-     "result": null,
+     "result": "Cancelled",
      "ot": "No",
      "score": null,
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "9.",
+      "8.",
       "V.B. Glencoe Charter",
       "6-B",
       "12/12/2026 3:00:00 PM Sat",
@@ -11899,7 +12199,7 @@
       "",
       "1",
       "A",
-      "",
+      "Cancelled",
       "No",
       ""
      ]
@@ -11913,13 +12213,13 @@
      "flag": null,
      "tournament": null,
      "ha": "A",
-     "result": null,
+     "result": "L",
      "ot": "No",
-     "score": null,
-     "pts_for": null,
-     "pts_against": null,
+     "score": "11-47",
+     "pts_for": 11,
+     "pts_against": 47,
      "raw": [
-      "10.",
+      "9.",
       "V.B. Glencoe Charter",
       "6-B",
       "12/14/2026 6:30:00 AM Mon",
@@ -11929,9 +12229,9 @@
       "",
       "1",
       "A",
-      "",
+      "L",
       "No",
-      ""
+      "11-47"
      ]
     },
     {
@@ -11949,7 +12249,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "11.",
+      "10.",
       "V.B. Glencoe Charter",
       "6-B",
       "1/4/2027 5:00:00 PM Mon",
@@ -11979,7 +12279,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "12.",
+      "11.",
       "V.B. Glencoe Charter",
       "6-B",
       "1/7/2027 6:30:00 PM Thu",
@@ -12009,7 +12309,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "13.",
+      "12.",
       "V.B. Glencoe Charter",
       "6-B",
       "1/8/2027 5:30:00 PM Fri",
@@ -12039,7 +12339,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "14.",
+      "13.",
       "V.B. Glencoe Charter",
       "6-B",
       "1/11/2027 6:30:00 PM Mon",
@@ -12069,7 +12369,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "15.",
+      "14.",
       "V.B. Glencoe Charter",
       "6-B",
       "1/13/2027 6:00:00 PM Wed",
@@ -12099,7 +12399,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "16.",
+      "15.",
       "V.B. Glencoe Charter",
       "6-B",
       "1/19/2027 6:30:00 PM Tue",
@@ -12129,7 +12429,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "17.",
+      "16.",
       "V.B. Glencoe Charter",
       "6-B",
       "1/26/2027 5:30:00 PM Tue",
@@ -12159,7 +12459,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "18.",
+      "17.",
       "V.B. Glencoe Charter",
       "6-B",
       "1/29/2027 5:30:00 PM Fri",
@@ -12189,7 +12489,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "19.",
+      "18.",
       "V.B. Glencoe Charter",
       "6-B",
       "2/2/2027 6:30:00 PM Tue",
@@ -12205,11 +12505,11 @@
      ]
     }
    ],
-   "html_len": 34060,
+   "html_len": 32594,
    "school_id": "526",
    "record": {
     "w": 0,
-    "l": 6,
+    "l": 7,
     "other_results": 2
    }
   },
@@ -12337,6 +12637,36 @@
      ]
     },
     {
+     "date": "2026-12-11",
+     "time": "7:00 PM",
+     "dow": "Fri",
+     "opponent": "McKinley",
+     "opp_class": "6-4A",
+     "flag": "T",
+     "tournament": "East Ascension 12/10/26 - 12/12/26 (612 East Worthy Street Gonzales, LA 70737)",
+     "ha": "A",
+     "result": "W",
+     "ot": "No",
+     "score": "41-29",
+     "pts_for": 41,
+     "pts_against": 29,
+     "raw": [
+      "5.",
+      "Destrehan",
+      "7-5A",
+      "12/11/2026 7:00:00 PM Fri",
+      "McKinley",
+      "6-4A",
+      "T",
+      "East Ascension 12/10/26 - 12/12/26 (612 East Worthy Street Gonzales, LA 70737)",
+      "1",
+      "A",
+      "W",
+      "No",
+      "41-29"
+     ]
+    },
+    {
      "date": "2026-12-21",
      "time": "6:00 PM",
      "dow": "Mon",
@@ -12351,7 +12681,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "5.",
+      "6.",
       "Destrehan",
       "7-5A",
       "12/21/2026 6:00:00 PM Mon",
@@ -12381,7 +12711,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "6.",
+      "7.",
       "Destrehan",
       "7-5A",
       "1/4/2027 6:00:00 PM Mon",
@@ -12411,7 +12741,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "7.",
+      "8.",
       "Destrehan",
       "7-5A",
       "1/5/2027 5:30:00 PM Tue",
@@ -12441,7 +12771,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "8.",
+      "9.",
       "Destrehan",
       "7-5A",
       "1/7/2027 6:00:00 PM Thu",
@@ -12471,7 +12801,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "9.",
+      "10.",
       "Destrehan",
       "7-5A",
       "1/8/2027 6:00:00 PM Fri",
@@ -12501,7 +12831,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "10.",
+      "11.",
       "Destrehan",
       "7-5A",
       "1/15/2027 6:00:00 PM Fri",
@@ -12531,7 +12861,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "11.",
+      "12.",
       "Destrehan",
       "7-5A",
       "1/18/2027 6:00:00 PM Mon",
@@ -12561,7 +12891,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "12.",
+      "13.",
       "Destrehan",
       "7-5A",
       "1/26/2027 6:30:00 PM Tue",
@@ -12591,7 +12921,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "13.",
+      "14.",
       "Destrehan",
       "7-5A",
       "1/29/2027 5:30:00 PM Fri",
@@ -12621,7 +12951,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "14.",
+      "15.",
       "Destrehan",
       "7-5A",
       "2/2/2027 7:00:00 PM Tue",
@@ -12651,7 +12981,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "15.",
+      "16.",
       "Destrehan",
       "7-5A",
       "2/5/2027 7:00:00 PM Fri",
@@ -12681,7 +13011,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "16.",
+      "17.",
       "Destrehan",
       "7-5A",
       "2/10/2027 7:00:00 PM Wed",
@@ -12711,7 +13041,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "17.",
+      "18.",
       "Destrehan",
       "7-5A",
       "2/12/2027 6:00:00 PM Fri",
@@ -12741,7 +13071,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "18.",
+      "19.",
       "Destrehan",
       "7-5A",
       "2/19/2027 6:00:00 PM Fri",
@@ -12757,10 +13087,10 @@
      ]
     }
    ],
-   "html_len": 34120,
+   "html_len": 35687,
    "school_id": "92",
    "record": {
-    "w": 2,
+    "w": 3,
     "l": 2,
     "other_results": 0
    }
@@ -12837,11 +13167,11 @@
      "flag": null,
      "tournament": null,
      "ha": "H",
-     "result": null,
+     "result": "W",
      "ot": "No",
-     "score": null,
-     "pts_for": null,
-     "pts_against": null,
+     "score": "77-67",
+     "pts_for": 77,
+     "pts_against": 67,
      "raw": [
       "3.",
       "Hahnville",
@@ -12853,9 +13183,9 @@
       "",
       "1",
       "H",
-      "",
+      "W",
       "No",
-      ""
+      "77-67"
      ]
     },
     {
@@ -12867,11 +13197,11 @@
      "flag": null,
      "tournament": null,
      "ha": "A",
-     "result": null,
+     "result": "W",
      "ot": "No",
-     "score": null,
-     "pts_for": null,
-     "pts_against": null,
+     "score": "61-47",
+     "pts_for": 61,
+     "pts_against": 47,
      "raw": [
       "4.",
       "Hahnville",
@@ -12883,9 +13213,9 @@
       "",
       "1",
       "A",
-      "",
+      "W",
       "No",
-      ""
+      "61-47"
      ]
     },
     {
@@ -13369,10 +13699,10 @@
      ]
     }
    ],
-   "html_len": 36533,
+   "html_len": 36546,
    "school_id": "150",
    "record": {
-    "w": 2,
+    "w": 4,
     "l": 0,
     "other_results": 0
    }
@@ -13571,11 +13901,11 @@
      "flag": null,
      "tournament": null,
      "ha": "A",
-     "result": null,
+     "result": "L",
      "ot": "No",
-     "score": null,
-     "pts_for": null,
-     "pts_against": null,
+     "score": "24-63",
+     "pts_for": 24,
+     "pts_against": 63,
      "raw": [
       "7.",
       "Central Lafourche",
@@ -13587,9 +13917,9 @@
       "",
       "1",
       "A",
-      "",
+      "L",
       "No",
-      ""
+      "24-63"
      ]
     },
     {
@@ -13601,11 +13931,11 @@
      "flag": null,
      "tournament": null,
      "ha": "H",
-     "result": null,
+     "result": "L",
      "ot": "No",
-     "score": null,
-     "pts_for": null,
-     "pts_against": null,
+     "score": "13-33",
+     "pts_for": 13,
+     "pts_against": 33,
      "raw": [
       "8.",
       "Central Lafourche",
@@ -13617,9 +13947,9 @@
       "",
       "1",
       "H",
-      "",
+      "L",
       "No",
-      ""
+      "13-33"
      ]
     },
     {
@@ -14163,11 +14493,11 @@
      ]
     }
    ],
-   "html_len": 44442,
+   "html_len": 44455,
    "school_id": "289",
    "record": {
     "w": 4,
-    "l": 1,
+    "l": 3,
     "other_results": 1
    }
   },
@@ -14363,11 +14693,11 @@
      "flag": null,
      "tournament": null,
      "ha": "A",
-     "result": null,
+     "result": "W",
      "ot": "No",
-     "score": null,
-     "pts_for": null,
-     "pts_against": null,
+     "score": "33-13",
+     "pts_for": 33,
+     "pts_against": 13,
      "raw": [
       "7.",
       "South Lafourche",
@@ -14379,9 +14709,9 @@
       "",
       "1",
       "A",
-      "",
+      "W",
       "No",
-      ""
+      "33-13"
      ]
     },
     {
@@ -14505,6 +14835,66 @@
      ]
     },
     {
+     "date": "2026-12-28",
+     "time": "1:30 PM",
+     "dow": "Mon",
+     "opponent": "H.L. Bourgeois",
+     "opp_class": "7-5A",
+     "flag": "T",
+     "tournament": "Central Catholic 12/28/26 - 12/30/26 (2100 Cedar St. Morgan City, LA 70380)",
+     "ha": "A",
+     "result": null,
+     "ot": "No",
+     "score": null,
+     "pts_for": null,
+     "pts_against": null,
+     "raw": [
+      "12.",
+      "South Lafourche",
+      "8-4A",
+      "12/28/2026 1:30:00 PM Mon",
+      "H.L. Bourgeois",
+      "7-5A",
+      "T",
+      "Central Catholic 12/28/26 - 12/30/26 (2100 Cedar St. Morgan City, LA 70380)",
+      "1",
+      "A",
+      "",
+      "No",
+      ""
+     ]
+    },
+    {
+     "date": "2026-12-29",
+     "time": "12:00 PM",
+     "dow": "Tue",
+     "opponent": "Ascension Catholic",
+     "opp_class": "10-1A",
+     "flag": "T",
+     "tournament": "Central Catholic 12/28/26 - 12/30/26 (2100 Cedar St. Morgan City, LA 70380)",
+     "ha": "A",
+     "result": null,
+     "ot": "No",
+     "score": null,
+     "pts_for": null,
+     "pts_against": null,
+     "raw": [
+      "13.",
+      "South Lafourche",
+      "8-4A",
+      "12/29/2026 12:00:00 PM Tue",
+      "Ascension Catholic",
+      "10-1A",
+      "T",
+      "Central Catholic 12/28/26 - 12/30/26 (2100 Cedar St. Morgan City, LA 70380)",
+      "1",
+      "A",
+      "",
+      "No",
+      ""
+     ]
+    },
+    {
      "date": "2027-01-05",
      "time": "6:00 PM",
      "dow": "Tue",
@@ -14519,7 +14909,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "12.",
+      "14.",
       "South Lafourche",
       "8-4A",
       "1/5/2027 6:00:00 PM Tue",
@@ -14549,7 +14939,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "13.",
+      "15.",
       "South Lafourche",
       "8-4A",
       "1/8/2027 6:00:00 PM Fri",
@@ -14579,7 +14969,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "14.",
+      "16.",
       "South Lafourche",
       "8-4A",
       "1/13/2027 5:30:00 PM Wed",
@@ -14609,7 +14999,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "15.",
+      "17.",
       "South Lafourche",
       "8-4A",
       "1/15/2027 6:00:00 PM Fri",
@@ -14639,7 +15029,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "16.",
+      "18.",
       "South Lafourche",
       "8-4A",
       "1/19/2027 6:00:00 PM Tue",
@@ -14669,7 +15059,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "17.",
+      "19.",
       "South Lafourche",
       "8-4A",
       "1/22/2027 6:00:00 PM Fri",
@@ -14699,7 +15089,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "18.",
+      "20.",
       "South Lafourche",
       "8-4A",
       "1/26/2027 5:30:00 PM Tue",
@@ -14729,7 +15119,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "19.",
+      "21.",
       "South Lafourche",
       "8-4A",
       "1/29/2027 6:00:00 PM Fri",
@@ -14759,7 +15149,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "20.",
+      "22.",
       "South Lafourche",
       "8-4A",
       "2/3/2027 5:30:00 PM Wed",
@@ -14789,7 +15179,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "21.",
+      "23.",
       "South Lafourche",
       "8-4A",
       "2/5/2027 6:00:00 PM Fri",
@@ -14819,7 +15209,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "22.",
+      "24.",
       "South Lafourche",
       "8-4A",
       "2/12/2027 6:30:00 PM Fri",
@@ -14835,10 +15225,10 @@
      ]
     }
    ],
-   "html_len": 39884,
+   "html_len": 43035,
    "school_id": "521",
    "record": {
-    "w": 4,
+    "w": 5,
     "l": 1,
     "other_results": 1
    }
@@ -15065,11 +15455,11 @@
      "flag": "T",
      "tournament": "Chalmette 12/10/26 - 12/12/26 (1100 East Judge Perez Dr Chalmette, LA 70043)",
      "ha": "A",
-     "result": null,
+     "result": "W",
      "ot": "No",
-     "score": null,
-     "pts_for": null,
-     "pts_against": null,
+     "score": "61-15",
+     "pts_for": 61,
+     "pts_against": 15,
      "raw": [
       "8.",
       "Thibodaux",
@@ -15081,9 +15471,9 @@
       "Chalmette 12/10/26 - 12/12/26 (1100 East Judge Perez Dr Chalmette, LA 70043)",
       "1",
       "A",
-      "",
+      "W",
       "No",
-      ""
+      "61-15"
      ]
     },
     {
@@ -15095,11 +15485,11 @@
      "flag": null,
      "tournament": null,
      "ha": "H",
-     "result": null,
+     "result": "W",
      "ot": "No",
-     "score": null,
-     "pts_for": null,
-     "pts_against": null,
+     "score": "55-22",
+     "pts_for": 55,
+     "pts_against": 22,
      "raw": [
       "9.",
       "Thibodaux",
@@ -15111,9 +15501,9 @@
       "",
       "1",
       "H",
-      "",
+      "W",
       "No",
-      ""
+      "55-22"
      ]
     },
     {
@@ -15687,10 +16077,10 @@
      ]
     }
    ],
-   "html_len": 50270,
+   "html_len": 50283,
    "school_id": "557",
    "record": {
-    "w": 5,
+    "w": 7,
     "l": 2,
     "other_results": 0
    }
@@ -15917,11 +16307,11 @@
      "flag": null,
      "tournament": null,
      "ha": "H",
-     "result": null,
+     "result": "W",
      "ot": "No",
-     "score": null,
-     "pts_for": null,
-     "pts_against": null,
+     "score": "63-24",
+     "pts_for": 63,
+     "pts_against": 24,
      "raw": [
       "8.",
       "E.D. White",
@@ -15933,9 +16323,9 @@
       "",
       "1",
       "H",
-      "",
+      "W",
       "No",
-      ""
+      "63-24"
      ]
     },
     {
@@ -16299,10 +16689,10 @@
      ]
     }
    ],
-   "html_len": 37385,
+   "html_len": 37392,
    "school_id": "582",
    "record": {
-    "w": 6,
+    "w": 7,
     "l": 1,
     "other_results": 0
    }
@@ -16941,7 +17331,7 @@
      ]
     }
    ],
-   "html_len": 37784,
+   "html_len": 37785,
    "school_id": "334",
    "record": {
     "w": 1,
@@ -17171,11 +17561,11 @@
      "flag": null,
      "tournament": null,
      "ha": "A",
-     "result": null,
+     "result": "L",
      "ot": "No",
-     "score": null,
-     "pts_for": null,
-     "pts_against": null,
+     "score": "42-51",
+     "pts_for": 42,
+     "pts_against": 51,
      "raw": [
       "8.",
       "H.L. Bourgeois",
@@ -17187,9 +17577,9 @@
       "",
       "1",
       "A",
-      "",
+      "L",
       "No",
-      ""
+      "42-51"
      ]
     },
     {
@@ -17201,11 +17591,11 @@
      "flag": null,
      "tournament": null,
      "ha": "H",
-     "result": null,
+     "result": "L",
      "ot": "No",
-     "score": null,
-     "pts_for": null,
-     "pts_against": null,
+     "score": "24-42",
+     "pts_for": 24,
+     "pts_against": 42,
      "raw": [
       "9.",
       "H.L. Bourgeois",
@@ -17217,6 +17607,36 @@
       "",
       "1",
       "H",
+      "L",
+      "No",
+      "24-42"
+     ]
+    },
+    {
+     "date": "2026-12-18",
+     "time": "6:45 PM",
+     "dow": "Fri",
+     "opponent": "Denham Springs",
+     "opp_class": "5-5A",
+     "flag": "T",
+     "tournament": "Acadiana 12/18/26 - 12/19/26 (315 Rue de Belier Lafayette, LA 70506)",
+     "ha": "A",
+     "result": null,
+     "ot": "No",
+     "score": null,
+     "pts_for": null,
+     "pts_against": null,
+     "raw": [
+      "10.",
+      "H.L. Bourgeois",
+      "7-5A",
+      "12/18/2026 6:45:00 PM Fri",
+      "Denham Springs",
+      "5-5A",
+      "T",
+      "Acadiana 12/18/26 - 12/19/26 (315 Rue de Belier Lafayette, LA 70506)",
+      "1",
+      "A",
       "",
       "No",
       ""
@@ -17237,7 +17657,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "10.",
+      "11.",
       "H.L. Bourgeois",
       "7-5A",
       "12/22/2026 6:30:00 PM Tue",
@@ -17247,6 +17667,66 @@
       "",
       "1",
       "H",
+      "",
+      "No",
+      ""
+     ]
+    },
+    {
+     "date": "2026-12-28",
+     "time": "1:30 PM",
+     "dow": "Mon",
+     "opponent": "South Lafourche",
+     "opp_class": "8-4A",
+     "flag": "T",
+     "tournament": "Central Catholic 12/28/26 - 12/30/26 (2100 Cedar St. Morgan City, LA 70380)",
+     "ha": "A",
+     "result": null,
+     "ot": "No",
+     "score": null,
+     "pts_for": null,
+     "pts_against": null,
+     "raw": [
+      "12.",
+      "H.L. Bourgeois",
+      "7-5A",
+      "12/28/2026 1:30:00 PM Mon",
+      "South Lafourche",
+      "8-4A",
+      "T",
+      "Central Catholic 12/28/26 - 12/30/26 (2100 Cedar St. Morgan City, LA 70380)",
+      "1",
+      "A",
+      "",
+      "No",
+      ""
+     ]
+    },
+    {
+     "date": "2026-12-30",
+     "time": "1:30 PM",
+     "dow": "Wed",
+     "opponent": "North Vermilion",
+     "opp_class": "3-4A",
+     "flag": "T",
+     "tournament": "Central Catholic 12/28/26 - 12/30/26 (2100 Cedar St. Morgan City, LA 70380)",
+     "ha": "A",
+     "result": null,
+     "ot": "No",
+     "score": null,
+     "pts_for": null,
+     "pts_against": null,
+     "raw": [
+      "13.",
+      "H.L. Bourgeois",
+      "7-5A",
+      "12/30/2026 1:30:00 PM Wed",
+      "North Vermilion",
+      "3-4A",
+      "T",
+      "Central Catholic 12/28/26 - 12/30/26 (2100 Cedar St. Morgan City, LA 70380)",
+      "1",
+      "A",
       "",
       "No",
       ""
@@ -17267,7 +17747,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "11.",
+      "14.",
       "H.L. Bourgeois",
       "7-5A",
       "1/5/2027 6:00:00 PM Tue",
@@ -17297,7 +17777,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "12.",
+      "15.",
       "H.L. Bourgeois",
       "7-5A",
       "1/8/2027 6:30:00 PM Fri",
@@ -17327,7 +17807,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "13.",
+      "16.",
       "H.L. Bourgeois",
       "7-5A",
       "1/12/2027 6:30:00 PM Tue",
@@ -17357,7 +17837,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "14.",
+      "17.",
       "H.L. Bourgeois",
       "7-5A",
       "1/15/2027 6:00:00 PM Fri",
@@ -17387,7 +17867,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "15.",
+      "18.",
       "H.L. Bourgeois",
       "7-5A",
       "1/22/2027 6:00:00 PM Fri",
@@ -17417,7 +17897,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "16.",
+      "19.",
       "H.L. Bourgeois",
       "7-5A",
       "1/26/2027 6:00:00 PM Tue",
@@ -17447,7 +17927,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "17.",
+      "20.",
       "H.L. Bourgeois",
       "7-5A",
       "1/29/2027 6:00:00 PM Fri",
@@ -17477,7 +17957,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "18.",
+      "21.",
       "H.L. Bourgeois",
       "7-5A",
       "2/2/2027 6:00:00 PM Tue",
@@ -17507,7 +17987,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "19.",
+      "22.",
       "H.L. Bourgeois",
       "7-5A",
       "2/4/2027 6:00:00 PM Thu",
@@ -17537,7 +18017,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "20.",
+      "23.",
       "H.L. Bourgeois",
       "7-5A",
       "2/12/2027 6:00:00 PM Fri",
@@ -17553,11 +18033,11 @@
      ]
     }
    ],
-   "html_len": 37583,
+   "html_len": 42295,
    "school_id": "265",
    "record": {
     "w": 3,
-    "l": 4,
+    "l": 6,
     "other_results": 0
    }
   },
@@ -17753,11 +18233,11 @@
      "flag": null,
      "tournament": null,
      "ha": "H",
-     "result": null,
+     "result": "W",
      "ot": "No",
-     "score": null,
-     "pts_for": null,
-     "pts_against": null,
+     "score": "47-36",
+     "pts_for": 47,
+     "pts_against": 36,
      "raw": [
       "7.",
       "South Terrebonne",
@@ -17769,9 +18249,9 @@
       "",
       "1",
       "H",
-      "",
+      "W",
       "No",
-      ""
+      "47-36"
      ]
     },
     {
@@ -17783,11 +18263,11 @@
      "flag": null,
      "tournament": null,
      "ha": "H",
-     "result": null,
-     "ot": "No",
-     "score": null,
-     "pts_for": null,
-     "pts_against": null,
+     "result": "L",
+     "ot": "Yes",
+     "score": "58-66",
+     "pts_for": 58,
+     "pts_against": 66,
      "raw": [
       "8.",
       "South Terrebonne",
@@ -17799,9 +18279,9 @@
       "",
       "1",
       "H",
-      "",
-      "No",
-      ""
+      "L",
+      "Yes",
+      "58-66"
      ]
     },
     {
@@ -17813,11 +18293,11 @@
      "flag": null,
      "tournament": null,
      "ha": "H",
-     "result": null,
+     "result": "W",
      "ot": "No",
-     "score": null,
-     "pts_for": null,
-     "pts_against": null,
+     "score": "63-46",
+     "pts_for": 63,
+     "pts_against": 46,
      "raw": [
       "9.",
       "South Terrebonne",
@@ -17829,9 +18309,9 @@
       "",
       "1",
       "H",
-      "",
+      "W",
       "No",
-      ""
+      "63-46"
      ]
     },
     {
@@ -18225,11 +18705,11 @@
      ]
     }
    ],
-   "html_len": 39362,
+   "html_len": 39382,
    "school_id": "523",
    "record": {
-    "w": 5,
-    "l": 1,
+    "w": 7,
+    "l": 2,
     "other_results": 1
    }
   },
@@ -18365,11 +18845,11 @@
      "flag": null,
      "tournament": null,
      "ha": "A",
-     "result": null,
+     "result": "L",
      "ot": "No",
-     "score": null,
-     "pts_for": null,
-     "pts_against": null,
+     "score": "47-69",
+     "pts_for": 47,
+     "pts_against": 69,
      "raw": [
       "5.",
       "Terrebonne",
@@ -18381,9 +18861,9 @@
       "",
       "1",
       "A",
-      "",
+      "L",
       "No",
-      ""
+      "47-69"
      ]
     },
     {
@@ -18395,11 +18875,11 @@
      "flag": null,
      "tournament": null,
      "ha": "H",
-     "result": null,
+     "result": "W",
      "ot": "No",
-     "score": null,
-     "pts_for": null,
-     "pts_against": null,
+     "score": "61-58",
+     "pts_for": 61,
+     "pts_against": 58,
      "raw": [
       "6.",
       "Terrebonne",
@@ -18411,9 +18891,9 @@
       "",
       "1",
       "H",
-      "",
+      "W",
       "No",
-      ""
+      "61-58"
      ]
     },
     {
@@ -18425,7 +18905,7 @@
      "flag": null,
      "tournament": null,
      "ha": "A",
-     "result": null,
+     "result": "P",
      "ot": "No",
      "score": null,
      "pts_for": null,
@@ -18441,7 +18921,7 @@
       "",
       "1",
       "A",
-      "",
+      "P",
       "No",
       ""
      ]
@@ -18807,12 +19287,12 @@
      ]
     }
    ],
-   "html_len": 35720,
+   "html_len": 35734,
    "school_id": "555",
    "record": {
-    "w": 4,
-    "l": 0,
-    "other_results": 0
+    "w": 5,
+    "l": 1,
+    "other_results": 1
    }
   },
   "Vandebilt Catholic": {
@@ -19067,11 +19547,11 @@
      "flag": null,
      "tournament": null,
      "ha": "H",
-     "result": null,
+     "result": "W",
      "ot": "No",
-     "score": null,
-     "pts_for": null,
-     "pts_against": null,
+     "score": "44-9",
+     "pts_for": 44,
+     "pts_against": 9,
      "raw": [
       "9.",
       "Vandebilt Catholic",
@@ -19083,9 +19563,9 @@
       "",
       "1",
       "H",
-      "",
+      "W",
       "No",
-      ""
+      "44-9"
      ]
     },
     {
@@ -19097,11 +19577,11 @@
      "flag": null,
      "tournament": null,
      "ha": "A",
-     "result": null,
+     "result": "L",
      "ot": "No",
-     "score": null,
-     "pts_for": null,
-     "pts_against": null,
+     "score": "22-55",
+     "pts_for": 22,
+     "pts_against": 55,
      "raw": [
       "10.",
       "Vandebilt Catholic",
@@ -19113,9 +19593,9 @@
       "",
       "1",
       "A",
-      "",
+      "L",
       "No",
-      ""
+      "22-55"
      ]
     },
     {
@@ -19539,11 +20019,11 @@
      ]
     }
    ],
-   "html_len": 43103,
+   "html_len": 43115,
    "school_id": "561",
    "record": {
-    "w": 1,
-    "l": 7,
+    "w": 2,
+    "l": 8,
     "other_results": 0
    }
   },
@@ -19649,11 +20129,11 @@
      "flag": null,
      "tournament": null,
      "ha": "A",
-     "result": null,
+     "result": "W",
      "ot": "No",
-     "score": null,
-     "pts_for": null,
-     "pts_against": null,
+     "score": "54-38",
+     "pts_for": 54,
+     "pts_against": 38,
      "raw": [
       "4.",
       "Houma Christian",
@@ -19665,9 +20145,9 @@
       "",
       "1",
       "A",
-      "",
+      "W",
       "No",
-      ""
+      "54-38"
      ]
     },
     {
@@ -19679,11 +20159,11 @@
      "flag": null,
      "tournament": null,
      "ha": "A",
-     "result": null,
+     "result": "L",
      "ot": "No",
-     "score": null,
-     "pts_for": null,
-     "pts_against": null,
+     "score": "46-60",
+     "pts_for": 46,
+     "pts_against": 60,
      "raw": [
       "5.",
       "Houma Christian",
@@ -19695,9 +20175,9 @@
       "",
       "1",
       "A",
-      "",
+      "L",
       "No",
-      ""
+      "46-60"
      ]
     },
     {
@@ -19911,11 +20391,11 @@
      ]
     }
    ],
-   "html_len": 23945,
+   "html_len": 23958,
    "school_id": "619",
    "record": {
-    "w": 2,
-    "l": 1,
+    "w": 3,
+    "l": 2,
     "other_results": 0
    }
   },
@@ -20051,11 +20531,11 @@
      "flag": null,
      "tournament": null,
      "ha": "H",
-     "result": null,
+     "result": "L",
      "ot": "No",
-     "score": null,
-     "pts_for": null,
-     "pts_against": null,
+     "score": "12-60",
+     "pts_for": 12,
+     "pts_against": 60,
      "raw": [
       "5.",
       "Covenant Christian",
@@ -20067,9 +20547,9 @@
       "",
       "1",
       "H",
-      "",
+      "L",
       "No",
-      ""
+      "12-60"
      ]
     },
     {
@@ -20081,11 +20561,11 @@
      "flag": null,
      "tournament": null,
      "ha": "A",
-     "result": null,
-     "ot": "No",
-     "score": null,
-     "pts_for": null,
-     "pts_against": null,
+     "result": "W",
+     "ot": "Yes",
+     "score": "66-58",
+     "pts_for": 66,
+     "pts_against": 58,
      "raw": [
       "6.",
       "Covenant Christian",
@@ -20097,9 +20577,9 @@
       "",
       "1",
       "A",
-      "",
-      "No",
-      ""
+      "W",
+      "Yes",
+      "66-58"
      ]
     },
     {
@@ -20583,11 +21063,11 @@
      ]
     }
    ],
-   "html_len": 39923,
+   "html_len": 39937,
    "school_id": "622",
    "record": {
-    "w": 1,
-    "l": 3,
+    "w": 2,
+    "l": 4,
     "other_results": 0
    }
   },
@@ -20783,11 +21263,11 @@
      "flag": null,
      "tournament": null,
      "ha": "H",
-     "result": null,
+     "result": "W",
      "ot": "No",
-     "score": null,
-     "pts_for": null,
-     "pts_against": null,
+     "score": "64-7",
+     "pts_for": 64,
+     "pts_against": 7,
      "raw": [
       "7.",
       "Berwick",
@@ -20799,9 +21279,9 @@
       "",
       "1",
       "H",
-      "",
+      "W",
       "No",
-      ""
+      "64-7"
      ]
     },
     {
@@ -20813,11 +21293,11 @@
      "flag": null,
      "tournament": null,
      "ha": "A",
-     "result": null,
+     "result": "W",
      "ot": "No",
-     "score": null,
-     "pts_for": null,
-     "pts_against": null,
+     "score": "48-18",
+     "pts_for": 48,
+     "pts_against": 18,
      "raw": [
       "8.",
       "Berwick",
@@ -20829,9 +21309,9 @@
       "",
       "1",
       "A",
-      "",
+      "W",
       "No",
-      ""
+      "48-18"
      ]
     },
     {
@@ -20843,11 +21323,11 @@
      "flag": null,
      "tournament": null,
      "ha": "A",
-     "result": null,
+     "result": "W",
      "ot": "No",
-     "score": null,
-     "pts_for": null,
-     "pts_against": null,
+     "score": "43-10",
+     "pts_for": 43,
+     "pts_against": 10,
      "raw": [
       "9.",
       "Berwick",
@@ -20857,6 +21337,66 @@
       "7-1A",
       "",
       "",
+      "1",
+      "A",
+      "W",
+      "No",
+      "43-10"
+     ]
+    },
+    {
+     "date": "2026-12-16",
+     "time": "4:00 PM",
+     "dow": "Wed",
+     "opponent": "West St. Mary",
+     "opp_class": "8-2A",
+     "flag": "T",
+     "tournament": "Hanson Memorial 12/16/26 - 12/19/26 (903 Anderson Street Franklin, LA 70538)",
+     "ha": "A",
+     "result": "W",
+     "ot": "No",
+     "score": "47-12",
+     "pts_for": 47,
+     "pts_against": 12,
+     "raw": [
+      "10.",
+      "Berwick",
+      "9-3A",
+      "12/16/2026 4:00:00 PM Wed",
+      "West St. Mary",
+      "8-2A",
+      "T",
+      "Hanson Memorial 12/16/26 - 12/19/26 (903 Anderson Street Franklin, LA 70538)",
+      "1",
+      "A",
+      "W",
+      "No",
+      "47-12"
+     ]
+    },
+    {
+     "date": "2026-12-17",
+     "time": "4:00 PM",
+     "dow": "Thu",
+     "opponent": "Central Catholic",
+     "opp_class": "7-1A",
+     "flag": "T",
+     "tournament": "Hanson Memorial 12/16/26 - 12/19/26 (903 Anderson Street Franklin, LA 70538)",
+     "ha": "A",
+     "result": null,
+     "ot": "No",
+     "score": null,
+     "pts_for": null,
+     "pts_against": null,
+     "raw": [
+      "11.",
+      "Berwick",
+      "9-3A",
+      "12/17/2026 4:00:00 PM Thu",
+      "Central Catholic",
+      "7-1A",
+      "T",
+      "Hanson Memorial 12/16/26 - 12/19/26 (903 Anderson Street Franklin, LA 70538)",
       "1",
       "A",
       "",
@@ -20879,7 +21419,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "10.",
+      "12.",
       "Berwick",
       "9-3A",
       "12/23/2026 6:00:00 PM Wed",
@@ -20909,7 +21449,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "11.",
+      "13.",
       "Berwick",
       "9-3A",
       "1/5/2027 5:30:00 PM Tue",
@@ -20939,7 +21479,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "12.",
+      "14.",
       "Berwick",
       "9-3A",
       "1/7/2027 5:00:00 PM Thu",
@@ -20969,7 +21509,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "13.",
+      "15.",
       "Berwick",
       "9-3A",
       "1/8/2027 6:00:00 PM Fri",
@@ -20999,7 +21539,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "14.",
+      "16.",
       "Berwick",
       "9-3A",
       "1/11/2027 5:30:00 PM Mon",
@@ -21029,7 +21569,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "15.",
+      "17.",
       "Berwick",
       "9-3A",
       "1/12/2027 6:00:00 PM Tue",
@@ -21059,7 +21599,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "16.",
+      "18.",
       "Berwick",
       "9-3A",
       "1/14/2027 5:30:00 PM Thu",
@@ -21089,7 +21629,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "17.",
+      "19.",
       "Berwick",
       "9-3A",
       "1/18/2027 1:00:00 PM Mon",
@@ -21119,7 +21659,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "18.",
+      "20.",
       "Berwick",
       "9-3A",
       "1/21/2027 6:00:00 PM Thu",
@@ -21149,7 +21689,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "19.",
+      "21.",
       "Berwick",
       "9-3A",
       "1/22/2027 6:00:00 PM Fri",
@@ -21179,7 +21719,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "20.",
+      "22.",
       "Berwick",
       "9-3A",
       "1/26/2027 6:00:00 PM Tue",
@@ -21209,7 +21749,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "21.",
+      "23.",
       "Berwick",
       "9-3A",
       "1/28/2027 5:30:00 PM Thu",
@@ -21239,7 +21779,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "22.",
+      "24.",
       "Berwick",
       "9-3A",
       "1/29/2027 6:00:00 PM Fri",
@@ -21269,7 +21809,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "23.",
+      "25.",
       "Berwick",
       "9-3A",
       "2/2/2027 6:00:00 PM Tue",
@@ -21299,7 +21839,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "24.",
+      "26.",
       "Berwick",
       "9-3A",
       "2/3/2027 6:30:00 PM Wed",
@@ -21329,7 +21869,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "25.",
+      "27.",
       "Berwick",
       "9-3A",
       "2/5/2027 6:00:00 PM Fri",
@@ -21359,7 +21899,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "26.",
+      "28.",
       "Berwick",
       "9-3A",
       "2/11/2027 5:30:00 PM Thu",
@@ -21389,7 +21929,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "27.",
+      "29.",
       "Berwick",
       "9-3A",
       "2/12/2027 6:00:00 PM Fri",
@@ -21405,10 +21945,10 @@
      ]
     }
    ],
-   "html_len": 46484,
+   "html_len": 49633,
    "school_id": "256",
    "record": {
-    "w": 4,
+    "w": 8,
     "l": 2,
     "other_results": 0
    }
@@ -21575,11 +22115,11 @@
      "flag": null,
      "tournament": null,
      "ha": "H",
-     "result": null,
+     "result": "L",
      "ot": "No",
-     "score": null,
-     "pts_for": null,
-     "pts_against": null,
+     "score": "10-43",
+     "pts_for": 10,
+     "pts_against": 43,
      "raw": [
       "6.",
       "Centerville",
@@ -21591,9 +22131,9 @@
       "",
       "1",
       "H",
-      "",
+      "L",
       "No",
-      ""
+      "10-43"
      ]
     },
     {
@@ -22017,11 +22557,11 @@
      ]
     }
    ],
-   "html_len": 35384,
+   "html_len": 35391,
    "school_id": "692",
    "record": {
     "w": 0,
-    "l": 5,
+    "l": 6,
     "other_results": 0
    }
   },
@@ -22157,11 +22697,11 @@
      "flag": null,
      "tournament": null,
      "ha": "A",
-     "result": null,
+     "result": "L",
      "ot": "No",
-     "score": null,
-     "pts_for": null,
-     "pts_against": null,
+     "score": "29-44",
+     "pts_for": 29,
+     "pts_against": 44,
      "raw": [
       "5.",
       "Franklin",
@@ -22173,9 +22713,9 @@
       "",
       "1",
       "A",
-      "",
+      "L",
       "No",
-      ""
+      "29-44"
      ]
     },
     {
@@ -22187,11 +22727,11 @@
      "flag": null,
      "tournament": null,
      "ha": "A",
-     "result": null,
+     "result": "W",
      "ot": "No",
-     "score": null,
-     "pts_for": null,
-     "pts_against": null,
+     "score": "49-42",
+     "pts_for": 49,
+     "pts_against": 42,
      "raw": [
       "6.",
       "Franklin",
@@ -22203,39 +22743,9 @@
       "",
       "1",
       "A",
-      "",
+      "W",
       "No",
-      ""
-     ]
-    },
-    {
-     "date": "2026-12-15",
-     "time": "5:00 PM",
-     "dow": "Tue",
-     "opponent": "Acadiana",
-     "opp_class": "3-5A",
-     "flag": null,
-     "tournament": null,
-     "ha": "H",
-     "result": "Cancelled",
-     "ot": "No",
-     "score": null,
-     "pts_for": null,
-     "pts_against": null,
-     "raw": [
-      "7.",
-      "Franklin",
-      "8-2A",
-      "12/15/2026 5:00:00 PM Tue",
-      "Acadiana",
-      "3-5A",
-      "",
-      "",
-      "1",
-      "H",
-      "Cancelled",
-      "No",
-      ""
+      "49-42"
      ]
     },
     {
@@ -22253,7 +22763,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "8.",
+      "7.",
       "Franklin",
       "8-2A",
       "12/21/2026 5:00:00 PM Mon",
@@ -22283,7 +22793,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "9.",
+      "8.",
       "Franklin",
       "8-2A",
       "1/5/2027 5:30:00 PM Tue",
@@ -22313,7 +22823,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "10.",
+      "9.",
       "Franklin",
       "8-2A",
       "1/7/2027 5:00:00 PM Thu",
@@ -22343,7 +22853,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "11.",
+      "10.",
       "Franklin",
       "8-2A",
       "1/8/2027 6:00:00 PM Fri",
@@ -22373,7 +22883,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "12.",
+      "11.",
       "Franklin",
       "8-2A",
       "1/11/2027 6:00:00 PM Mon",
@@ -22403,7 +22913,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "13.",
+      "12.",
       "Franklin",
       "8-2A",
       "1/12/2027 6:30:00 PM Tue",
@@ -22433,7 +22943,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "14.",
+      "13.",
       "Franklin",
       "8-2A",
       "1/15/2027 5:00:00 PM Fri",
@@ -22463,7 +22973,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "15.",
+      "14.",
       "Franklin",
       "8-2A",
       "1/22/2027 6:00:00 PM Fri",
@@ -22493,7 +23003,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "16.",
+      "15.",
       "Franklin",
       "8-2A",
       "1/27/2027 5:30:00 PM Wed",
@@ -22523,7 +23033,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "17.",
+      "16.",
       "Franklin",
       "8-2A",
       "1/29/2027 5:00:00 PM Fri",
@@ -22553,7 +23063,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "18.",
+      "17.",
       "Franklin",
       "8-2A",
       "2/2/2027 5:30:00 PM Tue",
@@ -22583,7 +23093,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "19.",
+      "18.",
       "Franklin",
       "8-2A",
       "2/5/2027 6:00:00 PM Fri",
@@ -22613,7 +23123,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "20.",
+      "19.",
       "Franklin",
       "8-2A",
       "2/9/2027 6:00:00 PM Tue",
@@ -22643,7 +23153,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "21.",
+      "20.",
       "Franklin",
       "8-2A",
       "2/12/2027 5:30:00 PM Fri",
@@ -22659,12 +23169,12 @@
      ]
     }
    ],
-   "html_len": 36953,
+   "html_len": 35484,
    "school_id": "353",
    "record": {
-    "w": 0,
-    "l": 4,
-    "other_results": 1
+    "w": 1,
+    "l": 5,
+    "other_results": 0
    }
   },
   "Morgan City": {
@@ -22799,11 +23309,11 @@
      "flag": null,
      "tournament": null,
      "ha": "H",
-     "result": null,
+     "result": "L",
      "ot": "No",
-     "score": null,
-     "pts_for": null,
-     "pts_against": null,
+     "score": "38-54",
+     "pts_for": 38,
+     "pts_against": 54,
      "raw": [
       "5.",
       "Morgan City",
@@ -22815,9 +23325,9 @@
       "",
       "1",
       "H",
-      "",
+      "L",
       "No",
-      ""
+      "38-54"
      ]
     },
     {
@@ -22829,11 +23339,11 @@
      "flag": null,
      "tournament": null,
      "ha": "H",
-     "result": null,
+     "result": "L",
      "ot": "No",
-     "score": null,
-     "pts_for": null,
-     "pts_against": null,
+     "score": "42-49",
+     "pts_for": 42,
+     "pts_against": 49,
      "raw": [
       "6.",
       "Morgan City",
@@ -22845,9 +23355,9 @@
       "",
       "1",
       "H",
-      "",
+      "L",
       "No",
-      ""
+      "42-49"
      ]
     },
     {
@@ -23271,11 +23781,11 @@
      ]
     }
    ],
-   "html_len": 35572,
+   "html_len": 35585,
    "school_id": "441",
    "record": {
     "w": 1,
-    "l": 3,
+    "l": 5,
     "other_results": 0
    }
   },
@@ -23471,11 +23981,11 @@
      "flag": null,
      "tournament": null,
      "ha": "A",
-     "result": null,
+     "result": "W",
      "ot": "No",
-     "score": null,
-     "pts_for": null,
-     "pts_against": null,
+     "score": "62-43",
+     "pts_for": 62,
+     "pts_against": 43,
      "raw": [
       "7.",
       "Patterson",
@@ -23487,9 +23997,9 @@
       "",
       "1",
       "A",
-      "",
+      "W",
       "No",
-      ""
+      "62-43"
      ]
     },
     {
@@ -23501,11 +24011,11 @@
      "flag": null,
      "tournament": null,
      "ha": "A",
-     "result": null,
+     "result": "L",
      "ot": "No",
-     "score": null,
-     "pts_for": null,
-     "pts_against": null,
+     "score": "46-63",
+     "pts_for": 46,
+     "pts_against": 63,
      "raw": [
       "8.",
       "Patterson",
@@ -23517,9 +24027,9 @@
       "",
       "1",
       "A",
-      "",
+      "L",
       "No",
-      ""
+      "46-63"
      ]
     },
     {
@@ -24003,11 +24513,11 @@
      ]
     }
    ],
-   "html_len": 41481,
+   "html_len": 41494,
    "school_id": "472",
    "record": {
-    "w": 3,
-    "l": 3,
+    "w": 4,
+    "l": 4,
     "other_results": 0
    }
   },
@@ -24083,11 +24593,11 @@
      "flag": null,
      "tournament": null,
      "ha": "A",
-     "result": null,
+     "result": "L",
      "ot": "No",
-     "score": null,
-     "pts_for": null,
-     "pts_against": null,
+     "score": "16-49",
+     "pts_for": 16,
+     "pts_against": 49,
      "raw": [
       "3.",
       "West St. Mary",
@@ -24099,9 +24609,9 @@
       "",
       "1",
       "A",
-      "",
+      "L",
       "No",
-      ""
+      "16-49"
      ]
     },
     {
@@ -24113,11 +24623,11 @@
      "flag": null,
      "tournament": null,
      "ha": "A",
-     "result": null,
+     "result": "L",
      "ot": "No",
-     "score": null,
-     "pts_for": null,
-     "pts_against": null,
+     "score": "9-44",
+     "pts_for": 9,
+     "pts_against": 44,
      "raw": [
       "4.",
       "West St. Mary",
@@ -24129,9 +24639,39 @@
       "",
       "1",
       "A",
-      "",
+      "L",
       "No",
-      ""
+      "9-44"
+     ]
+    },
+    {
+     "date": "2026-12-16",
+     "time": "4:00 PM",
+     "dow": "Wed",
+     "opponent": "Berwick",
+     "opp_class": "9-3A",
+     "flag": "T",
+     "tournament": "Hanson Memorial 12/16/26 - 12/19/26 (903 Anderson Street Franklin, LA 70538)",
+     "ha": "H",
+     "result": "L",
+     "ot": "No",
+     "score": "12-47",
+     "pts_for": 12,
+     "pts_against": 47,
+     "raw": [
+      "5.",
+      "West St. Mary",
+      "8-2A",
+      "12/16/2026 4:00:00 PM Wed",
+      "Berwick",
+      "9-3A",
+      "T",
+      "Hanson Memorial 12/16/26 - 12/19/26 (903 Anderson Street Franklin, LA 70538)",
+      "1",
+      "H",
+      "L",
+      "No",
+      "12-47"
      ]
     },
     {
@@ -24149,7 +24689,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "5.",
+      "6.",
       "West St. Mary",
       "8-2A",
       "12/22/2026 5:30:00 PM Tue",
@@ -24179,7 +24719,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "6.",
+      "7.",
       "West St. Mary",
       "8-2A",
       "12/23/2026 6:00:00 PM Wed",
@@ -24209,7 +24749,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "7.",
+      "8.",
       "West St. Mary",
       "8-2A",
       "1/11/2027 5:30:00 PM Mon",
@@ -24239,7 +24779,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "8.",
+      "9.",
       "West St. Mary",
       "8-2A",
       "1/12/2027 5:30:00 PM Tue",
@@ -24269,7 +24809,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "9.",
+      "10.",
       "West St. Mary",
       "8-2A",
       "1/15/2027 6:00:00 PM Fri",
@@ -24299,7 +24839,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "10.",
+      "11.",
       "West St. Mary",
       "8-2A",
       "1/26/2027 6:00:00 PM Tue",
@@ -24329,7 +24869,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "11.",
+      "12.",
       "West St. Mary",
       "8-2A",
       "2/2/2027 5:30:00 PM Tue",
@@ -24359,7 +24899,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "12.",
+      "13.",
       "West St. Mary",
       "8-2A",
       "2/5/2027 6:00:00 PM Fri",
@@ -24389,7 +24929,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "13.",
+      "14.",
       "West St. Mary",
       "8-2A",
       "2/8/2027 2:00:00 PM Mon",
@@ -24419,7 +24959,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "14.",
+      "15.",
       "West St. Mary",
       "8-2A",
       "2/12/2027 6:00:00 PM Fri",
@@ -24435,11 +24975,11 @@
      ]
     }
    ],
-   "html_len": 26708,
+   "html_len": 28287,
    "school_id": "576",
    "record": {
     "w": 1,
-    "l": 1,
+    "l": 4,
     "other_results": 0
    }
   },
@@ -24545,11 +25085,11 @@
      "flag": null,
      "tournament": null,
      "ha": "A",
-     "result": null,
+     "result": "L",
      "ot": "No",
-     "score": null,
-     "pts_for": null,
-     "pts_against": null,
+     "score": "36-47",
+     "pts_for": 36,
+     "pts_against": 47,
      "raw": [
       "4.",
       "Central Catholic",
@@ -24561,9 +25101,9 @@
       "",
       "1",
       "A",
-      "",
+      "L",
       "No",
-      ""
+      "36-47"
      ]
     },
     {
@@ -24575,11 +25115,11 @@
      "flag": null,
      "tournament": null,
      "ha": "A",
-     "result": null,
+     "result": "L",
      "ot": "No",
-     "score": null,
-     "pts_for": null,
-     "pts_against": null,
+     "score": "20-46",
+     "pts_for": 20,
+     "pts_against": 46,
      "raw": [
       "5.",
       "Central Catholic",
@@ -24589,6 +25129,36 @@
       "3-5A",
       "",
       "",
+      "1",
+      "A",
+      "L",
+      "No",
+      "20-46"
+     ]
+    },
+    {
+     "date": "2026-12-17",
+     "time": "4:00 PM",
+     "dow": "Thu",
+     "opponent": "Berwick",
+     "opp_class": "9-3A",
+     "flag": "T",
+     "tournament": "Hanson Memorial 12/16/26 - 12/19/26 (903 Anderson Street Franklin, LA 70538)",
+     "ha": "A",
+     "result": null,
+     "ot": "No",
+     "score": null,
+     "pts_for": null,
+     "pts_against": null,
+     "raw": [
+      "6.",
+      "Central Catholic",
+      "7-1A",
+      "12/17/2026 4:00:00 PM Thu",
+      "Berwick",
+      "9-3A",
+      "T",
+      "Hanson Memorial 12/16/26 - 12/19/26 (903 Anderson Street Franklin, LA 70538)",
       "1",
       "A",
       "",
@@ -24611,7 +25181,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "6.",
+      "7.",
       "Central Catholic",
       "7-1A",
       "12/21/2026 5:30:00 PM Mon",
@@ -24641,7 +25211,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "7.",
+      "8.",
       "Central Catholic",
       "7-1A",
       "1/5/2027 5:30:00 PM Tue",
@@ -24671,7 +25241,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "8.",
+      "9.",
       "Central Catholic",
       "7-1A",
       "1/7/2027 6:00:00 PM Thu",
@@ -24701,7 +25271,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "9.",
+      "10.",
       "Central Catholic",
       "7-1A",
       "1/8/2027 6:00:00 PM Fri",
@@ -24731,7 +25301,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "10.",
+      "11.",
       "Central Catholic",
       "7-1A",
       "1/14/2027 5:30:00 PM Thu",
@@ -24761,7 +25331,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "11.",
+      "12.",
       "Central Catholic",
       "7-1A",
       "1/15/2027 5:30:00 PM Fri",
@@ -24791,7 +25361,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "12.",
+      "13.",
       "Central Catholic",
       "7-1A",
       "1/19/2027 5:30:00 PM Tue",
@@ -24821,7 +25391,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "13.",
+      "14.",
       "Central Catholic",
       "7-1A",
       "1/22/2027 5:00:00 PM Fri",
@@ -24851,7 +25421,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "14.",
+      "15.",
       "Central Catholic",
       "7-1A",
       "1/26/2027 6:00:00 PM Tue",
@@ -24881,7 +25451,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "15.",
+      "16.",
       "Central Catholic",
       "7-1A",
       "1/29/2027 6:00:00 PM Fri",
@@ -24911,7 +25481,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "16.",
+      "17.",
       "Central Catholic",
       "7-1A",
       "2/2/2027 6:00:00 PM Tue",
@@ -24941,7 +25511,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "17.",
+      "18.",
       "Central Catholic",
       "7-1A",
       "2/5/2027 6:00:00 PM Fri",
@@ -24957,11 +25527,11 @@
      ]
     }
    ],
-   "html_len": 31744,
+   "html_len": 33321,
    "school_id": "288",
    "record": {
     "w": 1,
-    "l": 2,
+    "l": 4,
     "other_results": 0
    }
   },
@@ -25067,11 +25637,11 @@
      "flag": null,
      "tournament": null,
      "ha": "H",
-     "result": null,
+     "result": "L",
      "ot": "No",
-     "score": null,
-     "pts_for": null,
-     "pts_against": null,
+     "score": "43-62",
+     "pts_for": 43,
+     "pts_against": 62,
      "raw": [
       "4.",
       "Hanson Memorial",
@@ -25083,9 +25653,9 @@
       "",
       "1",
       "H",
-      "",
+      "L",
       "No",
-      ""
+      "43-62"
      ]
     },
     {
@@ -25479,11 +26049,11 @@
      ]
     }
    ],
-   "html_len": 31176,
+   "html_len": 31183,
    "school_id": "373",
    "record": {
     "w": 3,
-    "l": 0,
+    "l": 1,
     "other_results": 0
    }
   },
@@ -25708,12 +26278,12 @@
      "opp_class": "7-4A",
      "flag": "T",
      "tournament": "Chalmette 12/10/26 - 12/12/26 (1100 East Judge Perez Dr Chalmette, LA 70043)",
-     "ha": "A",
-     "result": null,
+     "ha": "H",
+     "result": "L",
      "ot": "No",
-     "score": null,
-     "pts_for": null,
-     "pts_against": null,
+     "score": "57-58",
+     "pts_for": 57,
+     "pts_against": 58,
      "raw": [
       "8.",
       "Destrehan",
@@ -25724,10 +26294,10 @@
       "T",
       "Chalmette 12/10/26 - 12/12/26 (1100 East Judge Perez Dr Chalmette, LA 70043)",
       "1",
-      "A",
-      "",
+      "H",
+      "L",
       "No",
-      ""
+      "57-58"
      ]
     },
     {
@@ -25739,11 +26309,11 @@
      "flag": null,
      "tournament": null,
      "ha": "H",
-     "result": null,
+     "result": "L",
      "ot": "No",
-     "score": null,
-     "pts_for": null,
-     "pts_against": null,
+     "score": "42-53",
+     "pts_for": 42,
+     "pts_against": 53,
      "raw": [
       "9.",
       "Destrehan",
@@ -25755,9 +26325,9 @@
       "",
       "1",
       "H",
-      "",
+      "L",
       "No",
-      ""
+      "42-53"
      ]
     },
     {
@@ -26301,11 +26871,11 @@
      ]
     }
    ],
-   "html_len": 47895,
+   "html_len": 47908,
    "school_id": "313",
    "record": {
     "w": 5,
-    "l": 2,
+    "l": 4,
     "other_results": 1
    }
   },
@@ -26501,11 +27071,11 @@
      "flag": null,
      "tournament": null,
      "ha": "A",
-     "result": null,
+     "result": "W",
      "ot": "No",
-     "score": null,
-     "pts_for": null,
-     "pts_against": null,
+     "score": "44-33",
+     "pts_for": 44,
+     "pts_against": 33,
      "raw": [
       "7.",
       "Hahnville",
@@ -26517,9 +27087,9 @@
       "",
       "1",
       "A",
-      "",
+      "W",
       "No",
-      ""
+      "44-33"
      ]
     },
     {
@@ -26531,11 +27101,11 @@
      "flag": null,
      "tournament": null,
      "ha": "H",
-     "result": null,
+     "result": "W",
      "ot": "No",
-     "score": null,
-     "pts_for": null,
-     "pts_against": null,
+     "score": "52-20",
+     "pts_for": 52,
+     "pts_against": 20,
      "raw": [
       "8.",
       "Hahnville",
@@ -26547,69 +27117,9 @@
       "",
       "1",
       "H",
-      "",
+      "W",
       "No",
-      ""
-     ]
-    },
-    {
-     "date": "2026-12-16",
-     "time": "5:30 PM",
-     "dow": "Wed",
-     "opponent": "Eleanor McMain",
-     "opp_class": "9-4A",
-     "flag": null,
-     "tournament": null,
-     "ha": "A",
-     "result": null,
-     "ot": "No",
-     "score": null,
-     "pts_for": null,
-     "pts_against": null,
-     "raw": [
-      "9.",
-      "Hahnville",
-      "7-5A",
-      "12/16/2026 5:30:00 PM Wed",
-      "Eleanor McMain",
-      "9-4A",
-      "",
-      "",
-      "1",
-      "A",
-      "",
-      "No",
-      ""
-     ]
-    },
-    {
-     "date": "2026-12-18",
-     "time": "5:30 PM",
-     "dow": "Fri",
-     "opponent": "Eleanor McMain",
-     "opp_class": "9-4A",
-     "flag": null,
-     "tournament": null,
-     "ha": "A",
-     "result": "Cancelled",
-     "ot": "No",
-     "score": null,
-     "pts_for": null,
-     "pts_against": null,
-     "raw": [
-      "10.",
-      "Hahnville",
-      "7-5A",
-      "12/18/2026 5:30:00 PM Fri",
-      "Eleanor McMain",
-      "9-4A",
-      "",
-      "",
-      "1",
-      "A",
-      "Cancelled",
-      "No",
-      ""
+      "52-20"
      ]
     },
     {
@@ -26627,7 +27137,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "11.",
+      "9.",
       "Hahnville",
       "7-5A",
       "12/21/2026 6:30:00 PM Mon",
@@ -26657,7 +27167,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "12.",
+      "10.",
       "Hahnville",
       "7-5A",
       "1/5/2027 6:00:00 PM Tue",
@@ -26687,7 +27197,7 @@
      "pts_for": 2,
      "pts_against": 0,
      "raw": [
-      "13.",
+      "11.",
       "Hahnville",
       "7-5A",
       "1/8/2027 5:00:00 PM Fri",
@@ -26717,7 +27227,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "14.",
+      "12.",
       "Hahnville",
       "7-5A",
       "1/12/2027 6:30:00 PM Tue",
@@ -26747,7 +27257,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "15.",
+      "13.",
       "Hahnville",
       "7-5A",
       "1/15/2027 5:30:00 PM Fri",
@@ -26777,7 +27287,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "16.",
+      "14.",
       "Hahnville",
       "7-5A",
       "1/19/2027 6:30:00 PM Tue",
@@ -26807,7 +27317,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "17.",
+      "15.",
       "Hahnville",
       "7-5A",
       "1/22/2027 6:00:00 PM Fri",
@@ -26837,7 +27347,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "18.",
+      "16.",
       "Hahnville",
       "7-5A",
       "1/26/2027 6:00:00 PM Tue",
@@ -26867,7 +27377,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "19.",
+      "17.",
       "Hahnville",
       "7-5A",
       "1/29/2027 6:00:00 PM Fri",
@@ -26897,7 +27407,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "20.",
+      "18.",
       "Hahnville",
       "7-5A",
       "2/2/2027 6:00:00 PM Tue",
@@ -26927,7 +27437,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "21.",
+      "19.",
       "Hahnville",
       "7-5A",
       "2/5/2027 6:00:00 PM Fri",
@@ -26957,7 +27467,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "22.",
+      "20.",
       "Hahnville",
       "7-5A",
       "2/10/2027 6:00:00 PM Wed",
@@ -26987,7 +27497,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "23.",
+      "21.",
       "Hahnville",
       "7-5A",
       "2/12/2027 6:00:00 PM Fri",
@@ -27003,30 +27513,30 @@
      ]
     }
    ],
-   "html_len": 41921,
+   "html_len": 38965,
    "school_id": "370",
    "record": {
-    "w": 6,
+    "w": 8,
     "l": 1,
-    "other_results": 1
+    "other_results": 0
    }
   }
  },
  "opponent_records": {
   "boys": {
    "Central Lafourche": {
-    "w": 7,
+    "w": 9,
     "l": 0,
     "school_id": "67"
    },
    "South Lafourche": {
     "w": 1,
-    "l": 4,
+    "l": 6,
     "school_id": "305"
    },
    "Thibodaux": {
-    "w": 4,
-    "l": 2,
+    "w": 5,
+    "l": 4,
     "school_id": "341"
    },
    "E.D. White": {
@@ -27035,8 +27545,8 @@
     "school_id": "365"
    },
    "A.J. Ellender": {
-    "w": 3,
-    "l": 2,
+    "w": 4,
+    "l": 3,
     "school_id": "112"
    },
    "H.L. Bourgeois": {
@@ -27046,102 +27556,102 @@
    },
    "South Terrebonne": {
     "w": 3,
-    "l": 2,
+    "l": 3,
     "school_id": "307"
    },
    "Terrebonne": {
     "w": 2,
-    "l": 3,
+    "l": 5,
     "school_id": "339"
    },
    "Vandebilt Catholic": {
-    "w": 2,
-    "l": 1,
+    "w": 3,
+    "l": 3,
     "school_id": "344"
    },
    "Houma Christian": {
-    "w": 0,
-    "l": 3,
+    "w": 1,
+    "l": 4,
     "school_id": "167"
    },
    "Covenant Christian": {
-    "w": 0,
+    "w": 1,
     "l": 2,
     "school_id": "399"
    },
    "Berwick": {
-    "w": 3,
-    "l": 0,
+    "w": 6,
+    "l": 1,
     "school_id": "31"
    },
    "Centerville": {
-    "w": 1,
-    "l": 3,
+    "w": 2,
+    "l": 4,
     "school_id": "63"
    },
    "Franklin": {
-    "w": 1,
+    "w": 2,
     "l": 3,
     "school_id": "132"
    },
    "Morgan City": {
-    "w": 2,
-    "l": 3,
+    "w": 3,
+    "l": 6,
     "school_id": "226"
    },
    "Patterson": {
-    "w": 5,
+    "w": 6,
     "l": 2,
     "school_id": "256"
    },
    "West St. Mary": {
-    "w": 5,
+    "w": 6,
     "l": 1,
     "school_id": "359"
    },
    "Central Catholic": {
-    "w": 1,
-    "l": 2,
+    "w": 2,
+    "l": 3,
     "school_id": "66"
    },
    "Hanson Memorial": {
-    "w": 0,
+    "w": 1,
     "l": 3,
     "school_id": "153"
    },
    "V.B. Glencoe Charter": {
     "w": 0,
-    "l": 6,
+    "l": 7,
     "school_id": "526"
    },
    "Destrehan": {
-    "w": 2,
+    "w": 3,
     "l": 2,
     "school_id": "92"
    },
    "Hahnville": {
-    "w": 2,
+    "w": 4,
     "l": 0,
     "school_id": "150"
    },
    "Brusly": {
-    "w": 6,
-    "l": 2,
+    "w": 8,
+    "l": 3,
     "school_id": "45"
    },
    "Crescent City": {
     "w": 0,
-    "l": 4,
+    "l": 6,
     "school_id": "81"
    },
    "Assumption": {
-    "w": 3,
-    "l": 1,
+    "w": 4,
+    "l": 2,
     "school_id": "16"
    },
    "Maurepas": {
     "w": 0,
-    "l": 9,
+    "l": 11,
     "school_id": "215"
    },
    "St. James": {
@@ -27160,72 +27670,77 @@
     "school_id": "144"
    },
    "East St. John": {
-    "w": 3,
+    "w": 5,
     "l": 2,
     "school_id": "106"
    },
    "St. John": {
-    "w": 5,
+    "w": 6,
     "l": 1,
     "school_id": "320"
    },
    "Denham Springs": {
     "w": 5,
-    "l": 3,
+    "l": 6,
     "school_id": "88"
    },
    "Southside": {
-    "w": 0,
+    "w": 2,
     "l": 2,
     "school_id": "509"
    },
    "Covington": {
     "w": 5,
-    "l": 1,
+    "l": 2,
     "school_id": "79"
    },
    "Salmen": {
-    "w": 1,
+    "w": 3,
     "l": 6,
     "school_id": "294"
    },
    "Pearl River": {
-    "w": 6,
-    "l": 1,
+    "w": 7,
+    "l": 2,
     "school_id": "258"
    },
    "The Willow School": {
     "w": 2,
-    "l": 5,
+    "l": 6,
     "school_id": "205"
    },
    "St. Amant": {
-    "w": 3,
-    "l": 3,
+    "w": 5,
+    "l": 4,
     "school_id": "313"
    },
    "McKinley": {
-    "w": 3,
-    "l": 2,
+    "w": 4,
+    "l": 4,
     "school_id": "218"
    },
+   "Donaldsonville": {
+    "w": 3,
+    "l": 4,
+    "school_id": "94"
+   },
    "Slidell": {
-    "w": 5,
+    "w": 6,
     "l": 1,
     "school_id": "302"
    },
    "St. Augustine": {
-    "w": 4,
-    "l": 2,
+    "w": 5,
+    "l": 3,
     "school_id": "314"
    },
    "Thrive Academy": {
-    "w": 3,
+    "w": 4,
     "l": 2,
     "school_id": "424"
    },
    "East Ascension": {
-    "w": 2,
+    "w": 4,
     "l": 2,
     "school_id": "102"
    },
@@ -27235,92 +27750,87 @@
     "school_id": "206"
    },
    "St. Martin's Episcopal": {
-    "w": 5,
+    "w": 6,
     "l": 0,
     "school_id": "323"
    },
    "Walter L. Cohen": {
-    "w": 3,
+    "w": 4,
     "l": 4,
     "school_id": "519"
    },
    "North Vermilion": {
-    "w": 5,
+    "w": 6,
     "l": 2,
     "school_id": "237"
    },
    "Haynes Academy": {
-    "w": 4,
-    "l": 2,
+    "w": 6,
+    "l": 3,
     "school_id": "374"
    },
    "Jewel Sumner": {
     "w": 0,
-    "l": 6,
+    "l": 9,
     "school_id": "335"
    },
    "Kenner Discovery Health Science": {
-    "w": 1,
-    "l": 6,
+    "w": 2,
+    "l": 7,
     "school_id": "417"
    },
    "Riverside Academy": {
     "w": 0,
-    "l": 0,
+    "l": 1,
     "school_id": "288"
    },
    "Patrick Taylor - Science/Tech.": {
     "w": 3,
-    "l": 1,
+    "l": 2,
     "school_id": "337"
    },
    "St. Charles": {
-    "w": 2,
+    "w": 3,
     "l": 0,
     "school_id": "315"
    },
    "Pope John Paul II": {
-    "w": 3,
+    "w": 4,
     "l": 3,
     "school_id": "271"
    },
    "Beau Chene": {
-    "w": 0,
-    "l": 6,
+    "w": 2,
+    "l": 8,
     "school_id": "25"
    },
    "Westgate": {
     "w": 0,
-    "l": 1,
+    "l": 2,
     "school_id": "360"
    },
    "West Feliciana": {
-    "w": 2,
+    "w": 4,
     "l": 2,
     "school_id": "354"
    },
    "Plaquemine": {
-    "w": 2,
+    "w": 3,
     "l": 1,
     "school_id": "268"
    },
-   "Donaldsonville": {
-    "w": 2,
-    "l": 2,
-    "school_id": "94"
-   },
    "Parkview Baptist": {
-    "w": 3,
+    "w": 4,
     "l": 2,
     "school_id": "254"
    },
    "Natchitoches Central": {
-    "w": 6,
+    "w": 9,
     "l": 0,
     "school_id": "228"
    },
    "Sulphur": {
-    "w": 7,
+    "w": 8,
     "l": 0,
     "school_id": "333"
    },
@@ -27330,17 +27840,22 @@
     "school_id": "10"
    },
    "Jefferson Rise Charter": {
-    "w": 2,
+    "w": 3,
     "l": 4,
     "school_id": "520"
    },
    "Mandeville": {
     "w": 4,
-    "l": 1,
+    "l": 2,
     "school_id": "209"
    },
+   "C.E. Byrd": {
+    "w": 7,
+    "l": 3,
+    "school_id": "48"
+   },
    "Jesuit": {
-    "w": 6,
+    "w": 8,
     "l": 2,
     "school_id": "179"
    },
@@ -27350,23 +27865,28 @@
     "school_id": "419"
    },
    "Lakeshore": {
-    "w": 2,
-    "l": 5,
+    "w": 3,
+    "l": 6,
     "school_id": "389"
    },
    "East Iberville": {
-    "w": 4,
+    "w": 6,
     "l": 1,
     "school_id": "104"
    },
-   "John F. Kennedy": {
+   "Acadiana": {
     "w": 1,
     "l": 4,
+    "school_id": "2"
+   },
+   "John F. Kennedy": {
+    "w": 2,
+    "l": 5,
     "school_id": "30"
    },
    "Lord Beaconsfield Landry": {
     "w": 1,
-    "l": 7,
+    "l": 9,
     "school_id": "350"
    },
    "West St. John": {
@@ -27375,58 +27895,58 @@
     "school_id": "358"
    },
    "Bonnabel": {
-    "w": 4,
+    "w": 6,
     "l": 1,
     "school_id": "39"
    },
    "Belle Chasse": {
     "w": 4,
-    "l": 4,
+    "l": 5,
     "school_id": "28"
    },
    "Tara": {
     "w": 2,
-    "l": 3,
+    "l": 5,
     "school_id": "336"
    },
    "Ascension Christian": {
-    "w": 3,
-    "l": 5,
+    "w": 5,
+    "l": 6,
     "school_id": "13"
    },
    "Northlake Christian": {
-    "w": 2,
-    "l": 0,
+    "w": 4,
+    "l": 1,
     "school_id": "239"
    },
    "Phoenix": {
     "w": 3,
-    "l": 8,
+    "l": 9,
     "school_id": "260"
    },
    "Prairieville": {
-    "w": 8,
+    "w": 9,
     "l": 2,
     "school_id": "536"
    },
    "Thomas Jefferson": {
-    "w": 2,
+    "w": 3,
     "l": 3,
     "school_id": "375"
    },
    "Helix Mentorship Academy": {
     "w": 1,
-    "l": 5,
+    "l": 6,
     "school_id": "403"
    },
    "Central Private": {
-    "w": 0,
+    "w": 1,
     "l": 0,
     "school_id": "510"
    },
    "Pine": {
-    "w": 2,
-    "l": 1,
+    "w": 3,
+    "l": 3,
     "school_id": "262"
    },
    "Ascension Catholic": {
@@ -27436,56 +27956,56 @@
    },
    "Sophie B. Wright": {
     "w": 5,
-    "l": 1,
+    "l": 2,
     "school_id": "395"
    },
    "Highland Baptist": {
     "w": 1,
-    "l": 4,
+    "l": 6,
     "school_id": "310"
    },
    "La. School for Deaf": {
-    "w": 1,
+    "w": 3,
     "l": 8,
     "school_id": "188"
    },
    "False River": {
     "w": 1,
-    "l": 6,
+    "l": 7,
     "school_id": "515"
    },
    "Delcambre": {
-    "w": 3,
-    "l": 1,
+    "w": 4,
+    "l": 2,
     "school_id": "85"
    },
    "Dunham": {
     "w": 0,
-    "l": 1,
+    "l": 3,
     "school_id": "100"
    },
    "Berchmans Academy": {
     "w": 0,
-    "l": 7,
+    "l": 9,
     "school_id": "522"
    },
    "Erath": {
-    "w": 4,
+    "w": 5,
     "l": 2,
     "school_id": "117"
    },
    "Acadiana Christian": {
     "w": 1,
-    "l": 2,
+    "l": 3,
     "school_id": "705"
    },
    "Jeanerette": {
-    "w": 0,
+    "w": 1,
     "l": 0,
     "school_id": "175"
    },
    "Westminster Christian - Lafayette": {
-    "w": 2,
+    "w": 3,
     "l": 1,
     "school_id": "527"
    },
@@ -27496,22 +28016,22 @@
    },
    "Ascension Episcopal": {
     "w": 4,
-    "l": 3,
+    "l": 4,
     "school_id": "14"
    },
    "Rayne": {
-    "w": 5,
+    "w": 7,
     "l": 1,
     "school_id": "277"
    },
    "Carencro": {
-    "w": 3,
+    "w": 6,
     "l": 3,
     "school_id": "54"
    },
    "Lafayette": {
-    "w": 2,
-    "l": 4,
+    "w": 3,
+    "l": 5,
     "school_id": "190"
    },
    "New Iberia": {
@@ -27521,57 +28041,52 @@
    },
    "St. Martinville": {
     "w": 1,
-    "l": 5,
+    "l": 6,
     "school_id": "324"
    },
    "Loreauville": {
     "w": 1,
-    "l": 2,
+    "l": 3,
     "school_id": "203"
    },
    "Lafayette Christian": {
-    "w": 1,
-    "l": 0,
+    "w": 2,
+    "l": 1,
     "school_id": "392"
    },
    "Abramson": {
     "w": 0,
-    "l": 5,
+    "l": 7,
     "school_id": "401"
    },
-   "Acadiana": {
-    "w": 0,
-    "l": 4,
-    "school_id": "2"
-   },
    "White Castle": {
-    "w": 1,
+    "w": 3,
     "l": 4,
     "school_id": "364"
    },
    "Peabody": {
-    "w": 7,
+    "w": 10,
     "l": 0,
     "school_id": "257"
    },
    "LaGrange": {
-    "w": 1,
-    "l": 7,
+    "w": 2,
+    "l": 8,
     "school_id": "191"
    },
    "David Thibodaux": {
     "w": 4,
-    "l": 2,
+    "l": 3,
     "school_id": "34"
    },
    "Port Allen": {
     "w": 4,
-    "l": 1,
+    "l": 2,
     "school_id": "272"
    },
    "Dutchtown": {
     "w": 4,
-    "l": 4,
+    "l": 5,
     "school_id": "101"
    },
    "Isidore Newman": {
@@ -27580,8 +28095,8 @@
     "school_id": "232"
    },
    "Acadiana Renaissance Charter": {
-    "w": 2,
-    "l": 4,
+    "w": 3,
+    "l": 5,
     "school_id": "528"
    },
    "Abbeville": {
@@ -27591,108 +28106,108 @@
    },
    "Gueydan": {
     "w": 0,
-    "l": 4,
+    "l": 6,
     "school_id": "148"
    },
    "Kaplan": {
     "w": 1,
-    "l": 0,
+    "l": 1,
     "school_id": "182"
    },
    "South Cameron": {
-    "w": 1,
-    "l": 2,
+    "w": 2,
+    "l": 3,
     "school_id": "304"
    },
    "South Beauregard": {
-    "w": 1,
+    "w": 2,
     "l": 5,
     "school_id": "303"
    },
    "Episcopal of Acadiana": {
-    "w": 2,
+    "w": 3,
     "l": 9,
     "school_id": "115"
    },
    "Lacassine": {
-    "w": 8,
+    "w": 10,
     "l": 3,
     "school_id": "189"
    },
    "Hathaway": {
-    "w": 10,
+    "w": 12,
     "l": 3,
     "school_id": "155"
    },
    "McDonogh #35": {
-    "w": 8,
-    "l": 2,
+    "w": 9,
+    "l": 3,
     "school_id": "216"
    },
    "De La Salle": {
     "w": 4,
-    "l": 1,
+    "l": 2,
     "school_id": "84"
    },
    "Brother Martin": {
-    "w": 5,
+    "w": 7,
     "l": 2,
     "school_id": "44"
    },
    "Central - B.R.": {
     "w": 3,
-    "l": 1,
+    "l": 4,
     "school_id": "64"
    },
    "Woodlawn - B.R.": {
     "w": 2,
-    "l": 5,
+    "l": 7,
     "school_id": "367"
    },
    "George Washington Carver": {
     "w": 1,
-    "l": 5,
+    "l": 7,
     "school_id": "56"
    },
    "Riverdale": {
     "w": 1,
-    "l": 5,
+    "l": 7,
     "school_id": "287"
    },
    "Edna Karr": {
-    "w": 4,
+    "w": 5,
     "l": 2,
     "school_id": "183"
    },
    "Amite": {
-    "w": 2,
+    "w": 3,
     "l": 3,
     "school_id": "6"
    },
    "Archbishop Shaw": {
     "w": 6,
-    "l": 2,
+    "l": 3,
     "school_id": "11"
    }
   },
   "girls": {
    "Central Lafourche": {
     "w": 4,
-    "l": 1,
+    "l": 3,
     "school_id": "289"
    },
    "South Lafourche": {
-    "w": 4,
+    "w": 5,
     "l": 1,
     "school_id": "521"
    },
    "Thibodaux": {
-    "w": 5,
+    "w": 7,
     "l": 2,
     "school_id": "557"
    },
    "E.D. White": {
-    "w": 6,
+    "w": 7,
     "l": 1,
     "school_id": "582"
    },
@@ -27703,132 +28218,132 @@
    },
    "H.L. Bourgeois": {
     "w": 3,
-    "l": 4,
+    "l": 6,
     "school_id": "265"
    },
    "South Terrebonne": {
-    "w": 5,
-    "l": 1,
+    "w": 7,
+    "l": 2,
     "school_id": "523"
    },
    "Terrebonne": {
-    "w": 4,
-    "l": 0,
+    "w": 5,
+    "l": 1,
     "school_id": "555"
    },
    "Vandebilt Catholic": {
-    "w": 1,
-    "l": 7,
+    "w": 2,
+    "l": 8,
     "school_id": "561"
    },
    "Houma Christian": {
-    "w": 2,
-    "l": 1,
+    "w": 3,
+    "l": 2,
     "school_id": "619"
    },
    "Covenant Christian": {
-    "w": 1,
-    "l": 3,
+    "w": 2,
+    "l": 4,
     "school_id": "622"
    },
    "Berwick": {
-    "w": 4,
+    "w": 8,
     "l": 2,
     "school_id": "256"
    },
    "Centerville": {
     "w": 0,
-    "l": 5,
+    "l": 6,
     "school_id": "692"
    },
    "Franklin": {
-    "w": 0,
-    "l": 4,
+    "w": 1,
+    "l": 5,
     "school_id": "353"
    },
    "Morgan City": {
     "w": 1,
-    "l": 3,
+    "l": 5,
     "school_id": "441"
    },
    "Patterson": {
-    "w": 3,
-    "l": 3,
+    "w": 4,
+    "l": 4,
     "school_id": "472"
    },
    "West St. Mary": {
     "w": 1,
-    "l": 1,
+    "l": 4,
     "school_id": "576"
    },
    "Central Catholic": {
     "w": 1,
-    "l": 2,
+    "l": 4,
     "school_id": "288"
    },
    "Hanson Memorial": {
     "w": 3,
-    "l": 0,
+    "l": 1,
     "school_id": "373"
    },
    "Destrehan": {
     "w": 5,
-    "l": 2,
+    "l": 4,
     "school_id": "313"
    },
    "Hahnville": {
-    "w": 6,
+    "w": 8,
     "l": 1,
     "school_id": "370"
    },
    "Carencro": {
     "w": 2,
-    "l": 6,
+    "l": 8,
     "school_id": "278"
    },
    "West St. John": {
-    "w": 1,
+    "w": 3,
     "l": 2,
     "school_id": "575"
    },
    "East Iberville": {
-    "w": 1,
+    "w": 3,
     "l": 6,
     "school_id": "326"
    },
    "Salmen": {
-    "w": 6,
+    "w": 9,
     "l": 1,
     "school_id": "510"
    },
    "Booker T. Washington - N.O.": {
-    "w": 5,
-    "l": 2,
+    "w": 7,
+    "l": 3,
     "school_id": "646"
    },
    "St. Scholastica": {
-    "w": 1,
+    "w": 2,
     "l": 4,
     "school_id": "544"
    },
    "St. Mary's Academy": {
-    "w": 3,
+    "w": 4,
     "l": 2,
     "school_id": "542"
    },
    "Maurepas": {
-    "w": 1,
-    "l": 5,
+    "w": 2,
+    "l": 6,
     "school_id": "429"
    },
    "St. James": {
     "w": 4,
-    "l": 2,
+    "l": 3,
     "school_id": "534"
    },
    "Jennings": {
-    "w": 7,
-    "l": 1,
+    "w": 8,
+    "l": 2,
     "school_id": "394"
    },
    "East St. John": {
@@ -27837,123 +28352,128 @@
     "school_id": "328"
    },
    "St. John": {
-    "w": 4,
+    "w": 5,
     "l": 2,
     "school_id": "535"
    },
    "John F. Kennedy": {
-    "w": 2,
-    "l": 4,
+    "w": 3,
+    "l": 5,
     "school_id": "216"
    },
    "Madison Prep": {
     "w": 6,
-    "l": 1,
+    "l": 2,
     "school_id": "626"
    },
    "Kenner Discovery Health Science": {
     "w": 1,
-    "l": 5,
+    "l": 7,
     "school_id": "645"
    },
    "Mt. Carmel": {
-    "w": 4,
+    "w": 6,
     "l": 3,
     "school_id": "442"
    },
    "Lutcher": {
-    "w": 1,
-    "l": 3,
+    "w": 2,
+    "l": 5,
     "school_id": "420"
    },
    "Chalmette": {
-    "w": 2,
-    "l": 6,
+    "w": 3,
+    "l": 7,
     "school_id": "290"
    },
+   "Ascension Catholic": {
+    "w": 6,
+    "l": 4,
+    "school_id": "239"
+   },
    "Albany": {
-    "w": 3,
+    "w": 5,
     "l": 6,
     "school_id": "232"
    },
    "Southside": {
-    "w": 3,
-    "l": 6,
+    "w": 4,
+    "l": 7,
     "school_id": "697"
    },
    "Assumption": {
-    "w": 2,
+    "w": 3,
     "l": 4,
     "school_id": "241"
    },
    "Isidore Newman": {
-    "w": 5,
+    "w": 6,
     "l": 2,
     "school_id": "448"
    },
    "Archbishop Chapelle": {
-    "w": 4,
+    "w": 6,
     "l": 4,
     "school_id": "237"
    },
    "Dominican": {
-    "w": 3,
+    "w": 4,
     "l": 5,
     "school_id": "315"
    },
    "Lakeshore": {
     "w": 3,
-    "l": 4,
+    "l": 5,
     "school_id": "611"
    },
    "Fontainebleau": {
-    "w": 7,
+    "w": 8,
     "l": 3,
     "school_id": "351"
    },
    "East Ascension": {
-    "w": 4,
+    "w": 5,
     "l": 2,
     "school_id": "324"
    },
    "Riverdale": {
     "w": 3,
-    "l": 1,
+    "l": 4,
     "school_id": "503"
    },
    "Dutchtown": {
-    "w": 3,
-    "l": 4,
+    "w": 4,
+    "l": 5,
     "school_id": "323"
    },
    "Walker": {
-    "w": 7,
-    "l": 1,
+    "w": 8,
+    "l": 2,
     "school_id": "566"
    },
    "Edna Karr": {
-    "w": 4,
+    "w": 5,
     "l": 3,
     "school_id": "398"
    },
    "Slidell": {
-    "w": 4,
+    "w": 5,
     "l": 2,
     "school_id": "518"
    },
    "St. Amant": {
-    "w": 7,
+    "w": 8,
     "l": 2,
     "school_id": "529"
    },
    "Glen Oaks": {
     "w": 2,
-    "l": 3,
+    "l": 4,
     "school_id": "360"
    },
    "Lafayette": {
-    "w": 3,
-    "l": 6,
+    "w": 4,
+    "l": 7,
     "school_id": "405"
    },
    "Dunham": {
@@ -27963,22 +28483,22 @@
    },
    "North Vermilion": {
     "w": 4,
-    "l": 4,
+    "l": 5,
     "school_id": "453"
    },
    "New Iberia": {
-    "w": 2,
+    "w": 3,
     "l": 4,
     "school_id": "447"
    },
    "Haynes Academy": {
-    "w": 3,
+    "w": 5,
     "l": 2,
     "school_id": "599"
    },
    "Warren Easton": {
-    "w": 0,
-    "l": 7,
+    "w": 1,
+    "l": 10,
     "school_id": "329"
    },
    "De La Salle": {
@@ -27988,12 +28508,12 @@
    },
    "Westgate": {
     "w": 2,
-    "l": 2,
+    "l": 3,
     "school_id": "577"
    },
    "Plaquemine": {
     "w": 1,
-    "l": 7,
+    "l": 8,
     "school_id": "484"
    },
    "Riverside Academy": {
@@ -28003,11 +28523,11 @@
    },
    "Donaldsonville": {
     "w": 0,
-    "l": 3,
+    "l": 6,
     "school_id": "316"
    },
    "John Curtis Christian": {
-    "w": 3,
+    "w": 4,
     "l": 2,
     "school_id": "305"
    },
@@ -28017,9 +28537,14 @@
     "school_id": "423"
    },
    "Covington": {
-    "w": 2,
+    "w": 3,
     "l": 6,
     "school_id": "301"
+   },
+   "Denham Springs": {
+    "w": 8,
+    "l": 0,
+    "school_id": "310"
    },
    "Sophie B. Wright": {
     "w": 2,
@@ -28028,7 +28553,7 @@
    },
    "Baker": {
     "w": 0,
-    "l": 4,
+    "l": 7,
     "school_id": "246"
    },
    "Episcopal": {
@@ -28037,23 +28562,23 @@
     "school_id": "336"
    },
    "Prairieville": {
-    "w": 1,
-    "l": 5,
+    "w": 2,
+    "l": 6,
     "school_id": "720"
    },
    "Ponchatoula": {
-    "w": 5,
-    "l": 2,
+    "w": 6,
+    "l": 3,
     "school_id": "486"
    },
    "East Jefferson": {
-    "w": 8,
-    "l": 0,
+    "w": 9,
+    "l": 1,
     "school_id": "327"
    },
    "Zachary": {
-    "w": 6,
-    "l": 2,
+    "w": 7,
+    "l": 3,
     "school_id": "588"
    },
    "St. Thomas More": {
@@ -28073,52 +28598,52 @@
    },
    "George Washington Carver": {
     "w": 5,
-    "l": 2,
+    "l": 4,
     "school_id": "280"
    },
    "Central Private": {
-    "w": 2,
+    "w": 4,
     "l": 0,
     "school_id": "694"
    },
    "Northshore": {
-    "w": 5,
+    "w": 7,
     "l": 4,
     "school_id": "456"
    },
    "St. Charles": {
-    "w": 1,
+    "w": 2,
     "l": 2,
     "school_id": "530"
    },
    "Ascension Christian": {
-    "w": 4,
-    "l": 1,
+    "w": 5,
+    "l": 2,
     "school_id": "240"
    },
    "Northlake Christian": {
-    "w": 2,
+    "w": 4,
     "l": 2,
     "school_id": "455"
    },
    "Phoenix": {
-    "w": 2,
-    "l": 7,
+    "w": 3,
+    "l": 9,
     "school_id": "476"
    },
    "Acadiana Christian": {
-    "w": 0,
+    "w": 1,
     "l": 2,
     "school_id": "803"
    },
    "Acadiana": {
-    "w": 7,
+    "w": 8,
     "l": 0,
     "school_id": "230"
    },
    "Helix Mentorship Academy": {
     "w": 0,
-    "l": 3,
+    "l": 4,
     "school_id": "724"
    },
    "Metairie Park Country Day": {
@@ -28126,83 +28651,78 @@
     "l": 2,
     "school_id": "436"
    },
-   "Ascension Catholic": {
-    "w": 5,
-    "l": 3,
-    "school_id": "239"
-   },
    "Walter L. Cohen": {
     "w": 2,
-    "l": 1,
+    "l": 4,
     "school_id": "703"
    },
    "Highland Baptist": {
     "w": 0,
-    "l": 4,
+    "l": 5,
     "school_id": "526"
    },
    "La. School for Deaf": {
     "w": 0,
-    "l": 6,
+    "l": 7,
     "school_id": "403"
    },
    "Capitol": {
     "w": 3,
-    "l": 4,
+    "l": 5,
     "school_id": "614"
    },
    "False River": {
     "w": 0,
-    "l": 2,
+    "l": 4,
     "school_id": "344"
    },
    "Delcambre": {
-    "w": 2,
-    "l": 2,
+    "w": 3,
+    "l": 3,
     "school_id": "307"
    },
    "The Willow School": {
     "w": 2,
-    "l": 2,
+    "l": 5,
     "school_id": "601"
    },
    "Ascension Episcopal": {
     "w": 0,
-    "l": 3,
+    "l": 4,
     "school_id": "597"
    },
    "Erath": {
-    "w": 2,
-    "l": 4,
+    "w": 3,
+    "l": 5,
     "school_id": "338"
    },
    "David Thibodaux": {
-    "w": 5,
-    "l": 0,
+    "w": 6,
+    "l": 1,
     "school_id": "222"
    },
    "Catholic - N.I.": {
-    "w": 1,
+    "w": 2,
     "l": 5,
     "school_id": "282"
    },
    "Jeanerette": {
     "w": 1,
-    "l": 3,
+    "l": 4,
     "school_id": "392"
    },
    "Vermilion Catholic": {
     "w": 3,
-    "l": 3,
+    "l": 4,
     "school_id": "563"
    },
    "Gueydan": {
     "w": 0,
-    "l": 3,
+    "l": 5,
     "school_id": "368"
    },
    "St. Martinville": {
-    "w": 1,
+    "w": 3,
     "l": 3,
     "school_id": "540"
    },
@@ -28213,57 +28733,52 @@
    },
    "Port Allen": {
     "w": 1,
-    "l": 4,
+    "l": 5,
     "school_id": "488"
    },
    "Lafayette Renaissance Charter Academy": {
-    "w": 3,
-    "l": 2,
+    "w": 4,
+    "l": 3,
     "school_id": "717"
    },
    "Acadiana Renaissance Charter": {
-    "w": 5,
+    "w": 7,
     "l": 2,
     "school_id": "710"
    },
    "North Iberville": {
     "w": 0,
-    "l": 3,
+    "l": 5,
     "school_id": "712"
    },
    "John Ehret": {
     "w": 7,
-    "l": 1,
+    "l": 2,
     "school_id": "332"
    },
    "Ursuline Academy": {
-    "w": 0,
-    "l": 4,
+    "w": 1,
+    "l": 5,
     "school_id": "560"
    },
    "Hammond": {
     "w": 2,
-    "l": 6,
+    "l": 7,
     "school_id": "372"
    },
    "McDonogh #35": {
     "w": 0,
-    "l": 4,
+    "l": 5,
     "school_id": "430"
    },
    "McKinley": {
-    "w": 3,
+    "w": 4,
     "l": 3,
     "school_id": "433"
    },
-   "Eleanor McMain": {
-    "w": 1,
-    "l": 6,
-    "school_id": "434"
-   },
    "Acad. of Sacred Heart - N.O.": {
     "w": 4,
-    "l": 0,
+    "l": 1,
     "school_id": "229"
    }
   }

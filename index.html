@@ -77,10 +77,7 @@ main.wrap{padding-bottom:16px}
  .views{width:100%}.view{flex:1;padding:10px 6px;font-size:14px}
  .team>button{grid-template-columns:1fr auto 28px;grid-template-areas:"n r c" "k r c" "p r c"}
  .tp{grid-area:p;text-align:left;font-size:13px}.tp b{font-size:13.5px}.tp small{display:inline;margin-left:4px}
- .pcard{grid-template-columns:52px 1fr;background:#fff;border:1px solid var(--line);border-radius:12px;margin:0 0 8px;padding:12px}
- .pstat{grid-column:2;text-align:left}
- .dgrp h3{border-radius:8px;margin:0 0 6px}
- .dgrp{border-top:0;margin-top:6px}
+
 }
 .views{display:flex;gap:6px;background:#fff;padding:4px;border-radius:12px;border:1px solid var(--line)}
 .view{appearance:none;border:0;background:transparent;font:inherit;font-weight:700;font-size:15px;color:var(--navy);padding:10px 18px;min-height:44px;border-radius:9px;cursor:pointer}
@@ -99,7 +96,7 @@ main.wrap{padding-bottom:16px}
 .dgrp{border-top:1px solid var(--line)}
 .dgrp h3{margin:0;background:var(--navy);color:#fff;font-size:14px;letter-spacing:.04em;padding:8px 14px;display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}
 .dgrp h3 i{font-style:normal;font-weight:600;color:var(--silver)}
-.pcard{display:grid;grid-template-columns:64px 1fr 150px;gap:4px 12px;padding:11px 14px;border-bottom:1px solid var(--line);align-items:start}
+.pcard{display:grid;grid-template-columns:64px 1fr;gap:4px 12px;padding:11px 14px;border-bottom:1px solid var(--line);align-items:start}
 .pcard:nth-of-type(odd){background:var(--paper)}
 .seed{font-weight:800;font-size:22px;color:var(--navy);font-variant-numeric:tabular-nums;line-height:1.1}
 .seed small{display:block;font-size:11px;font-weight:700;color:var(--muted);letter-spacing:.06em;text-transform:uppercase}
@@ -111,6 +108,39 @@ main.wrap{padding-bottom:16px}
 .badge.away{background:var(--carolina);border-color:var(--carolina-ink);color:var(--navy)}
 .badge.out,.badge.nr{border-color:var(--line);color:var(--muted);background:var(--void)}
 .pstat{text-align:right}
+.pinfo{min-width:0}
+.ptop{display:flex;justify-content:space-between;align-items:flex-start;gap:8px}
+.ptop .pn{min-width:0}
+.pshort{display:none}
+@media(max-width:620px){
+ .dsk{display:none}
+ header .wrap{padding-top:12px;padding-bottom:12px}
+ h1{font-size:22px}.sub{font-size:13px}
+ .bar{margin:8px 0 6px;gap:6px}
+ .tabs,.views{padding:3px}.tab,.view{min-height:40px}
+ .views{width:100%}.view{flex:1;padding:8px 6px;font-size:14px}
+ .chip{min-height:34px;padding:6px 11px;font-size:13px}
+ .stamp{font-size:12px;margin:0 0 6px}
+ .team>button{grid-template-columns:1fr auto 28px;grid-template-areas:"n r c" "k r c" "p r c"}
+ .tp{grid-area:p;text-align:left;font-size:13px}.tp b{font-size:13.5px}.tp small{display:inline;margin-left:4px}
+ .scroller{padding:6px 0}
+ .phead{padding:4px 2px 6px}
+ .phead h2{font-size:17px;margin:0 0 2px}
+ .phead p{font-size:12px}
+ .pcard{grid-template-columns:40px 1fr;gap:2px 8px;background:#fff;border:1px solid var(--line);border-radius:10px;margin:0 0 6px;padding:8px 10px}
+ .seed{font-size:19px}
+ .pn{font-size:15.5px;line-height:1.25}
+ .ptop{align-items:center}
+ .pstat{text-align:right;flex:none}
+ .badge{font-size:10.5px;padding:2px 8px;letter-spacing:.03em}
+ .pm{font-size:12.5px;line-height:1.3}
+ .po{font-size:13.5px;margin-top:2px;line-height:1.35}
+ .dgrp h3{border-radius:8px;margin:0 0 6px;padding:6px 10px;flex-wrap:nowrap;align-items:center;font-size:13.5px}
+ .dgrp h3 i{white-space:nowrap}
+ .dgrp{border-top:0;margin-top:8px}
+ .foot{font-size:11.5px;margin:6px 0 0;line-height:1.35}
+ main.wrap{padding-bottom:10px}
+}
 </style></head><body>
 <header><div class="wrap"><div class="mark">COACH D</div><h1>Area High School Basketball</h1>
 <p class="sub">Schedules, results and records &middot; Lafourche, Terrebonne, St. Mary &amp; St. Charles parishes &middot; <span id="season"></span></p></div></header>
@@ -184,13 +214,14 @@ function playoffs(g){var el=$("#p-"+g),pw=P(g),list=D.data[g];
   (byDiv[x.div]=byDiv[x.div]||[]).push([t,x])});
  var order=["Non-Select Division I","Non-Select Division II","Non-Select Division III","Non-Select Division IV","Select Division I","Select Division II","Select Division III","Select Division IV","Class B","Class C"];
  var h='<div class="scroller"><div class="phead"><h2>If Playoffs Started Today &middot; '+(g==="boys"?"Boys":"Girls")+'</h2><p>Projected from current power rankings'+(pw.stamp?" (Louisiana vs. All Y&rsquo;all, "+esc(pw.stamp)+")":"")+(pw.kept?" &middot; previous ratings kept":"")+". Seeds follow power rank within each division.</p></div>";
- function card(t,x,st){return '<div class="pcard" data-p="'+esc(t.p)+'"><div class="seed">'+(x?"#"+x.rank:"&mdash;")+'<small>Seed</small></div><div><div class="pn">'+esc(t.n)+'</div><div class="pm">'+esc(t.p)+' Parish'+(x?'<span class="pw1"> &middot; '+esc(x.div)+'</span><span class="pw1"> &middot; PR '+esc(x.pr)+'</span>':"")+'</div>'+(x?'<div class="po">'+projText(x)+"</div>":'<div class="po">Not listed on Louisiana vs. All Y&rsquo;all power ratings yet.</div>')+'</div><div class="pstat">'+badge(st)+"</div></div>"}
+ function card(t,x,st,outdiv){var meta=x?(outdiv?'<span class="pw1">'+esc(t.p)+'</span><span class="pw1"> &middot; '+esc(x.div)+'</span><span class="pw1"> &middot; PR '+esc(x.pr)+'</span>':'<span class="pw1">'+esc(t.p)+'<span class="dsk"> Parish</span></span><span class="dsk"> &middot; '+esc(x.div)+'</span><span class="pw1"> &middot; PR '+esc(x.pr)+'</span>'):esc(t.p)+'<span class="dsk"> Parish</span>';
+  return '<div class="pcard'+(outdiv?' out':'')+'" data-p="'+esc(t.p)+'"><div class="seed">'+(x?"#"+x.rank:"&mdash;")+'<small>Seed</small></div><div class="pinfo"><div class="ptop"><div class="pn">'+esc(t.n)+'</div><div class="pstat">'+badge(st)+'</div></div><div class="pm">'+meta+'</div>'+(x?'<div class="po">'+projText(x)+"</div>":'<div class="po">Not listed on Louisiana vs. All Y&rsquo;all power ratings yet.</div>')+'</div></div>'}
  order.forEach(function(d){var ts=byDiv[d];if(!ts)return;ts.sort(function(a,b){return a[1].rank-b[1].rank});
-  h+='<div class="dgrp"><h3><span>'+esc(d)+'</span><i>'+pw.sizes[d]+'-team bracket &middot; '+pw.counts[d]+' rated</i></h3>';
+  h+='<div class="dgrp"><h3><span>'+esc(d)+'</span><i><span class="pw1">'+pw.sizes[d]+'-team<span class="dsk"> bracket</span></span><span class="dsk"> &middot; '+pw.counts[d]+' rated</span></i></h3>';
   ts.forEach(function(z){h+=card(z[0],z[1],z[1].proj.status)});h+="</div>"});
  if(outside.length||notrate.length){outside.sort(function(a,b){return a[1].div<b[1].div?-1:a[1].div>b[1].div?1:a[1].rank-b[1].rank});
   h+='<div class="dgrp outlist"><h3><span>Outside the bracket today</span><i>'+(outside.length+notrate.length)+' teams</i></h3>';
-  outside.forEach(function(z){h+=card(z[0],z[1],"out")});notrate.forEach(function(t){h+=card(t,null,"nr")});h+="</div>"}
+  outside.forEach(function(z){h+=card(z[0],z[1],"out",true)});notrate.forEach(function(t){h+=card(t,null,"nr",true)});h+="</div>"}
  el.innerHTML=h+"</div>"}
 function renderAll(){["boys","girls"].forEach(function(g){if(view==="playoffs")playoffs(g);else build(g)});apply();$("#pwfoot").hidden=view!=="playoffs"}
 build("boys");build("girls");

@@ -1,13 +1,22 @@
 name: Refresh standings
 
-# Nightly at 8:00 PM America/Chicago. GitHub cron is UTC only, so two entries:
-# 02:00 UTC = 8 PM CST (Nov-Mar), 01:00 UTC = 8 PM CDT (Mar-Nov).
-# The guard step below skips whichever one is not 8 PM local that night.
+# Runs on America/Chicago time. GitHub cron is UTC only, so each slot has a
+# CST entry (UTC-6, Nov-Mar) and a CDT entry (UTC-5, Mar-Nov). The gate step
+# below skips whichever entry does not match the current Central offset.
+#   Mon-Sat 10:00 AM CT: 16:00 UTC (CST) / 15:00 UTC (CDT), same UTC day
+#   Mon-Sat  9:00 PM CT: 03:00 UTC (CST) / 02:00 UTC (CDT) on the NEXT UTC day,
+#                        so the UTC days are Tue-Sun (0,2-6)
+#   Sunday  12:00 PM CT: 18:00 UTC (CST) / 17:00 UTC (CDT), same UTC day
+# A manual "Run workflow" (workflow_dispatch) always runs.
 # GitHub may start a scheduled job a few minutes late.
 on:
   schedule:
-    - cron: "0 2 * * *"
-    - cron: "0 1 * * *"
+    - cron: "0 16 * * 1-6"
+    - cron: "0 15 * * 1-6"
+    - cron: "0 3 * * 0,2-6"
+    - cron: "0 2 * * 0,2-6"
+    - cron: "0 18 * * 0"
+    - cron: "0 17 * * 0"
   workflow_dispatch:
 
 permissions:
@@ -22,16 +31,22 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
-      - name: Only run at 8 PM Central
+      - name: Only run at the scheduled Central time
         id: gate
+        env:
+          SCHED: ${{ github.event.schedule }}
         run: |
           off=$(TZ=America/Chicago date +%z)
-          sched="${{ github.event.schedule }}"
           skip=false
-          if [ "$sched" = "0 2 * * *" ] && [ "$off" != "-0600" ]; then skip=true; fi
-          if [ "$sched" = "0 1 * * *" ] && [ "$off" != "-0500" ]; then skip=true; fi
+          case "$SCHED" in
+            "0 16 * * 1-6"|"0 3 * * 0,2-6"|"0 18 * * 0") want="-0600" ;;
+            "0 15 * * 1-6"|"0 2 * * 0,2-6"|"0 17 * * 0") want="-0500" ;;
+            "") want="" ;;
+            *) want="unknown" ;;
+          esac
+          if [ -n "$want" ] && [ "$off" != "$want" ]; then skip=true; fi
           echo "skip=$skip" >> "$GITHUB_OUTPUT"
-          echo "schedule='$sched' offset=$off skip=$skip"
+          echo "schedule='$SCHED' offset=$off want='$want' skip=$skip"
 
       - name: Checkout
         if: steps.gate.outputs.skip != 'true'

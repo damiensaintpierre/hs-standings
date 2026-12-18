@@ -1,5 +1,5 @@
 {
- "scraped_at": "2026-12-17T20:17:21-06:00",
+ "scraped_at": "2026-12-18T03:42:05+00:00",
  "season": "2026-27",
  "source": "LHSAA (lhsaaonline.org)",
  "boys": {
@@ -8079,11 +8079,11 @@
      "flag": null,
      "tournament": null,
      "ha": "A",
-     "result": null,
+     "result": "L",
      "ot": "No",
-     "score": null,
-     "pts_for": null,
-     "pts_against": null,
+     "score": "54-55",
+     "pts_for": 54,
+     "pts_against": 55,
      "raw": [
       "7.",
       "Centerville",
@@ -8095,9 +8095,9 @@
       "",
       "1",
       "A",
-      "",
+      "L",
       "No",
-      ""
+      "54-55"
      ]
     },
     {
@@ -8461,11 +8461,11 @@
      ]
     }
    ],
-   "html_len": 35399,
+   "html_len": 35405,
    "school_id": "63",
    "record": {
     "w": 2,
-    "l": 4,
+    "l": 5,
     "other_results": 0
    }
   },
@@ -11683,6 +11683,36 @@
      ]
     },
     {
+     "date": "2026-12-17",
+     "time": "7:00 PM",
+     "dow": "Thu",
+     "opponent": "Ascension Catholic",
+     "opp_class": "10-1A",
+     "flag": "T",
+     "tournament": "Hanson Memorial 12/16/26 - 12/19/26 (903 Anderson Street Franklin, LA 70538)",
+     "ha": "A",
+     "result": "L",
+     "ot": "No",
+     "score": "55-59",
+     "pts_for": 55,
+     "pts_against": 59,
+     "raw": [
+      "5.",
+      "Hanson Memorial",
+      "7-1A",
+      "12/17/2026 7:00:00 PM Thu",
+      "Ascension Catholic",
+      "10-1A",
+      "T",
+      "Hanson Memorial 12/16/26 - 12/19/26 (903 Anderson Street Franklin, LA 70538)",
+      "1",
+      "A",
+      "L",
+      "No",
+      "55-59"
+     ]
+    },
+    {
      "date": "2026-12-29",
      "time": "6:30 PM",
      "dow": "Tue",
@@ -11697,7 +11727,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "5.",
+      "6.",
       "Hanson Memorial",
       "7-1A",
       "12/29/2026 6:30:00 PM Tue",
@@ -11727,7 +11757,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "6.",
+      "7.",
       "Hanson Memorial",
       "7-1A",
       "1/5/2027 6:30:00 AM Tue",
@@ -11757,7 +11787,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "7.",
+      "8.",
       "Hanson Memorial",
       "7-1A",
       "1/8/2027 6:30:00 PM Fri",
@@ -11787,7 +11817,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "8.",
+      "9.",
       "Hanson Memorial",
       "7-1A",
       "1/12/2027 6:30:00 AM Tue",
@@ -11817,7 +11847,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "9.",
+      "10.",
       "Hanson Memorial",
       "7-1A",
       "1/19/2027 6:30:00 PM Tue",
@@ -11847,7 +11877,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "10.",
+      "11.",
       "Hanson Memorial",
       "7-1A",
       "1/22/2027 6:30:00 AM Fri",
@@ -11877,7 +11907,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "11.",
+      "12.",
       "Hanson Memorial",
       "7-1A",
       "1/26/2027 6:30:00 PM Tue",
@@ -11907,7 +11937,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "12.",
+      "13.",
       "Hanson Memorial",
       "7-1A",
       "1/29/2027 5:00:00 PM Fri",
@@ -11937,7 +11967,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "13.",
+      "14.",
       "Hanson Memorial",
       "7-1A",
       "2/5/2027 5:30:00 PM Fri",
@@ -11967,7 +11997,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "14.",
+      "15.",
       "Hanson Memorial",
       "7-1A",
       "2/8/2027 6:30:00 PM Mon",
@@ -11997,7 +12027,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "15.",
+      "16.",
       "Hanson Memorial",
       "7-1A",
       "2/12/2027 7:30:00 PM Fri",
@@ -12027,7 +12057,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "16.",
+      "17.",
       "Hanson Memorial",
       "7-1A",
       "2/16/2027 7:00:00 PM Tue",
@@ -12057,7 +12087,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "17.",
+      "18.",
       "Hanson Memorial",
       "7-1A",
       "2/19/2027 6:30:00 PM Fri",
@@ -12073,11 +12103,11 @@
      ]
     }
    ],
-   "html_len": 31212,
+   "html_len": 32793,
    "school_id": "153",
    "record": {
     "w": 1,
-    "l": 3,
+    "l": 4,
     "other_results": 0
    }
   },
@@ -12787,6 +12817,36 @@
      ]
     },
     {
+     "date": "2026-12-17",
+     "time": "7:00 PM",
+     "dow": "Thu",
+     "opponent": "St. Martin's Episcopal",
+     "opp_class": "10-1A",
+     "flag": "T",
+     "tournament": "Ascension Christian 12/16/26 - 12/19/26 (14408 EA Academy Road Gonzales, LA 70737)",
+     "ha": "A",
+     "result": "W",
+     "ot": "No",
+     "score": "56-50",
+     "pts_for": 56,
+     "pts_against": 50,
+     "raw": [
+      "6.",
+      "Destrehan",
+      "7-5A",
+      "12/17/2026 7:00:00 PM Thu",
+      "St. Martin's Episcopal",
+      "10-1A",
+      "T",
+      "Ascension Christian 12/16/26 - 12/19/26 (14408 EA Academy Road Gonzales, LA 70737)",
+      "1",
+      "A",
+      "W",
+      "No",
+      "56-50"
+     ]
+    },
+    {
      "date": "2026-12-21",
      "time": "6:00 PM",
      "dow": "Mon",
@@ -12801,7 +12861,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "6.",
+      "7.",
       "Destrehan",
       "7-5A",
       "12/21/2026 6:00:00 PM Mon",
@@ -12831,7 +12891,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "7.",
+      "8.",
       "Destrehan",
       "7-5A",
       "1/4/2027 6:00:00 PM Mon",
@@ -12861,7 +12921,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "8.",
+      "9.",
       "Destrehan",
       "7-5A",
       "1/5/2027 5:30:00 PM Tue",
@@ -12891,7 +12951,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "9.",
+      "10.",
       "Destrehan",
       "7-5A",
       "1/7/2027 6:00:00 PM Thu",
@@ -12921,7 +12981,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "10.",
+      "11.",
       "Destrehan",
       "7-5A",
       "1/8/2027 6:00:00 PM Fri",
@@ -12951,7 +13011,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "11.",
+      "12.",
       "Destrehan",
       "7-5A",
       "1/15/2027 6:00:00 PM Fri",
@@ -12981,7 +13041,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "12.",
+      "13.",
       "Destrehan",
       "7-5A",
       "1/18/2027 6:00:00 PM Mon",
@@ -13011,7 +13071,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "13.",
+      "14.",
       "Destrehan",
       "7-5A",
       "1/26/2027 6:30:00 PM Tue",
@@ -13041,7 +13101,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "14.",
+      "15.",
       "Destrehan",
       "7-5A",
       "1/29/2027 5:30:00 PM Fri",
@@ -13071,7 +13131,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "15.",
+      "16.",
       "Destrehan",
       "7-5A",
       "2/2/2027 7:00:00 PM Tue",
@@ -13101,7 +13161,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "16.",
+      "17.",
       "Destrehan",
       "7-5A",
       "2/5/2027 7:00:00 PM Fri",
@@ -13131,7 +13191,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "17.",
+      "18.",
       "Destrehan",
       "7-5A",
       "2/10/2027 7:00:00 PM Wed",
@@ -13161,7 +13221,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "18.",
+      "19.",
       "Destrehan",
       "7-5A",
       "2/12/2027 6:00:00 PM Fri",
@@ -13191,7 +13251,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "19.",
+      "20.",
       "Destrehan",
       "7-5A",
       "2/19/2027 6:00:00 PM Fri",
@@ -13207,10 +13267,10 @@
      ]
     }
    ],
-   "html_len": 35686,
+   "html_len": 37271,
    "school_id": "92",
    "record": {
-    "w": 3,
+    "w": 4,
     "l": 2,
     "other_results": 0
    }
@@ -24281,11 +24341,11 @@
      "flag": null,
      "tournament": null,
      "ha": "A",
-     "result": null,
+     "result": "L",
      "ot": "No",
-     "score": null,
-     "pts_for": null,
-     "pts_against": null,
+     "score": "62-94",
+     "pts_for": 62,
+     "pts_against": 94,
      "raw": [
       "9.",
       "Patterson",
@@ -24297,9 +24357,9 @@
       "",
       "1",
       "A",
-      "",
+      "L",
       "No",
-      ""
+      "62-94"
      ]
     },
     {
@@ -24753,11 +24813,11 @@
      ]
     }
    ],
-   "html_len": 41493,
+   "html_len": 41499,
    "school_id": "472",
    "record": {
     "w": 4,
-    "l": 4,
+    "l": 5,
     "other_results": 0
    }
   },
@@ -26661,6 +26721,36 @@
      ]
     },
     {
+     "date": "2026-12-17",
+     "time": null,
+     "dow": "Thu",
+     "opponent": "Dutchtown",
+     "opp_class": "5-5A",
+     "flag": "T",
+     "tournament": "Thibodaux 12/17/26 - 12/19/26 (1355 Tiger Drive Thibodaux, LA 70301)",
+     "ha": "A",
+     "result": "W",
+     "ot": "No",
+     "score": "49-41",
+     "pts_for": 49,
+     "pts_against": 41,
+     "raw": [
+      "10.",
+      "Destrehan",
+      "7-5A",
+      "12/17/2026 Thu",
+      "Dutchtown",
+      "5-5A",
+      "T",
+      "Thibodaux 12/17/26 - 12/19/26 (1355 Tiger Drive Thibodaux, LA 70301)",
+      "1",
+      "A",
+      "W",
+      "No",
+      "49-41"
+     ]
+    },
+    {
      "date": "2026-12-18",
      "time": "5:30 PM",
      "dow": "Fri",
@@ -26675,7 +26765,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "10.",
+      "11.",
       "Destrehan",
       "7-5A",
       "12/18/2026 5:30:00 PM Fri",
@@ -26705,7 +26795,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "11.",
+      "12.",
       "Destrehan",
       "7-5A",
       "12/21/2026 5:30:00 PM Mon",
@@ -26735,7 +26825,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "12.",
+      "13.",
       "Destrehan",
       "7-5A",
       "12/22/2026 5:00:00 PM Tue",
@@ -26765,7 +26855,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "13.",
+      "14.",
       "Destrehan",
       "7-5A",
       "12/28/2026 3:00:00 PM Mon",
@@ -26795,7 +26885,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "14.",
+      "15.",
       "Destrehan",
       "7-5A",
       "12/30/2026 3:00:00 PM Wed",
@@ -26825,7 +26915,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "15.",
+      "16.",
       "Destrehan",
       "7-5A",
       "12/30/2026 4:30:00 PM Wed",
@@ -26855,7 +26945,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "16.",
+      "17.",
       "Destrehan",
       "7-5A",
       "1/5/2027 5:00:00 PM Tue",
@@ -26885,7 +26975,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "17.",
+      "18.",
       "Destrehan",
       "7-5A",
       "1/8/2027 6:00:00 PM Fri",
@@ -26915,7 +27005,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "18.",
+      "19.",
       "Destrehan",
       "7-5A",
       "1/12/2027 6:30:00 PM Tue",
@@ -26945,7 +27035,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "19.",
+      "20.",
       "Destrehan",
       "7-5A",
       "1/15/2027 4:30:00 PM Fri",
@@ -26975,7 +27065,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "20.",
+      "21.",
       "Destrehan",
       "7-5A",
       "1/19/2027 6:00:00 PM Tue",
@@ -27005,7 +27095,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "21.",
+      "22.",
       "Destrehan",
       "7-5A",
       "1/22/2027 5:30:00 PM Fri",
@@ -27035,7 +27125,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "22.",
+      "23.",
       "Destrehan",
       "7-5A",
       "1/26/2027 6:00:00 PM Tue",
@@ -27065,7 +27155,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "23.",
+      "24.",
       "Destrehan",
       "7-5A",
       "1/29/2027 6:00:00 PM Fri",
@@ -27095,7 +27185,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "24.",
+      "25.",
       "Destrehan",
       "7-5A",
       "2/2/2027 6:00:00 PM Tue",
@@ -27125,7 +27215,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "25.",
+      "26.",
       "Destrehan",
       "7-5A",
       "2/5/2027 6:00:00 PM Fri",
@@ -27155,7 +27245,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "26.",
+      "27.",
       "Destrehan",
       "7-5A",
       "2/10/2027 6:00:00 PM Wed",
@@ -27185,7 +27275,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "27.",
+      "28.",
       "Destrehan",
       "7-5A",
       "2/12/2027 6:00:00 PM Fri",
@@ -27201,10 +27291,10 @@
      ]
     }
    ],
-   "html_len": 47907,
+   "html_len": 49453,
    "school_id": "313",
    "record": {
-    "w": 5,
+    "w": 6,
     "l": 4,
     "other_results": 1
    }
@@ -27916,7 +28006,7 @@
    },
    "Centerville": {
     "w": 2,
-    "l": 4,
+    "l": 5,
     "school_id": "63"
    },
    "Franklin": {
@@ -27946,7 +28036,7 @@
    },
    "Hanson Memorial": {
     "w": 1,
-    "l": 3,
+    "l": 4,
     "school_id": "153"
    },
    "V.B. Glencoe Charter": {
@@ -27955,7 +28045,7 @@
     "school_id": "526"
    },
    "Destrehan": {
-    "w": 3,
+    "w": 4,
     "l": 2,
     "school_id": "92"
    },
@@ -28015,7 +28105,7 @@
     "school_id": "88"
    },
    "Southside": {
-    "w": 2,
+    "w": 3,
     "l": 2,
     "school_id": "509"
    },
@@ -28081,7 +28171,7 @@
    },
    "St. Martin's Episcopal": {
     "w": 6,
-    "l": 0,
+    "l": 1,
     "school_id": "323"
    },
    "Walter L. Cohen": {
@@ -28091,7 +28181,7 @@
    },
    "North Vermilion": {
     "w": 6,
-    "l": 2,
+    "l": 3,
     "school_id": "237"
    },
    "Haynes Academy": {
@@ -28130,7 +28220,7 @@
     "school_id": "271"
    },
    "Beau Chene": {
-    "w": 2,
+    "w": 3,
     "l": 8,
     "school_id": "25"
    },
@@ -28155,18 +28245,18 @@
     "school_id": "268"
    },
    "Parkview Baptist": {
-    "w": 4,
+    "w": 5,
     "l": 2,
     "school_id": "254"
    },
    "Natchitoches Central": {
-    "w": 9,
+    "w": 10,
     "l": 0,
     "school_id": "228"
    },
    "Sulphur": {
     "w": 8,
-    "l": 0,
+    "l": 1,
     "school_id": "333"
    },
    "Archbishop Rummel": {
@@ -28265,17 +28355,17 @@
     "school_id": "260"
    },
    "Prairieville": {
-    "w": 9,
+    "w": 10,
     "l": 2,
     "school_id": "536"
    },
    "Thomas Jefferson": {
-    "w": 4,
+    "w": 5,
     "l": 4,
     "school_id": "375"
    },
    "Helix Mentorship Academy": {
-    "w": 1,
+    "w": 2,
     "l": 6,
     "school_id": "403"
    },
@@ -28290,7 +28380,7 @@
     "school_id": "262"
    },
    "Ascension Catholic": {
-    "w": 0,
+    "w": 1,
     "l": 0,
     "school_id": "12"
    },
@@ -28315,13 +28405,13 @@
     "school_id": "515"
    },
    "Delcambre": {
-    "w": 4,
+    "w": 5,
     "l": 2,
     "school_id": "85"
    },
    "Dunham": {
     "w": 0,
-    "l": 3,
+    "l": 4,
     "school_id": "100"
    },
    "Berchmans Academy": {
@@ -28330,7 +28420,7 @@
     "school_id": "522"
    },
    "Erath": {
-    "w": 5,
+    "w": 6,
     "l": 2,
     "school_id": "117"
    },
@@ -28341,7 +28431,7 @@
    },
    "Jeanerette": {
     "w": 1,
-    "l": 0,
+    "l": 1,
     "school_id": "175"
    },
    "Westminster Christian - Lafayette": {
@@ -28351,7 +28441,7 @@
    },
    "Vermilion Catholic": {
     "w": 0,
-    "l": 5,
+    "l": 6,
     "school_id": "346"
    },
    "Ascension Episcopal": {
@@ -28371,7 +28461,7 @@
    },
    "St. Martinville": {
     "w": 1,
-    "l": 6,
+    "l": 7,
     "school_id": "324"
    },
    "Loreauville": {
@@ -28391,16 +28481,16 @@
    },
    "White Castle": {
     "w": 3,
-    "l": 4,
+    "l": 5,
     "school_id": "364"
    },
    "Peabody": {
     "w": 10,
-    "l": 0,
+    "l": 1,
     "school_id": "257"
    },
    "LaGrange": {
-    "w": 2,
+    "w": 3,
     "l": 8,
     "school_id": "191"
    },
@@ -28441,7 +28531,7 @@
    },
    "Kaplan": {
     "w": 1,
-    "l": 1,
+    "l": 2,
     "school_id": "182"
    },
    "South Cameron": {
@@ -28505,7 +28595,7 @@
     "school_id": "287"
    },
    "Edna Karr": {
-    "w": 5,
+    "w": 6,
     "l": 2,
     "school_id": "183"
    },
@@ -28598,7 +28688,7 @@
    },
    "Patterson": {
     "w": 4,
-    "l": 4,
+    "l": 5,
     "school_id": "472"
    },
    "West St. Mary": {
@@ -28617,7 +28707,7 @@
     "school_id": "373"
    },
    "Destrehan": {
-    "w": 5,
+    "w": 6,
     "l": 4,
     "school_id": "313"
    },
@@ -28712,7 +28802,7 @@
     "school_id": "420"
    },
    "Chalmette": {
-    "w": 3,
+    "w": 4,
     "l": 7,
     "school_id": "290"
    },
@@ -28773,7 +28863,7 @@
    },
    "Dutchtown": {
     "w": 4,
-    "l": 5,
+    "l": 6,
     "school_id": "323"
    },
    "Walker": {
@@ -28812,7 +28902,7 @@
     "school_id": "322"
    },
    "North Vermilion": {
-    "w": 4,
+    "w": 5,
     "l": 5,
     "school_id": "453"
    },
@@ -28828,7 +28918,7 @@
    },
    "Warren Easton": {
     "w": 1,
-    "l": 10,
+    "l": 11,
     "school_id": "329"
    },
    "De La Salle": {
@@ -28902,7 +28992,7 @@
     "school_id": "486"
    },
    "East Jefferson": {
-    "w": 9,
+    "w": 10,
     "l": 1,
     "school_id": "327"
    },
@@ -28923,7 +29013,7 @@
    },
    "White Castle": {
     "w": 6,
-    "l": 3,
+    "l": 4,
     "school_id": "581"
    },
    "George Washington Carver": {
@@ -29037,7 +29127,7 @@
     "school_id": "282"
    },
    "Jeanerette": {
-    "w": 1,
+    "w": 2,
     "l": 4,
     "school_id": "392"
    },
@@ -29053,7 +29143,7 @@
    },
    "St. Martinville": {
     "w": 3,
-    "l": 3,
+    "l": 4,
     "school_id": "540"
    },
    "Lafayette Christian": {
@@ -29097,7 +29187,7 @@
     "school_id": "372"
    },
    "McDonogh #35": {
-    "w": 0,
+    "w": 1,
     "l": 5,
     "school_id": "430"
    },
@@ -29130,7 +29220,7 @@
   "source": "Louisiana vs. All Y'all",
   "season": 2027,
   "boys": {
-   "fetched_at": "2026-12-17T20:24:48-06:00",
+   "fetched_at": "2026-12-18T03:48:02+00:00",
    "url": "https://louisianavsallyall.com/boys-basketball/power-ratings/?season=2027",
    "kept": false,
    "divisions": {
@@ -32532,7 +32622,7 @@
    }
   },
   "girls": {
-   "fetched_at": "2026-12-17T20:24:48-06:00",
+   "fetched_at": "2026-12-18T03:48:02+00:00",
    "url": "https://louisianavsallyall.com/girls-basketball/power-ratings/?season=2027",
    "kept": false,
    "divisions": {

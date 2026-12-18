@@ -13,6 +13,7 @@ import sys
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
+import power
 import scrape
 
 ROOT = Path(__file__).resolve().parent
@@ -128,7 +129,16 @@ def transform(raw, teams):
                 )
             )
         data[gender] = rows
-    return dict(meta=dict(updated=format_stamp(now), season=raw.get("season") or "2026-27"), data=data)
+    meta = dict(updated=format_stamp(now), season=raw.get("season") or "2026-27")
+    pw = raw.get("power_ratings") or {}
+    view = {}
+    for gender in ("boys", "girls"):
+        view[gender] = power.build_power_view(pw, gender, [row["n"] for row in data[gender]])
+        fetched = view[gender].get("fetched_at")
+        if fetched:
+            moment = datetime.datetime.fromisoformat(fetched).astimezone(ZoneInfo("America/Chicago"))
+            view[gender]["stamp"] = format_stamp(moment)
+    return dict(meta=meta, data=data, power=view)
 
 
 def required_names(gender, teams, raw):

@@ -73,18 +73,57 @@ main.wrap{padding-bottom:16px}
  .row.hd{display:none}
  .row .d{grid-area:d;font-weight:600;white-space:nowrap}.row .o{grid-area:o}.row .res{grid-area:r}
  .row .tag{grid-area:t;text-align:left}
+
+ .views{width:100%}.view{flex:1;padding:10px 6px;font-size:14px}
+ .team>button{grid-template-columns:1fr auto 28px;grid-template-areas:"n r c" "k r c" "p r c"}
+ .tp{grid-area:p;text-align:left;font-size:13px}.tp b{font-size:13.5px}.tp small{display:inline;margin-left:4px}
+ .pcard{grid-template-columns:52px 1fr;background:#fff;border:1px solid var(--line);border-radius:12px;margin:0 0 8px;padding:12px}
+ .pstat{grid-column:2;text-align:left}
+ .dgrp h3{border-radius:8px;margin:0 0 6px}
+ .dgrp{border-top:0;margin-top:6px}
 }
+.views{display:flex;gap:6px;background:#fff;padding:4px;border-radius:12px;border:1px solid var(--line)}
+.view{appearance:none;border:0;background:transparent;font:inherit;font-weight:700;font-size:15px;color:var(--navy);padding:10px 18px;min-height:44px;border-radius:9px;cursor:pointer}
+.view[aria-selected=true]{background:var(--navy);color:#fff;box-shadow:inset 0 -3px 0 var(--carolina)}
+.view:focus-visible{outline:3px solid var(--carolina-ink);outline-offset:2px}
+.colhead,.team>button{grid-template-columns:1fr 110px 70px 150px 44px}
+.tp{text-align:right;font-variant-numeric:tabular-nums;font-size:14px;color:var(--navy);font-weight:600}
+.tp b{font-weight:800;font-size:16px}
+.pw1{white-space:nowrap}
+.tp small{display:block;color:var(--muted);font-size:11.5px;font-weight:600}
+.pwline{font-size:13.5px;color:var(--navy);background:#fff;border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:6px 0 4px}
+.pwline b{font-weight:800}
+.phead{padding:14px 14px 6px}
+.phead h2{margin:0 0 4px;font-size:20px;color:var(--navy)}
+.phead p{margin:0;font-size:13px;color:var(--muted)}
+.dgrp{border-top:1px solid var(--line)}
+.dgrp h3{margin:0;background:var(--navy);color:#fff;font-size:14px;letter-spacing:.04em;padding:8px 14px;display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.dgrp h3 i{font-style:normal;font-weight:600;color:var(--silver)}
+.pcard{display:grid;grid-template-columns:64px 1fr 150px;gap:4px 12px;padding:11px 14px;border-bottom:1px solid var(--line);align-items:start}
+.pcard:nth-of-type(odd){background:var(--paper)}
+.seed{font-weight:800;font-size:22px;color:var(--navy);font-variant-numeric:tabular-nums;line-height:1.1}
+.seed small{display:block;font-size:11px;font-weight:700;color:var(--muted);letter-spacing:.06em;text-transform:uppercase}
+.pn{font-weight:700;font-size:16px}
+.pm{font-size:13px;color:var(--muted)}
+.po{font-size:14px;margin-top:4px}
+.badge{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.04em;text-transform:uppercase;border-radius:999px;padding:4px 10px;border:1px solid var(--navy);color:var(--navy);background:#fff;white-space:nowrap}
+.badge.home{background:var(--navy);color:#fff}
+.badge.away{background:var(--carolina);border-color:var(--carolina-ink);color:var(--navy)}
+.badge.out,.badge.nr{border-color:var(--line);color:var(--muted);background:var(--void)}
+.pstat{text-align:right}
 </style></head><body>
 <header><div class="wrap"><div class="mark">COACH D</div><h1>Area High School Basketball</h1>
 <p class="sub">Schedules, results and records &middot; Lafourche, Terrebonne, St. Mary &amp; St. Charles parishes &middot; <span id="season"></span></p></div></header>
 <main class="wrap">
  <div class="bar">
   <div class="tabs" role="tablist" aria-label="Boys or girls"><button class="tab" role="tab" id="t-boys" aria-selected="true" data-g="boys">Boys</button><button class="tab" role="tab" id="t-girls" aria-selected="false" data-g="girls">Girls</button></div>
+  <div class="views" role="tablist" aria-label="View"><button class="view" role="tab" id="v-sched" aria-selected="true" data-v="sched">Schedules &amp; Results</button><button class="view" role="tab" id="v-playoffs" aria-selected="false" data-v="playoffs">If Playoffs Started Today</button></div>
   <div class="chips" id="chips" role="group" aria-label="Filter by parish"></div>
  </div>
- <p class="stamp">Last updated <b id="upd"></b> &middot; Source: LHSAA</p>
+ <p class="stamp">Last updated <b id="upd"></b> &middot; Source: LHSAA<span id="pwstamp"></span></p>
  <section class="panel" id="p-boys" role="tabpanel" aria-labelledby="t-boys"></section>
  <section class="panel" id="p-girls" role="tabpanel" aria-labelledby="t-girls" hidden></section>
+ <p class="foot" id="pwfoot" hidden>Power Rank is the team&rsquo;s place in its LHSAA playoff division on Louisiana vs. All Y&rsquo;all&rsquo;s power ratings; Power Rating (PR) is that rating. &ldquo;If Playoffs Started Today&rdquo; seeds each division by that power rank and applies the LHSAA bracket: Non-Select Divisions I&ndash;IV take 28 teams (seeds 1&ndash;4 get a first-round bye), Select Divisions I&ndash;IV take 24 (seeds 1&ndash;8 get a bye), and Class B takes 20 (seeds 1&ndash;12 get a bye). Home/Away assumes the higher seed hosts, as LHSAA marked in nearly every 2026 bi-district game. LHSAA places teams with fewer than 15 regular-season games at the bottom of the bracket, which can change seeds late in the season. Projections only &mdash; LHSAA sets the official bracket.</p>
  <p class="foot">Records count games LHSAA lists as W or L this season, including tournament games; cancelled and postponed games are not counted. Tap a team for its schedule. &ldquo;Pending&rdquo; = date has passed and LHSAA has no result yet. Unofficial &mdash; see LHSAA for official records.</p>
 </main>
 <script>
@@ -97,6 +136,7 @@ function chicagoToday(){
 }
 var TODAY=chicagoToday();
 $("#season").textContent=D.meta.season+" season";$("#upd").textContent=D.meta.updated;
+(function(){var p=D.power||{},b=p.boys||{},gl=p.girls||{},st=b.stamp||gl.stamp;if(st)$("#pwstamp").innerHTML=" &middot; Power ratings: Louisiana vs. All Y&rsquo;all, "+esc(st)+((b.kept||gl.kept)?" (previous ratings kept)":"")})();
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
 var DW=["Sun","Mon","Tue","Wed","Thu","Fri","Sat"];
 function fd(s){var p=s.split("-"),dt=new Date(+p[0],+p[1]-1,+p[2]);return DW[dt.getDay()]+" "+(+p[1])+"/"+(+p[2])}
@@ -116,21 +156,53 @@ function sched(t){var h='<div class="row hd"><span>Date</span><span>Opponent</sp
   h+='<div class="row'+(isVoid(g)?" void":"")+'"><span class="d">'+fd(g[0])+'</span><span class="o">'+(g[4]==="A"?"at ":"")+esc(g[2])+(g[3]?" ("+g[3]+")":"")+(g[10]?'<span class="orec"> ('+esc(g[10])+')</span>':"")+'</span><span class="res '+resClass(g)+'"'+(g[5]==="P"?' title="LHSAA result code P"':'')+">"+resCell(g)+"</span>"+tag+"</div>"});
  return h}
 var CH='<svg class="chev" width="20" height="20" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M2.75 5.25 10 15.25 17.25 5.25" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>';
-function build(g){var el=$("#p-"+g),list=D.data[g],h='<div class="scroller"><div class="colhead"><span>Team</span><span>Dist/Class</span><span>W-L</span><span></span></div>';
+function build(g){var el=$("#p-"+g),list=D.data[g],h='<div class="scroller"><div class="colhead"><span>Team</span><span>Dist/Class</span><span>W-L</span><span>Power Rank &middot; Rating</span><span></span></div>';
  PAR.forEach(function(p){var ts=list.filter(function(t){return t.p===p}).sort(function(a,b){return a.n<b.n?-1:1});if(!ts.length)return;
   h+='<div class="parish" data-p="'+esc(p)+'"><span>'+esc(p)+' Parish</span><i>'+ts.length+' teams</i></div>';
-  ts.forEach(function(t){h+='<div class="team" data-p="'+esc(p)+'" data-open="false"><button type="button" aria-expanded="false"><span class="tn">'+esc(t.n)+'</span><span class="tc">'+esc(t.c)+'</span><span class="tr">'+t.w+"-"+t.l+"</span>"+CH+'</button><div class="sched-box"><div class="sched">'+sched(t)+'</div></div></div>'})});
+  ts.forEach(function(t){h+='<div class="team" data-p="'+esc(p)+'" data-open="false"><button type="button" aria-expanded="false"><span class="tn">'+esc(t.n)+'</span><span class="tc">'+esc(t.c)+'</span><span class="tr">'+t.w+"-"+t.l+"</span>"+prCell(g,t.n)+CH+'</button><div class="sched-box">'+prLine(g,t.n)+'<div class="sched">'+sched(t)+'</div></div></div>'})});
  if(g==="girls")h+='<p class="note">V.B. Glencoe Charter (St. Mary) does not appear in LHSAA&rsquo;s girls basketball list.</p>';
  el.innerHTML=h+"</div>"}
+
+var view="sched";
+function P(g){return (D.power&&D.power[g])||{teams:{},available:false}}
+function pt(g,n){return P(g).teams[n]||null}
+function prCell(g,n){var x=pt(g,n);if(!x)return '<span class="tp"><small>'+(P(g).available?"Not rated":"&mdash;")+'</small></span>';
+ return '<span class="tp"><span class="pw1">Power <b>#'+x.rank+'</b> &middot; PR <b>'+esc(x.pr)+'</b></span><small>'+esc(x.div)+'</small></span>'}
+function prLine(g,n){var x=pt(g,n);if(!x)return P(g).available?'<div class="pwline">Power Rank: not listed on Louisiana vs. All Y&rsquo;all yet.</div>':"";
+ return '<div class="pwline">Power Rank <b>#'+x.rank+'</b> of '+x.of+' in '+esc(x.div)+' &middot; Power Rating <b>'+esc(x.pr)+'</b></div>'}
+function oppTxt(o){return "#"+o.seed+" "+(o.team?esc(o.team):"TBD")+(o.pr?" (PR "+esc(o.pr)+")":"")}
+function badge(st){var m={bye:["bye","First-Round Bye"],home:["home","Home"],away:["away","Away"],out:["out","Outside Bracket"],nr:["nr","Not Rated"]};var b=m[st];return '<span class="badge '+b[0]+'">'+b[1]+"</span>"}
+function projText(x){var p=x.proj;
+ if(p.status==="out")return "Ranked #"+x.rank+" of "+x.of+"; top "+p.size+" make the bracket.";
+ if(p.status==="bye"){var w=p.plays;return w.length===2?"First-Round Bye &mdash; plays winner of "+oppTxt(w[0])+" vs "+oppTxt(w[1]):"First-Round Bye &mdash; plays "+oppTxt(w[0])+" in the regional round"}
+ return (p.status==="home"?"Hosts ":"At ")+oppTxt(p.opponent)}
+function playoffs(g){var el=$("#p-"+g),pw=P(g),list=D.data[g];
+ if(!pw.available){el.innerHTML='<div class="scroller"><p class="note">Power ratings are not available right now.</p></div>';return}
+ var byDiv={},outside=[],notrate=[];
+ list.forEach(function(t){var x=pw.teams[t.n];if(!x){notrate.push(t);return}
+  if(x.proj.status==="out"){outside.push([t,x]);return}
+  (byDiv[x.div]=byDiv[x.div]||[]).push([t,x])});
+ var order=["Non-Select Division I","Non-Select Division II","Non-Select Division III","Non-Select Division IV","Select Division I","Select Division II","Select Division III","Select Division IV","Class B","Class C"];
+ var h='<div class="scroller"><div class="phead"><h2>If Playoffs Started Today &middot; '+(g==="boys"?"Boys":"Girls")+'</h2><p>Projected from current power rankings'+(pw.stamp?" (Louisiana vs. All Y&rsquo;all, "+esc(pw.stamp)+")":"")+(pw.kept?" &middot; previous ratings kept":"")+". Seeds follow power rank within each division.</p></div>";
+ function card(t,x,st){return '<div class="pcard" data-p="'+esc(t.p)+'"><div class="seed">'+(x?"#"+x.rank:"&mdash;")+'<small>Seed</small></div><div><div class="pn">'+esc(t.n)+'</div><div class="pm">'+esc(t.p)+' Parish'+(x?'<span class="pw1"> &middot; '+esc(x.div)+'</span><span class="pw1"> &middot; PR '+esc(x.pr)+'</span>':"")+'</div>'+(x?'<div class="po">'+projText(x)+"</div>":'<div class="po">Not listed on Louisiana vs. All Y&rsquo;all power ratings yet.</div>')+'</div><div class="pstat">'+badge(st)+"</div></div>"}
+ order.forEach(function(d){var ts=byDiv[d];if(!ts)return;ts.sort(function(a,b){return a[1].rank-b[1].rank});
+  h+='<div class="dgrp"><h3><span>'+esc(d)+'</span><i>'+pw.sizes[d]+'-team bracket &middot; '+pw.counts[d]+' rated</i></h3>';
+  ts.forEach(function(z){h+=card(z[0],z[1],z[1].proj.status)});h+="</div>"});
+ if(outside.length||notrate.length){outside.sort(function(a,b){return a[1].div<b[1].div?-1:a[1].div>b[1].div?1:a[1].rank-b[1].rank});
+  h+='<div class="dgrp outlist"><h3><span>Outside the bracket today</span><i>'+(outside.length+notrate.length)+' teams</i></h3>';
+  outside.forEach(function(z){h+=card(z[0],z[1],"out")});notrate.forEach(function(t){h+=card(t,null,"nr")});h+="</div>"}
+ el.innerHTML=h+"</div>"}
+function renderAll(){["boys","girls"].forEach(function(g){if(view==="playoffs")playoffs(g);else build(g)});apply();$("#pwfoot").hidden=view!=="playoffs"}
 build("boys");build("girls");
 function closeTeam(t){t.setAttribute("data-open","false");var b=t.querySelector("button");if(b)b.setAttribute("aria-expanded","false")}
 function openTeam(t){if(isMobile()){document.querySelectorAll("#p-"+cur+" .team[data-open=true]").forEach(function(x){if(x!==t)closeTeam(x)})}
  t.setAttribute("data-open","true");t.querySelector("button").setAttribute("aria-expanded","true")}
 document.addEventListener("click",function(e){var b=e.target.closest(".team>button");if(b){var t=b.parentNode,o=t.getAttribute("data-open")!=="true";if(o)openTeam(t);else closeTeam(t);return}
  var tb=e.target.closest(".tab");if(tb){cur=tb.dataset.g;["boys","girls"].forEach(function(g){$("#t-"+g).setAttribute("aria-selected",g===cur);$("#p-"+g).hidden=g!==cur});apply();return}
+ var vb=e.target.closest(".view");if(vb){view=vb.dataset.v;document.querySelectorAll(".view").forEach(function(x){x.setAttribute("aria-selected",x.dataset.v===view)});renderAll();return}
  var c=e.target.closest(".chip");if(c){filt=c.dataset.p;apply()}});
 function apply(){document.querySelectorAll(".chip").forEach(function(c){c.setAttribute("aria-pressed",c.dataset.p===filt)});
- document.querySelectorAll("#p-"+cur+" [data-p]").forEach(function(n){n.style.display=(filt==="All"||n.dataset.p===filt)?"":"none"});var sc=$("#p-"+cur+" .scroller");if(sc)sc.scrollTop=0}
+ document.querySelectorAll("#p-"+cur+" [data-p]").forEach(function(n){n.style.display=(filt==="All"||n.dataset.p===filt)?"":"none"});document.querySelectorAll("#p-"+cur+" .dgrp").forEach(function(gp){gp.style.display=[].some.call(gp.querySelectorAll("[data-p]"),function(c){return c.style.display!=="none"})?"":"none"});var sc=$("#p-"+cur+" .scroller");if(sc)sc.scrollTop=0}
 $("#chips").innerHTML=["All"].concat(PAR).map(function(p){return'<button class="chip" type="button" data-p="'+esc(p)+'" aria-pressed="'+(p==="All")+'">'+(p==="All"?"All parishes":esc(p))+"</button>"}).join("");
 if(/girls/.test(location.hash))$("#t-girls").click();
 if(/open/.test(location.hash)){var f=document.querySelector("#p-"+cur+" .team button");f&&f.click()}

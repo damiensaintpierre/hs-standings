@@ -34,6 +34,8 @@ import urllib.error
 import urllib.parse
 import urllib.request
 
+import power
+
 BASE = "https://www.lhsaaonline.org/pr/bbpr/admin/"
 UA = {"User-Agent": "Mozilla/5.0 (CoachD-standings; contact via site owner)"}
 GENDER = {
@@ -480,6 +482,28 @@ def main():
     result["unmatched_opponents"] = unmatched
     result["out_of_state_opponents"] = out_of_state
     result["problems"] = problems
+    # Power ratings are optional: a failure keeps the previous copy and never blocks the LHSAA update.
+    try:
+        tracked = {g: list(result[g].keys()) for g in ("boys", "girls")}
+        power_data, power_notes = power.refresh_power(previous.get("power_ratings"), tracked)
+    except Exception as e:  # noqa: BLE001
+        power_data, power_notes = previous.get("power_ratings"), ["power ratings step failed: %s" % e]
+    if power_data:
+        result["power_ratings"] = power_data
+    for note in power_notes:
+        print("POWER %s" % note, flush=True)
+    for g in ("boys", "girls"):
+        entry = (power_data or {}).get(g) or {}
+        divs = entry.get("divisions") or {}
+        found = sum(1 for n in result[g] if power.locate(divs, n)[1])
+        print(
+            "power %s: %d divisions, %d of %d tracked schools matched%s"
+            % (g, len(divs), found, len(result[g]), " (kept previous)" if entry.get("kept") else ""),
+            flush=True,
+        )
+        for n in result[g]:
+            if divs and not power.locate(divs, n)[1]:
+                print("power %s %s: not listed on Louisiana vs. All Y'all" % (g, n), flush=True)
     atomic_write(raw_path, result)
     status["exit"] = 1 if problems else 0
     status["opponents"] = {
@@ -487,6 +511,10 @@ def main():
         "unmatched": {gender: unmatched[gender] for gender in ("boys", "girls")},
         "out_of_state": out_of_state,
         "notes": opponent_notes,
+    }
+    status["power_ratings"] = {
+        "notes": power_notes,
+        "kept": {g: bool(((power_data or {}).get(g) or {}).get("kept")) for g in ("boys", "girls")},
     }
     status["seconds"] = round(time.time() - started, 1)
     atomic_write(os.path.join(out_dir, "scrape_status.json"), status)

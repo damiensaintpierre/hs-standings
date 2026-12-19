@@ -402,6 +402,14 @@
    "name": "Collegiate Baton Rouge"
   },
   {
+   "id": "850",
+   "name": "Columbia Academy - MS - MAIS"
+  },
+  {
+   "id": "849",
+   "name": "Columbia Academy - TN - TSSAA"
+  },
+  {
    "id": "77",
    "name": "Converse"
   },
@@ -718,6 +726,10 @@
    "name": "Georgetown"
   },
   {
+   "id": "844",
+   "name": "Georgia School for the Deaf - GA - GHSA"
+  },
+  {
    "id": "139",
    "name": "Gibsland-Coleman"
   },
@@ -1002,6 +1014,10 @@
    "name": "Kenner Discovery Health Science"
   },
   {
+   "id": "845",
+   "name": "Kentucky School for the Deaf - KY - KHSAA"
+  },
+  {
    "id": "184",
    "name": "Kentwood"
   },
@@ -1252,6 +1268,10 @@
   {
    "id": "223",
    "name": "Minden"
+  },
+  {
+   "id": "846",
+   "name": "Mississippi School for the Deaf - MS - MHSAA"
   },
   {
    "id": "745",
@@ -1690,6 +1710,10 @@
    "name": "South Cameron"
   },
   {
+   "id": "847",
+   "name": "South Carolina School for the Deaf - SC - SCHSL"
+  },
+  {
    "id": "305",
    "name": "South Lafourche"
   },
@@ -1840,6 +1864,10 @@
   {
    "id": "336",
    "name": "Tara"
+  },
+  {
+   "id": "848",
+   "name": "Tennessee School for the Deaf - TN - TSSAA"
   },
   {
    "id": "338",
@@ -2098,6 +2126,10 @@
   {
    "id": "231",
    "name": "Airline"
+  },
+  {
+   "id": "845",
+   "name": "Alabama School for the Deaf - AL - AHSAA"
   },
   {
    "id": "232",
@@ -2368,6 +2400,10 @@
    "name": "Collegiate Baton Rouge"
   },
   {
+   "id": "852",
+   "name": "Columbia Academy - MS - MAIS"
+  },
+  {
    "id": "299",
    "name": "Converse"
   },
@@ -2500,6 +2536,10 @@
    "name": "East St. John"
   },
   {
+   "id": "846",
+   "name": "Eastern NC School for the Deaf - NC - NCHSAA"
+  },
+  {
    "id": "330",
    "name": "Ebarb"
   },
@@ -2618,6 +2658,10 @@
   {
    "id": "358",
    "name": "Georgetown"
+  },
+  {
+   "id": "847",
+   "name": "Georgia School for the Deaf - GA - GHSA"
   },
   {
    "id": "359",
@@ -2824,6 +2868,10 @@
    "name": "Kenner Discovery Health Science"
   },
   {
+   "id": "848",
+   "name": "Kentucky School for the Deaf - KY - KHSAA"
+  },
+  {
    "id": "399",
    "name": "Kentwood"
   },
@@ -3012,6 +3060,10 @@
    "name": "Minden"
   },
   {
+   "id": "849",
+   "name": "Mississippi School for the Deaf - MS - MHSAA"
+  },
+  {
    "id": "439",
    "name": "Monterey"
   },
@@ -3136,11 +3188,11 @@
    "name": "Opelousas Catholic"
   },
   {
-   "id": "807",
+   "id": "838",
    "name": "Orange Beach - AL - AHSAA"
   },
   {
-   "id": "838",
+   "id": "807",
    "name": "Orange Beach - AL - AHSAA"
   },
   {
@@ -3364,6 +3416,10 @@
    "name": "South Cameron"
   },
   {
+   "id": "850",
+   "name": "South Carolina School for the Deaf - SC - SCHSL"
+  },
+  {
    "id": "521",
    "name": "South Lafourche"
   },
@@ -3498,6 +3554,10 @@
   {
    "id": "830",
    "name": "Sunlake - FL - FHSAA"
+  },
+  {
+   "id": "851",
+   "name": "Tennessee School for the Deaf - TN - TSSAA"
   },
   {
    "id": "554",

@@ -7,7 +7,7 @@ id from that gender's search dropdown (boys and girls ids differ). GET of the
 report URL does not return the schedule.
 
 About 45 requests cover the tracked schools: two dropdown pages plus one POST
-per team LHSAA lists (22 boys, 21 girls). V.B. Glencoe Charter is not on the
+per team LHSAA lists (23 boys, 22 girls). V.B. Glencoe Charter is not on the
 girls list. Those requests are spaced about 0.7s apart.
 
 Opponents outside that set get a record only when the schedule name matches

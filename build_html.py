@@ -17,7 +17,7 @@ import power
 import scrape
 
 ROOT = Path(__file__).resolve().parent
-PARISHES = ["Lafourche", "Terrebonne", "St. Mary", "St. Charles"]
+PARISHES = ["Lafourche", "Terrebonne", "St. Mary", "St. Charles", "Assumption"]
 GIRLS_NOT_LISTED = {"V.B. Glencoe Charter"}
 
 

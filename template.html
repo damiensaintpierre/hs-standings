@@ -143,7 +143,7 @@ main.wrap{padding-bottom:16px}
 }
 </style></head><body>
 <header><div class="wrap"><div class="mark">COACH D</div><h1>Area High School Basketball</h1>
-<p class="sub">Schedules, results and records &middot; Lafourche, Terrebonne, St. Mary &amp; St. Charles parishes &middot; <span id="season"></span></p></div></header>
+<p class="sub">Schedules, results and records &middot; Lafourche, Terrebonne, St. Mary, St. Charles &amp; Assumption parishes &middot; <span id="season"></span></p></div></header>
 <main class="wrap">
  <div class="bar">
   <div class="tabs" role="tablist" aria-label="Boys or girls"><button class="tab" role="tab" id="t-boys" aria-selected="true" data-g="boys">Boys</button><button class="tab" role="tab" id="t-girls" aria-selected="false" data-g="girls">Girls</button></div>
@@ -158,7 +158,7 @@ main.wrap{padding-bottom:16px}
 </main>
 <script>
 var D=/*DATA*/;
-var PAR=["Lafourche","Terrebonne","St. Mary","St. Charles"],cur="boys",filt="All";
+var PAR=["Lafourche","Terrebonne","St. Mary","St. Charles","Assumption"],cur="boys",filt="All";
 var $=function(s){return document.querySelector(s)};
 function chicagoToday(){
   try{return new Intl.DateTimeFormat("en-CA",{timeZone:"America/Chicago"}).format(new Date())}
@@ -188,7 +188,7 @@ function sched(t){var h='<div class="row hd"><span>Date</span><span>Opponent</sp
 var CH='<svg class="chev" width="20" height="20" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M2.75 5.25 10 15.25 17.25 5.25" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>';
 function build(g){var el=$("#p-"+g),list=D.data[g],h='<div class="scroller"><div class="colhead"><span>Team</span><span>Dist/Class</span><span>W-L</span><span>Power Rank &middot; Rating</span><span></span></div>';
  PAR.forEach(function(p){var ts=list.filter(function(t){return t.p===p}).sort(function(a,b){return a.n<b.n?-1:1});if(!ts.length)return;
-  h+='<div class="parish" data-p="'+esc(p)+'"><span>'+esc(p)+' Parish</span><i>'+ts.length+' teams</i></div>';
+  h+='<div class="parish" data-p="'+esc(p)+'"><span>'+esc(p)+' Parish</span><i>'+ts.length+(ts.length===1?' team':' teams')+'</i></div>';
   ts.forEach(function(t){h+='<div class="team" data-p="'+esc(p)+'" data-open="false"><button type="button" aria-expanded="false"><span class="tn">'+esc(t.n)+'</span><span class="tc">'+esc(t.c)+'</span><span class="tr">'+t.w+"-"+t.l+"</span>"+prCell(g,t.n)+CH+'</button><div class="sched-box">'+prLine(g,t.n)+'<div class="sched">'+sched(t)+'</div></div></div>'})});
  if(g==="girls")h+='<p class="note">V.B. Glencoe Charter (St. Mary) does not appear in LHSAA&rsquo;s girls basketball list.</p>';
  el.innerHTML=h+"</div>"}

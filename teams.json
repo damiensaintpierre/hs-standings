@@ -218,5 +218,15 @@
    "LHSAA School Directory (https://www.lhsaa.org/school-directory) city field",
    "https://en.wikipedia.org/wiki/List_of_high_schools_in_Louisiana"
   ]
+ },
+ {
+  "lhsaa_name": "Assumption",
+  "parish": "Assumption",
+  "city": "Napoleonville",
+  "type": "public",
+  "sources": [
+   "LHSAA School Directory (https://www.lhsaa.org/school-directory) city field: Napoleonville, 4A",
+   "https://en.wikipedia.org/wiki/List_of_high_schools_in_Louisiana"
+  ]
  }
 ]

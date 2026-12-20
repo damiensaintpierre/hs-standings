@@ -1,5 +1,5 @@
 {
- "scraped_at": "2026-12-20T03:36:52+00:00",
+ "scraped_at": "2026-12-20T18:35:37+00:00",
  "season": "2026-27",
  "source": "LHSAA (lhsaaonline.org)",
  "boys": {
@@ -817,7 +817,7 @@
      ]
     }
    ],
-   "html_len": 47602,
+   "html_len": 47603,
    "school_id": "67",
    "record": {
     "w": 10,
@@ -1549,7 +1549,7 @@
      ]
     }
    ],
-   "html_len": 42238,
+   "html_len": 42239,
    "school_id": "305",
    "record": {
     "w": 2,
@@ -2341,7 +2341,7 @@
      ]
     }
    ],
-   "html_len": 46630,
+   "html_len": 46631,
    "school_id": "341",
    "record": {
     "w": 5,
@@ -3043,7 +3043,7 @@
      ]
     }
    ],
-   "html_len": 40826,
+   "html_len": 40827,
    "school_id": "365",
    "record": {
     "w": 1,
@@ -3685,7 +3685,7 @@
      ]
     }
    ],
-   "html_len": 40179,
+   "html_len": 40180,
    "school_id": "112",
    "record": {
     "w": 5,
@@ -4447,7 +4447,7 @@
      ]
     }
    ],
-   "html_len": 46348,
+   "html_len": 46349,
    "school_id": "41",
    "record": {
     "w": 5,
@@ -5059,7 +5059,7 @@
      ]
     }
    ],
-   "html_len": 36433,
+   "html_len": 36434,
    "school_id": "307",
    "record": {
     "w": 3,
@@ -5348,12 +5348,12 @@
      "opp_class": "1-5A",
      "flag": "T",
      "tournament": "H.L. Bourgeois 12/17/26 - 12/19/26 (#1 Reservation Court Gray, LA 70359)",
-     "ha": "A",
-     "result": null,
+     "ha": "H",
+     "result": "L",
      "ot": "No",
-     "score": null,
-     "pts_for": null,
-     "pts_against": null,
+     "score": "51-61",
+     "pts_for": 51,
+     "pts_against": 61,
      "raw": [
       "10.",
       "Terrebonne",
@@ -5364,10 +5364,10 @@
       "T",
       "H.L. Bourgeois 12/17/26 - 12/19/26 (#1 Reservation Court Gray, LA 70359)",
       "1",
-      "A",
-      "",
+      "H",
+      "L",
       "No",
-      ""
+      "51-61"
      ]
     },
     {
@@ -5731,11 +5731,11 @@
      ]
     }
    ],
-   "html_len": 40154,
+   "html_len": 40161,
    "school_id": "339",
    "record": {
     "w": 3,
-    "l": 6,
+    "l": 7,
     "other_results": 0
    }
   },
@@ -6403,7 +6403,7 @@
      ]
     }
    ],
-   "html_len": 41906,
+   "html_len": 41907,
    "school_id": "344",
    "record": {
     "w": 5,
@@ -6985,7 +6985,7 @@
      ]
     }
    ],
-   "html_len": 34368,
+   "html_len": 34369,
    "school_id": "167",
    "record": {
     "w": 1,
@@ -7627,7 +7627,7 @@
      ]
     }
    ],
-   "html_len": 38554,
+   "html_len": 38555,
    "school_id": "399",
    "record": {
     "w": 3,
@@ -8389,7 +8389,7 @@
      ]
     }
    ],
-   "html_len": 43553,
+   "html_len": 43554,
    "school_id": "31",
    "record": {
     "w": 7,
@@ -9001,7 +9001,7 @@
      ]
     }
    ],
-   "html_len": 36978,
+   "html_len": 36979,
    "school_id": "63",
    "record": {
     "w": 3,
@@ -9583,7 +9583,7 @@
      ]
     }
    ],
-   "html_len": 36111,
+   "html_len": 36112,
    "school_id": "132",
    "record": {
     "w": 2,
@@ -10315,7 +10315,7 @@
      ]
     }
    ],
-   "html_len": 41651,
+   "html_len": 41652,
    "school_id": "226",
    "record": {
     "w": 3,
@@ -11017,7 +11017,7 @@
      ]
     }
    ],
-   "html_len": 41915,
+   "html_len": 41916,
    "school_id": "256",
    "record": {
     "w": 6,
@@ -11749,7 +11749,7 @@
      ]
     }
    ],
-   "html_len": 44247,
+   "html_len": 44248,
    "school_id": "359",
    "record": {
     "w": 6,
@@ -12331,7 +12331,7 @@
      ]
     }
    ],
-   "html_len": 36620,
+   "html_len": 36621,
    "school_id": "66",
    "record": {
     "w": 3,
@@ -12943,7 +12943,7 @@
      ]
     }
    ],
-   "html_len": 35935,
+   "html_len": 35936,
    "school_id": "153",
    "record": {
     "w": 1,
@@ -13495,7 +13495,7 @@
      ]
     }
    ],
-   "html_len": 32593,
+   "html_len": 32594,
    "school_id": "526",
    "record": {
     "w": 0,
@@ -14167,7 +14167,7 @@
      ]
     }
    ],
-   "html_len": 40398,
+   "html_len": 40399,
    "school_id": "92",
    "record": {
     "w": 6,
@@ -14839,7 +14839,7 @@
      ]
     }
    ],
-   "html_len": 39675,
+   "html_len": 39676,
    "school_id": "150",
    "record": {
     "w": 5,
@@ -15571,7 +15571,7 @@
      ]
     }
    ],
-   "html_len": 42225,
+   "html_len": 42226,
    "school_id": "16",
    "record": {
     "w": 6,
@@ -16365,7 +16365,7 @@
      ]
     }
    ],
-   "html_len": 44466,
+   "html_len": 44467,
    "school_id": "289",
    "record": {
     "w": 4,
@@ -17127,7 +17127,7 @@
      ]
     }
    ],
-   "html_len": 44526,
+   "html_len": 44527,
    "school_id": "521",
    "record": {
     "w": 8,
@@ -17979,7 +17979,7 @@
      ]
     }
    ],
-   "html_len": 50299,
+   "html_len": 50300,
    "school_id": "557",
    "record": {
     "w": 9,
@@ -18621,7 +18621,7 @@
      ]
     }
    ],
-   "html_len": 38949,
+   "html_len": 38950,
    "school_id": "582",
    "record": {
     "w": 7,
@@ -19263,7 +19263,7 @@
      ]
     }
    ],
-   "html_len": 37794,
+   "html_len": 37795,
    "school_id": "334",
    "record": {
     "w": 1,
@@ -19965,7 +19965,7 @@
      ]
     }
    ],
-   "html_len": 42300,
+   "html_len": 42301,
    "school_id": "265",
    "record": {
     "w": 3,
@@ -20637,7 +20637,7 @@
      ]
     }
    ],
-   "html_len": 39381,
+   "html_len": 39382,
    "school_id": "523",
    "record": {
     "w": 7,
@@ -21219,7 +21219,7 @@
      ]
     }
    ],
-   "html_len": 35733,
+   "html_len": 35734,
    "school_id": "555",
    "record": {
     "w": 5,
@@ -21951,7 +21951,7 @@
      ]
     }
    ],
-   "html_len": 43120,
+   "html_len": 43121,
    "school_id": "561",
    "record": {
     "w": 2,
@@ -22323,7 +22323,7 @@
      ]
     }
    ],
-   "html_len": 23957,
+   "html_len": 23958,
    "school_id": "619",
    "record": {
     "w": 3,
@@ -23025,7 +23025,7 @@
      ]
     }
    ],
-   "html_len": 41510,
+   "html_len": 41511,
    "school_id": "622",
    "record": {
     "w": 3,
@@ -23937,7 +23937,7 @@
      ]
     }
    ],
-   "html_len": 51202,
+   "html_len": 51203,
    "school_id": "256",
    "record": {
     "w": 10,
@@ -24579,7 +24579,7 @@
      ]
     }
    ],
-   "html_len": 36969,
+   "html_len": 36970,
    "school_id": "692",
    "record": {
     "w": 0,
@@ -25191,7 +25191,7 @@
      ]
     }
    ],
-   "html_len": 35483,
+   "html_len": 35484,
    "school_id": "353",
    "record": {
     "w": 1,
@@ -25893,7 +25893,7 @@
      ]
     }
    ],
-   "html_len": 40296,
+   "html_len": 40297,
    "school_id": "441",
    "record": {
     "w": 1,
@@ -26625,7 +26625,7 @@
      ]
     }
    ],
-   "html_len": 41504,
+   "html_len": 41505,
    "school_id": "472",
    "record": {
     "w": 5,
@@ -27147,7 +27147,7 @@
      ]
     }
    ],
-   "html_len": 31437,
+   "html_len": 31438,
    "school_id": "576",
    "record": {
     "w": 1,
@@ -27759,7 +27759,7 @@
      ]
     }
    ],
-   "html_len": 36476,
+   "html_len": 36477,
    "school_id": "288",
    "record": {
     "w": 3,
@@ -28371,7 +28371,7 @@
      ]
     }
    ],
-   "html_len": 35904,
+   "html_len": 35905,
    "school_id": "373",
    "record": {
     "w": 6,
@@ -29253,7 +29253,7 @@
      ]
     }
    ],
-   "html_len": 51020,
+   "html_len": 51021,
    "school_id": "313",
    "record": {
     "w": 7,
@@ -29925,7 +29925,7 @@
      ]
     }
    ],
-   "html_len": 40527,
+   "html_len": 40528,
    "school_id": "370",
    "record": {
     "w": 9,
@@ -30627,7 +30627,7 @@
      ]
     }
    ],
-   "html_len": 39985,
+   "html_len": 39986,
    "school_id": "241",
    "record": {
     "w": 4,
@@ -30675,7 +30675,7 @@
    },
    "Terrebonne": {
     "w": 3,
-    "l": 6,
+    "l": 7,
     "school_id": "339"
    },
    "Vandebilt Catholic": {
@@ -30794,7 +30794,7 @@
     "school_id": "106"
    },
    "St. John": {
-    "w": 6,
+    "w": 7,
     "l": 2,
     "school_id": "320"
    },
@@ -31200,7 +31200,7 @@
    },
    "David Thibodaux": {
     "w": 5,
-    "l": 3,
+    "l": 4,
     "school_id": "34"
    },
    "Port Allen": {
@@ -31344,7 +31344,7 @@
     "school_id": "21"
    },
    "Ponchatoula": {
-    "w": 7,
+    "w": 8,
     "l": 4,
     "school_id": "270"
    },
@@ -31502,7 +31502,7 @@
    },
    "St. Mary's Academy": {
     "w": 4,
-    "l": 2,
+    "l": 3,
     "school_id": "542"
    },
    "Maurepas": {
@@ -31701,7 +31701,7 @@
     "school_id": "316"
    },
    "John Curtis Christian": {
-    "w": 4,
+    "w": 5,
     "l": 2,
     "school_id": "305"
    },
@@ -31897,7 +31897,7 @@
    },
    "Lafayette Christian": {
     "w": 5,
-    "l": 1,
+    "l": 2,
     "school_id": "613"
    },
    "Port Allen": {
@@ -31921,7 +31921,7 @@
     "school_id": "712"
    },
    "John Ehret": {
-    "w": 7,
+    "w": 8,
     "l": 2,
     "school_id": "332"
    },
@@ -31984,7 +31984,7 @@
   "source": "Louisiana vs. All Y'all",
   "season": 2027,
   "boys": {
-   "fetched_at": "2026-12-20T03:43:28+00:00",
+   "fetched_at": "2026-12-20T18:42:14+00:00",
    "url": "https://louisianavsallyall.com/boys-basketball/power-ratings/?season=2027",
    "kept": false,
    "divisions": {
@@ -35431,7 +35431,7 @@
    }
   },
   "girls": {
-   "fetched_at": "2026-12-20T03:43:28+00:00",
+   "fetched_at": "2026-12-20T18:42:14+00:00",
    "url": "https://louisianavsallyall.com/girls-basketball/power-ratings/?season=2027",
    "kept": false,
    "divisions": {

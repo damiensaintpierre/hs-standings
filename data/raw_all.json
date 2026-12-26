@@ -1,5 +1,5 @@
 {
- "scraped_at": "2026-12-26T03:40:21+00:00",
+ "scraped_at": "2026-12-26T16:28:37+00:00",
  "season": "2026-27",
  "source": "LHSAA (lhsaaonline.org)",
  "boys": {
@@ -877,7 +877,7 @@
      ]
     }
    ],
-   "html_len": 50720,
+   "html_len": 50721,
    "school_id": "67",
    "record": {
     "w": 11,
@@ -1609,7 +1609,7 @@
      ]
     }
    ],
-   "html_len": 42251,
+   "html_len": 42252,
    "school_id": "305",
    "record": {
     "w": 2,
@@ -2401,7 +2401,7 @@
      ]
     }
    ],
-   "html_len": 46636,
+   "html_len": 46637,
    "school_id": "341",
    "record": {
     "w": 6,
@@ -3103,7 +3103,7 @@
      ]
     }
    ],
-   "html_len": 40832,
+   "html_len": 40833,
    "school_id": "365",
    "record": {
     "w": 1,
@@ -3745,7 +3745,7 @@
      ]
     }
    ],
-   "html_len": 40185,
+   "html_len": 40186,
    "school_id": "112",
    "record": {
     "w": 6,
@@ -4537,7 +4537,7 @@
      ]
     }
    ],
-   "html_len": 47941,
+   "html_len": 47942,
    "school_id": "41",
    "record": {
     "w": 6,
@@ -5149,7 +5149,7 @@
      ]
     }
    ],
-   "html_len": 36433,
+   "html_len": 36434,
    "school_id": "307",
    "record": {
     "w": 3,
@@ -5821,7 +5821,7 @@
      ]
     }
    ],
-   "html_len": 40160,
+   "html_len": 40161,
    "school_id": "339",
    "record": {
     "w": 3,
@@ -6133,6 +6133,36 @@
      ]
     },
     {
+     "date": "2026-12-26",
+     "time": "7:00 PM",
+     "dow": "Sat",
+     "opponent": "Vermilion Catholic",
+     "opp_class": "7-1A",
+     "flag": "T",
+     "tournament": "Vermilion Catholic 12/26/26 - 12/30/26 (425 Park Ave Abbeville, LA 70510)",
+     "ha": "A",
+     "result": null,
+     "ot": "No",
+     "score": null,
+     "pts_for": null,
+     "pts_against": null,
+     "raw": [
+      "11.",
+      "Vandebilt Catholic",
+      "9-3A",
+      "12/26/2026 7:00:00 PM Sat",
+      "Vermilion Catholic",
+      "7-1A",
+      "T",
+      "Vermilion Catholic 12/26/26 - 12/30/26 (425 Park Ave Abbeville, LA 70510)",
+      "1",
+      "A",
+      "",
+      "No",
+      ""
+     ]
+    },
+    {
      "date": "2027-01-05",
      "time": "6:00 PM",
      "dow": "Tue",
@@ -6147,7 +6177,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "11.",
+      "12.",
       "Vandebilt Catholic",
       "9-3A",
       "1/5/2027 6:00:00 PM Tue",
@@ -6177,7 +6207,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "12.",
+      "13.",
       "Vandebilt Catholic",
       "9-3A",
       "1/8/2027 7:30:00 PM Fri",
@@ -6207,7 +6237,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "13.",
+      "14.",
       "Vandebilt Catholic",
       "9-3A",
       "1/9/2027 6:00:00 PM Sat",
@@ -6237,7 +6267,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "14.",
+      "15.",
       "Vandebilt Catholic",
       "9-3A",
       "1/12/2027 7:00:00 PM Tue",
@@ -6267,7 +6297,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "15.",
+      "16.",
       "Vandebilt Catholic",
       "9-3A",
       "1/19/2027 6:00:00 PM Tue",
@@ -6297,7 +6327,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "16.",
+      "17.",
       "Vandebilt Catholic",
       "9-3A",
       "1/20/2027 6:00:00 PM Wed",
@@ -6327,7 +6357,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "17.",
+      "18.",
       "Vandebilt Catholic",
       "9-3A",
       "1/22/2027 6:00:00 PM Fri",
@@ -6357,7 +6387,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "18.",
+      "19.",
       "Vandebilt Catholic",
       "9-3A",
       "1/26/2027 7:00:00 PM Tue",
@@ -6387,7 +6417,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "19.",
+      "20.",
       "Vandebilt Catholic",
       "9-3A",
       "1/29/2027 7:00:00 PM Fri",
@@ -6417,7 +6447,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "20.",
+      "21.",
       "Vandebilt Catholic",
       "9-3A",
       "2/2/2027 7:00:00 PM Tue",
@@ -6447,7 +6477,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "21.",
+      "22.",
       "Vandebilt Catholic",
       "9-3A",
       "2/5/2027 7:00:00 PM Fri",
@@ -6477,7 +6507,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "22.",
+      "23.",
       "Vandebilt Catholic",
       "9-3A",
       "2/12/2027 7:00:00 PM Fri",
@@ -6507,7 +6537,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "23.",
+      "24.",
       "Vandebilt Catholic",
       "9-3A",
       "2/16/2027 6:00:00 PM Tue",
@@ -6523,7 +6553,7 @@
      ]
     }
    ],
-   "html_len": 43507,
+   "html_len": 45082,
    "school_id": "344",
    "record": {
     "w": 6,
@@ -7105,7 +7135,7 @@
      ]
     }
    ],
-   "html_len": 34368,
+   "html_len": 34369,
    "school_id": "167",
    "record": {
     "w": 1,
@@ -7747,7 +7777,7 @@
      ]
     }
    ],
-   "html_len": 38560,
+   "html_len": 38561,
    "school_id": "399",
    "record": {
     "w": 4,
@@ -8509,7 +8539,7 @@
      ]
     }
    ],
-   "html_len": 43553,
+   "html_len": 43554,
    "school_id": "31",
    "record": {
     "w": 7,
@@ -9121,7 +9151,7 @@
      ]
     }
    ],
-   "html_len": 36978,
+   "html_len": 36979,
    "school_id": "63",
    "record": {
     "w": 3,
@@ -9703,7 +9733,7 @@
      ]
     }
    ],
-   "html_len": 36111,
+   "html_len": 36112,
    "school_id": "132",
    "record": {
     "w": 2,
@@ -10435,7 +10465,7 @@
      ]
     }
    ],
-   "html_len": 41651,
+   "html_len": 41652,
    "school_id": "226",
    "record": {
     "w": 3,
@@ -11167,7 +11197,7 @@
      ]
     }
    ],
-   "html_len": 43514,
+   "html_len": 43515,
    "school_id": "256",
    "record": {
     "w": 6,
@@ -11899,7 +11929,7 @@
      ]
     }
    ],
-   "html_len": 44253,
+   "html_len": 44254,
    "school_id": "359",
    "record": {
     "w": 7,
@@ -12481,7 +12511,7 @@
      ]
     }
    ],
-   "html_len": 36626,
+   "html_len": 36627,
    "school_id": "66",
    "record": {
     "w": 3,
@@ -13093,7 +13123,7 @@
      ]
     }
    ],
-   "html_len": 35935,
+   "html_len": 35936,
    "school_id": "153",
    "record": {
     "w": 1,
@@ -13645,7 +13675,7 @@
      ]
     }
    ],
-   "html_len": 32593,
+   "html_len": 32594,
    "school_id": "526",
    "record": {
     "w": 0,
@@ -14317,7 +14347,7 @@
      ]
     }
    ],
-   "html_len": 40404,
+   "html_len": 40405,
    "school_id": "92",
    "record": {
     "w": 7,
@@ -15019,7 +15049,7 @@
      ]
     }
    ],
-   "html_len": 41265,
+   "html_len": 41266,
    "school_id": "150",
    "record": {
     "w": 5,
@@ -15751,7 +15781,7 @@
      ]
     }
    ],
-   "html_len": 42225,
+   "html_len": 42226,
    "school_id": "16",
    "record": {
     "w": 6,
@@ -16545,7 +16575,7 @@
      ]
     }
    ],
-   "html_len": 44472,
+   "html_len": 44473,
    "school_id": "289",
    "record": {
     "w": 5,
@@ -17307,7 +17337,7 @@
      ]
     }
    ],
-   "html_len": 44532,
+   "html_len": 44533,
    "school_id": "521",
    "record": {
     "w": 9,
@@ -18159,7 +18189,7 @@
      ]
     }
    ],
-   "html_len": 50311,
+   "html_len": 50312,
    "school_id": "557",
    "record": {
     "w": 10,
@@ -18831,7 +18861,7 @@
      ]
     }
    ],
-   "html_len": 40517,
+   "html_len": 40518,
    "school_id": "582",
    "record": {
     "w": 8,
@@ -19473,7 +19503,7 @@
      ]
     }
    ],
-   "html_len": 37805,
+   "html_len": 37806,
    "school_id": "334",
    "record": {
     "w": 1,
@@ -20175,7 +20205,7 @@
      ]
     }
    ],
-   "html_len": 42306,
+   "html_len": 42307,
    "school_id": "265",
    "record": {
     "w": 4,
@@ -20847,7 +20877,7 @@
      ]
     }
    ],
-   "html_len": 39393,
+   "html_len": 39394,
    "school_id": "523",
    "record": {
     "w": 7,
@@ -21489,7 +21519,7 @@
      ]
     }
    ],
-   "html_len": 38844,
+   "html_len": 38845,
    "school_id": "555",
    "record": {
     "w": 6,
@@ -22221,7 +22251,7 @@
      ]
     }
    ],
-   "html_len": 43126,
+   "html_len": 43127,
    "school_id": "561",
    "record": {
     "w": 2,
@@ -22593,7 +22623,7 @@
      ]
     }
    ],
-   "html_len": 23957,
+   "html_len": 23958,
    "school_id": "619",
    "record": {
     "w": 3,
@@ -23325,7 +23355,7 @@
      ]
     }
    ],
-   "html_len": 43090,
+   "html_len": 43091,
    "school_id": "622",
    "record": {
     "w": 5,
@@ -24237,7 +24267,7 @@
      ]
     }
    ],
-   "html_len": 51202,
+   "html_len": 51203,
    "school_id": "256",
    "record": {
     "w": 10,
@@ -24879,7 +24909,7 @@
      ]
     }
    ],
-   "html_len": 36969,
+   "html_len": 36970,
    "school_id": "692",
    "record": {
     "w": 0,
@@ -25491,7 +25521,7 @@
      ]
     }
    ],
-   "html_len": 35489,
+   "html_len": 35490,
    "school_id": "353",
    "record": {
     "w": 1,
@@ -26193,7 +26223,7 @@
      ]
     }
    ],
-   "html_len": 40296,
+   "html_len": 40297,
    "school_id": "441",
    "record": {
     "w": 1,
@@ -26925,7 +26955,7 @@
      ]
     }
    ],
-   "html_len": 41510,
+   "html_len": 41511,
    "school_id": "472",
    "record": {
     "w": 6,
@@ -27447,7 +27477,7 @@
      ]
     }
    ],
-   "html_len": 31449,
+   "html_len": 31450,
    "school_id": "576",
    "record": {
     "w": 1,
@@ -28059,7 +28089,7 @@
      ]
     }
    ],
-   "html_len": 36482,
+   "html_len": 36483,
    "school_id": "288",
    "record": {
     "w": 3,
@@ -28671,7 +28701,7 @@
      ]
     }
    ],
-   "html_len": 35909,
+   "html_len": 35910,
    "school_id": "373",
    "record": {
     "w": 7,
@@ -29553,7 +29583,7 @@
      ]
     }
    ],
-   "html_len": 51032,
+   "html_len": 51033,
    "school_id": "313",
    "record": {
     "w": 8,
@@ -30225,7 +30255,7 @@
      ]
     }
    ],
-   "html_len": 40533,
+   "html_len": 40534,
    "school_id": "370",
    "record": {
     "w": 10,
@@ -30927,7 +30957,7 @@
      ]
     }
    ],
-   "html_len": 39991,
+   "html_len": 39992,
    "school_id": "241",
    "record": {
     "w": 5,
@@ -31309,7 +31339,7 @@
     "school_id": "216"
    },
    "Jesuit": {
-    "w": 10,
+    "w": 11,
     "l": 2,
     "school_id": "179"
    },
@@ -31342,6 +31372,11 @@
     "w": 1,
     "l": 5,
     "school_id": "231"
+   },
+   "Vermilion Catholic": {
+    "w": 0,
+    "l": 7,
+    "school_id": "346"
    },
    "West St. John": {
     "w": 2,
@@ -31452,11 +31487,6 @@
     "w": 6,
     "l": 3,
     "school_id": "527"
-   },
-   "Vermilion Catholic": {
-    "w": 0,
-    "l": 7,
-    "school_id": "346"
    },
    "Ascension Episcopal": {
     "w": 6,
@@ -32309,7 +32339,7 @@
   "source": "Louisiana vs. All Y'all",
   "season": 2027,
   "boys": {
-   "fetched_at": "2026-12-26T03:47:27+00:00",
+   "fetched_at": "2026-12-26T16:35:01+00:00",
    "url": "https://louisianavsallyall.com/boys-basketball/power-ratings/?season=2027",
    "kept": false,
    "divisions": {
@@ -35756,7 +35786,7 @@
    }
   },
   "girls": {
-   "fetched_at": "2026-12-26T03:47:27+00:00",
+   "fetched_at": "2026-12-26T16:35:01+00:00",
    "url": "https://louisianavsallyall.com/girls-basketball/power-ratings/?season=2027",
    "kept": false,
    "divisions": {

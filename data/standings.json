@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "Dec 25, 2026, 9:40 PM CT",
+  "updated": "Dec 26, 2026, 10:28 AM CT",
   "season": "2026-27"
  },
  "data": {
@@ -1953,7 +1953,7 @@
       0,
       "",
       "",
-      "10-2"
+      "11-2"
      ],
      [
       "2027-02-12",
@@ -2696,6 +2696,19 @@
       "T",
       "John Curtis Christian 12/22/26 - 12/23/26 (10931 Jefferson Highway River Ridge, LA 70123)",
       "2-12"
+     ],
+     [
+      "2026-12-26",
+      "7:00 PM",
+      "Vermilion Catholic",
+      "",
+      "A",
+      "",
+      "",
+      0,
+      "T",
+      "Vermilion Catholic 12/26/26 - 12/30/26 (425 Park Ave Abbeville, LA 70510)",
+      "0-7"
      ],
      [
       "2027-01-05",
@@ -13585,7 +13598,7 @@
  },
  "power": {
   "boys": {
-   "fetched_at": "2026-12-26T03:47:27+00:00",
+   "fetched_at": "2026-12-26T16:35:01+00:00",
    "kept": false,
    "available": true,
    "teams": {
@@ -13976,10 +13989,10 @@
     "Class B": 30,
     "Class C": 33
    },
-   "stamp": "Dec 25, 2026, 9:47 PM CT"
+   "stamp": "Dec 26, 2026, 10:35 AM CT"
   },
   "girls": {
-   "fetched_at": "2026-12-26T03:47:27+00:00",
+   "fetched_at": "2026-12-26T16:35:01+00:00",
    "kept": false,
    "available": true,
    "teams": {
@@ -14371,7 +14384,7 @@
     "Class B": 25,
     "Class C": 28
    },
-   "stamp": "Dec 25, 2026, 9:47 PM CT"
+   "stamp": "Dec 26, 2026, 10:35 AM CT"
   }
  }
 }

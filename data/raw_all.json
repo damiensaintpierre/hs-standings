@@ -1,5 +1,5 @@
 {
- "scraped_at": "2026-12-27T03:45:52+00:00",
+ "scraped_at": "2026-12-27T18:24:50+00:00",
  "season": "2026-27",
  "source": "LHSAA (lhsaaonline.org)",
  "boys": {
@@ -877,7 +877,7 @@
      ]
     }
    ],
-   "html_len": 50720,
+   "html_len": 50721,
    "school_id": "67",
    "record": {
     "w": 11,
@@ -1609,7 +1609,7 @@
      ]
     }
    ],
-   "html_len": 42251,
+   "html_len": 42252,
    "school_id": "305",
    "record": {
     "w": 2,
@@ -2431,7 +2431,7 @@
      ]
     }
    ],
-   "html_len": 48198,
+   "html_len": 48199,
    "school_id": "341",
    "record": {
     "w": 7,
@@ -3133,7 +3133,7 @@
      ]
     }
    ],
-   "html_len": 40832,
+   "html_len": 40833,
    "school_id": "365",
    "record": {
     "w": 1,
@@ -3775,7 +3775,7 @@
      ]
     }
    ],
-   "html_len": 40185,
+   "html_len": 40186,
    "school_id": "112",
    "record": {
     "w": 6,
@@ -4567,7 +4567,7 @@
      ]
     }
    ],
-   "html_len": 47941,
+   "html_len": 47942,
    "school_id": "41",
    "record": {
     "w": 6,
@@ -5179,7 +5179,7 @@
      ]
     }
    ],
-   "html_len": 36433,
+   "html_len": 36434,
    "school_id": "307",
    "record": {
     "w": 3,
@@ -5851,7 +5851,7 @@
      ]
     }
    ],
-   "html_len": 40160,
+   "html_len": 40161,
    "school_id": "339",
    "record": {
     "w": 3,
@@ -6583,7 +6583,7 @@
      ]
     }
    ],
-   "html_len": 45087,
+   "html_len": 45088,
    "school_id": "344",
    "record": {
     "w": 7,
@@ -7165,7 +7165,7 @@
      ]
     }
    ],
-   "html_len": 34368,
+   "html_len": 34369,
    "school_id": "167",
    "record": {
     "w": 1,
@@ -7807,7 +7807,7 @@
      ]
     }
    ],
-   "html_len": 38560,
+   "html_len": 38561,
    "school_id": "399",
    "record": {
     "w": 4,
@@ -8059,6 +8059,36 @@
      ]
     },
     {
+     "date": "2026-12-26",
+     "time": "6:00 PM",
+     "dow": "Sat",
+     "opponent": "Jeanerette",
+     "opp_class": "7-1A",
+     "flag": "T",
+     "tournament": "St. Martinville 12/26/26 - 12/29/26 (762 N Main Street St. Martinville, LA 70582)",
+     "ha": "A",
+     "result": "W",
+     "ot": "No",
+     "score": "58-57",
+     "pts_for": 58,
+     "pts_against": 57,
+     "raw": [
+      "9.",
+      "Berwick",
+      "9-3A",
+      "12/26/2026 6:00:00 PM Sat",
+      "Jeanerette",
+      "7-1A",
+      "T",
+      "St. Martinville 12/26/26 - 12/29/26 (762 N Main Street St. Martinville, LA 70582)",
+      "1",
+      "A",
+      "W",
+      "No",
+      "58-57"
+     ]
+    },
+    {
      "date": "2027-01-05",
      "time": "6:30 AM",
      "dow": "Tue",
@@ -8073,7 +8103,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "9.",
+      "10.",
       "Berwick",
       "9-3A",
       "1/5/2027 6:30:00 AM Tue",
@@ -8103,7 +8133,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "10.",
+      "11.",
       "Berwick",
       "9-3A",
       "1/8/2027 6:00:00 PM Fri",
@@ -8133,7 +8163,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "11.",
+      "12.",
       "Berwick",
       "9-3A",
       "1/12/2027 7:00:00 PM Tue",
@@ -8163,7 +8193,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "12.",
+      "13.",
       "Berwick",
       "9-3A",
       "1/14/2027 7:00:00 PM Thu",
@@ -8193,7 +8223,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "13.",
+      "14.",
       "Berwick",
       "9-3A",
       "1/18/2027 2:00:00 PM Mon",
@@ -8223,7 +8253,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "14.",
+      "15.",
       "Berwick",
       "9-3A",
       "1/19/2027 5:00:00 PM Tue",
@@ -8253,7 +8283,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "15.",
+      "16.",
       "Berwick",
       "9-3A",
       "1/21/2027 Thu",
@@ -8283,7 +8313,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "16.",
+      "17.",
       "Berwick",
       "9-3A",
       "1/22/2027 7:00:00 PM Fri",
@@ -8313,7 +8343,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "17.",
+      "18.",
       "Berwick",
       "9-3A",
       "1/26/2027 5:30:00 PM Tue",
@@ -8343,7 +8373,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "18.",
+      "19.",
       "Berwick",
       "9-3A",
       "1/28/2027 5:00:00 PM Thu",
@@ -8373,7 +8403,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "19.",
+      "20.",
       "Berwick",
       "9-3A",
       "1/29/2027 7:00:00 PM Fri",
@@ -8403,7 +8433,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "20.",
+      "21.",
       "Berwick",
       "9-3A",
       "2/2/2027 7:00:00 PM Tue",
@@ -8433,7 +8463,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "21.",
+      "22.",
       "Berwick",
       "9-3A",
       "2/3/2027 6:00:00 PM Wed",
@@ -8463,7 +8493,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "22.",
+      "23.",
       "Berwick",
       "9-3A",
       "2/5/2027 7:00:00 PM Fri",
@@ -8493,7 +8523,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "23.",
+      "24.",
       "Berwick",
       "9-3A",
       "2/8/2027 6:15:00 PM Mon",
@@ -8523,7 +8553,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "24.",
+      "25.",
       "Berwick",
       "9-3A",
       "2/11/2027 7:00:00 PM Thu",
@@ -8553,7 +8583,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "25.",
+      "26.",
       "Berwick",
       "9-3A",
       "2/12/2027 7:00:00 PM Fri",
@@ -8569,10 +8599,10 @@
      ]
     }
    ],
-   "html_len": 43553,
+   "html_len": 45123,
    "school_id": "31",
    "record": {
-    "w": 7,
+    "w": 8,
     "l": 1,
     "other_results": 0
    }
@@ -9181,7 +9211,7 @@
      ]
     }
    ],
-   "html_len": 36978,
+   "html_len": 36979,
    "school_id": "63",
    "record": {
     "w": 3,
@@ -9793,7 +9823,7 @@
      ]
     }
    ],
-   "html_len": 37678,
+   "html_len": 37679,
    "school_id": "132",
    "record": {
     "w": 2,
@@ -10525,7 +10555,7 @@
      ]
     }
    ],
-   "html_len": 41651,
+   "html_len": 41652,
    "school_id": "226",
    "record": {
     "w": 3,
@@ -11257,7 +11287,7 @@
      ]
     }
    ],
-   "html_len": 43514,
+   "html_len": 43515,
    "school_id": "256",
    "record": {
     "w": 6,
@@ -11989,7 +12019,7 @@
      ]
     }
    ],
-   "html_len": 44253,
+   "html_len": 44254,
    "school_id": "359",
    "record": {
     "w": 7,
@@ -12571,7 +12601,7 @@
      ]
     }
    ],
-   "html_len": 36626,
+   "html_len": 36627,
    "school_id": "66",
    "record": {
     "w": 3,
@@ -13183,7 +13213,7 @@
      ]
     }
    ],
-   "html_len": 35935,
+   "html_len": 35936,
    "school_id": "153",
    "record": {
     "w": 1,
@@ -13735,7 +13765,7 @@
      ]
     }
    ],
-   "html_len": 32593,
+   "html_len": 32594,
    "school_id": "526",
    "record": {
     "w": 0,
@@ -14407,7 +14437,7 @@
      ]
     }
    ],
-   "html_len": 40404,
+   "html_len": 40405,
    "school_id": "92",
    "record": {
     "w": 7,
@@ -15109,7 +15139,7 @@
      ]
     }
    ],
-   "html_len": 41265,
+   "html_len": 41266,
    "school_id": "150",
    "record": {
     "w": 5,
@@ -15841,7 +15871,7 @@
      ]
     }
    ],
-   "html_len": 42225,
+   "html_len": 42226,
    "school_id": "16",
    "record": {
     "w": 6,
@@ -16635,7 +16665,7 @@
      ]
     }
    ],
-   "html_len": 44472,
+   "html_len": 44473,
    "school_id": "289",
    "record": {
     "w": 5,
@@ -17397,7 +17427,7 @@
      ]
     }
    ],
-   "html_len": 44532,
+   "html_len": 44533,
    "school_id": "521",
    "record": {
     "w": 9,
@@ -18249,7 +18279,7 @@
      ]
     }
    ],
-   "html_len": 50311,
+   "html_len": 50312,
    "school_id": "557",
    "record": {
     "w": 10,
@@ -18569,11 +18599,11 @@
      "flag": null,
      "tournament": null,
      "ha": "H",
-     "result": null,
+     "result": "W",
      "ot": "No",
-     "score": null,
-     "pts_for": null,
-     "pts_against": null,
+     "score": "68-35",
+     "pts_for": 68,
+     "pts_against": 35,
      "raw": [
       "11.",
       "E.D. White",
@@ -18585,9 +18615,9 @@
       "",
       "1",
       "H",
-      "",
+      "W",
       "No",
-      ""
+      "68-35"
      ]
     },
     {
@@ -18921,10 +18951,10 @@
      ]
     }
    ],
-   "html_len": 40517,
+   "html_len": 40524,
    "school_id": "582",
    "record": {
-    "w": 8,
+    "w": 9,
     "l": 2,
     "other_results": 0
    }
@@ -19563,7 +19593,7 @@
      ]
     }
    ],
-   "html_len": 37805,
+   "html_len": 37806,
    "school_id": "334",
    "record": {
     "w": 1,
@@ -20265,7 +20295,7 @@
      ]
     }
    ],
-   "html_len": 42306,
+   "html_len": 42307,
    "school_id": "265",
    "record": {
     "w": 4,
@@ -20937,7 +20967,7 @@
      ]
     }
    ],
-   "html_len": 39393,
+   "html_len": 39394,
    "school_id": "523",
    "record": {
     "w": 7,
@@ -21579,7 +21609,7 @@
      ]
     }
    ],
-   "html_len": 38844,
+   "html_len": 38845,
    "school_id": "555",
    "record": {
     "w": 6,
@@ -22311,7 +22341,7 @@
      ]
     }
    ],
-   "html_len": 43126,
+   "html_len": 43127,
    "school_id": "561",
    "record": {
     "w": 2,
@@ -22683,7 +22713,7 @@
      ]
     }
    ],
-   "html_len": 23957,
+   "html_len": 23958,
    "school_id": "619",
    "record": {
     "w": 3,
@@ -23415,7 +23445,7 @@
      ]
     }
    ],
-   "html_len": 43090,
+   "html_len": 43091,
    "school_id": "622",
    "record": {
     "w": 5,
@@ -23795,11 +23825,11 @@
      "flag": null,
      "tournament": null,
      "ha": "A",
-     "result": null,
+     "result": "L",
      "ot": "No",
-     "score": null,
-     "pts_for": null,
-     "pts_against": null,
+     "score": "35-68",
+     "pts_for": 35,
+     "pts_against": 68,
      "raw": [
       "13.",
       "Berwick",
@@ -23811,9 +23841,9 @@
       "",
       "1",
       "A",
-      "",
+      "L",
       "No",
-      ""
+      "35-68"
      ]
     },
     {
@@ -24327,11 +24357,11 @@
      ]
     }
    ],
-   "html_len": 51202,
+   "html_len": 51209,
    "school_id": "256",
    "record": {
     "w": 10,
-    "l": 2,
+    "l": 3,
     "other_results": 0
    }
   },
@@ -24969,7 +24999,7 @@
      ]
     }
    ],
-   "html_len": 36969,
+   "html_len": 36970,
    "school_id": "692",
    "record": {
     "w": 0,
@@ -25581,7 +25611,7 @@
      ]
     }
    ],
-   "html_len": 35489,
+   "html_len": 35490,
    "school_id": "353",
    "record": {
     "w": 1,
@@ -26283,7 +26313,7 @@
      ]
     }
    ],
-   "html_len": 40296,
+   "html_len": 40297,
    "school_id": "441",
    "record": {
     "w": 1,
@@ -27015,7 +27045,7 @@
      ]
     }
    ],
-   "html_len": 41510,
+   "html_len": 41511,
    "school_id": "472",
    "record": {
     "w": 6,
@@ -27537,7 +27567,7 @@
      ]
     }
    ],
-   "html_len": 31449,
+   "html_len": 31450,
    "school_id": "576",
    "record": {
     "w": 1,
@@ -28149,7 +28179,7 @@
      ]
     }
    ],
-   "html_len": 36482,
+   "html_len": 36483,
    "school_id": "288",
    "record": {
     "w": 3,
@@ -28761,7 +28791,7 @@
      ]
     }
    ],
-   "html_len": 35909,
+   "html_len": 35910,
    "school_id": "373",
    "record": {
     "w": 7,
@@ -29643,7 +29673,7 @@
      ]
     }
    ],
-   "html_len": 51032,
+   "html_len": 51033,
    "school_id": "313",
    "record": {
     "w": 8,
@@ -30315,7 +30345,7 @@
      ]
     }
    ],
-   "html_len": 40533,
+   "html_len": 40534,
    "school_id": "370",
    "record": {
     "w": 10,
@@ -31017,7 +31047,7 @@
      ]
     }
    ],
-   "html_len": 39991,
+   "html_len": 39992,
    "school_id": "241",
    "record": {
     "w": 5,
@@ -31084,7 +31114,7 @@
     "school_id": "399"
    },
    "Berwick": {
-    "w": 7,
+    "w": 8,
     "l": 1,
     "school_id": "31"
    },
@@ -31204,7 +31234,7 @@
     "school_id": "88"
    },
    "Southside": {
-    "w": 6,
+    "w": 7,
     "l": 2,
     "school_id": "509"
    },
@@ -31324,7 +31354,7 @@
     "school_id": "337"
    },
    "St. Charles": {
-    "w": 4,
+    "w": 5,
     "l": 2,
     "school_id": "315"
    },
@@ -31420,7 +31450,7 @@
    },
    "Acadiana": {
     "w": 3,
-    "l": 6,
+    "l": 7,
     "school_id": "2"
    },
    "John F. Kennedy": {
@@ -31528,6 +31558,11 @@
     "l": 3,
     "school_id": "85"
    },
+   "Jeanerette": {
+    "w": 3,
+    "l": 3,
+    "school_id": "175"
+   },
    "Dunham": {
     "w": 0,
     "l": 6,
@@ -31542,11 +31577,6 @@
     "w": 1,
     "l": 5,
     "school_id": "705"
-   },
-   "Jeanerette": {
-    "w": 3,
-    "l": 2,
-    "school_id": "175"
    },
    "Westminster Christian - Lafayette": {
     "w": 6,
@@ -31595,7 +31625,7 @@
    },
    "White Castle": {
     "w": 3,
-    "l": 7,
+    "l": 8,
     "school_id": "364"
    },
    "Peabody": {
@@ -31710,7 +31740,7 @@
    },
    "Huntington": {
     "w": 6,
-    "l": 3,
+    "l": 4,
     "school_id": "169"
    },
    "John Curtis Christian": {
@@ -31791,7 +31821,7 @@
     "school_id": "557"
    },
    "E.D. White": {
-    "w": 8,
+    "w": 9,
     "l": 2,
     "school_id": "582"
    },
@@ -31832,7 +31862,7 @@
    },
    "Berwick": {
     "w": 10,
-    "l": 2,
+    "l": 3,
     "school_id": "256"
    },
    "Centerville": {
@@ -32381,7 +32411,7 @@
     "school_id": "229"
    },
    "Cecilia": {
-    "w": 9,
+    "w": 10,
     "l": 2,
     "school_id": "284"
    },
@@ -32409,7 +32439,7 @@
   "source": "Louisiana vs. All Y'all",
   "season": 2027,
   "boys": {
-   "fetched_at": "2026-12-27T03:51:50+00:00",
+   "fetched_at": "2026-12-27T18:30:46+00:00",
    "url": "https://louisianavsallyall.com/boys-basketball/power-ratings/?season=2027",
    "kept": false,
    "divisions": {
@@ -32483,8 +32513,8 @@
       "class": "5A",
       "record": "7-0",
       "gp": 7,
-      "pr": "37.21",
-      "sf": "12.21"
+      "pr": "37.33",
+      "sf": "12.33"
      },
      {
       "rank": 9,
@@ -32510,8 +32540,8 @@
       "class": "5A",
       "record": "5-2",
       "gp": 7,
-      "pr": "33.81",
-      "sf": "15.96"
+      "pr": "33.75",
+      "sf": "15.89"
      },
      {
       "rank": 12,
@@ -32519,8 +32549,8 @@
       "class": "5A",
       "record": "7-3",
       "gp": 10,
-      "pr": "33.38",
-      "sf": "15.88"
+      "pr": "33.42",
+      "sf": "15.92"
      },
      {
       "rank": 13,
@@ -32546,8 +32576,8 @@
       "class": "5A",
       "record": "6-2",
       "gp": 8,
-      "pr": "32.44",
-      "sf": "13.69"
+      "pr": "32.17",
+      "sf": "13.42"
      },
      {
       "rank": 16,
@@ -32573,8 +32603,8 @@
       "class": "5A",
       "record": "6-5",
       "gp": 11,
-      "pr": "31.46",
-      "sf": "17.83"
+      "pr": "31.20",
+      "sf": "17.57"
      },
      {
       "rank": 19,
@@ -32582,8 +32612,8 @@
       "class": "5A",
       "record": "6-5",
       "gp": 11,
-      "pr": "31.26",
-      "sf": "17.62"
+      "pr": "31.14",
+      "sf": "17.51"
      },
      {
       "rank": 20,
@@ -32600,8 +32630,8 @@
       "class": "5A",
       "record": "6-5",
       "gp": 11,
-      "pr": "29.57",
-      "sf": "15.93"
+      "pr": "29.72",
+      "sf": "16.08"
      },
      {
       "rank": 22,
@@ -32618,11 +32648,20 @@
       "class": "5A",
       "record": "6-8",
       "gp": 14,
-      "pr": "29.13",
-      "sf": "18.42"
+      "pr": "29.25",
+      "sf": "18.54"
      },
      {
       "rank": 24,
+      "team": "Benton",
+      "class": "5A",
+      "record": "5-1",
+      "gp": 6,
+      "pr": "29.05",
+      "sf": "8.21"
+     },
+     {
+      "rank": 25,
       "team": "Thibodaux",
       "class": "5A",
       "record": "5-6",
@@ -32631,7 +32670,7 @@
       "sf": "17.52"
      },
      {
-      "rank": 25,
+      "rank": 26,
       "team": "Ponchatoula",
       "class": "5A",
       "record": "8-4",
@@ -32640,22 +32679,13 @@
       "sf": "11.93"
      },
      {
-      "rank": 26,
-      "team": "Benton",
-      "class": "5A",
-      "record": "5-1",
-      "gp": 6,
-      "pr": "28.56",
-      "sf": "7.73"
-     },
-     {
       "rank": 27,
       "team": "Live Oak",
       "class": "5A",
       "record": "5-5",
       "gp": 10,
-      "pr": "28.27",
-      "sf": "15.77"
+      "pr": "28.31",
+      "sf": "15.81"
      },
      {
       "rank": 28,
@@ -32672,8 +32702,8 @@
       "class": "5A",
       "record": "3-6",
       "gp": 9,
-      "pr": "27.64",
-      "sf": "19.31"
+      "pr": "27.41",
+      "sf": "19.08"
      },
      {
       "rank": 30,
@@ -32681,8 +32711,8 @@
       "class": "5A",
       "record": "6-7",
       "gp": 13,
-      "pr": "26.67",
-      "sf": "15.13"
+      "pr": "26.73",
+      "sf": "15.19"
      },
      {
       "rank": 31,
@@ -32690,8 +32720,8 @@
       "class": "5A",
       "record": "4-4",
       "gp": 8,
-      "pr": "25.74",
-      "sf": "13.24"
+      "pr": "25.61",
+      "sf": "13.11"
      },
      {
       "rank": 32,
@@ -32715,10 +32745,10 @@
       "rank": 34,
       "team": "New Iberia",
       "class": "5A",
-      "record": "1-5",
-      "gp": 6,
-      "pr": "22.30",
-      "sf": "18.13"
+      "record": "1-6",
+      "gp": 7,
+      "pr": "22.35",
+      "sf": "18.78"
      },
      {
       "rank": 35,
@@ -32726,8 +32756,8 @@
       "class": "5A",
       "record": "3-7",
       "gp": 10,
-      "pr": "21.63",
-      "sf": "14.13"
+      "pr": "21.52",
+      "sf": "14.02"
      },
      {
       "rank": 36,
@@ -32773,8 +32803,8 @@
       "class": "3A",
       "record": "5-3",
       "gp": 8,
-      "pr": "34.61",
-      "sf": "18.99"
+      "pr": "34.72",
+      "sf": "19.09"
      },
      {
       "rank": 5,
@@ -32800,8 +32830,8 @@
       "class": "4A",
       "record": "6-3",
       "gp": 9,
-      "pr": "33.29",
-      "sf": "15.29"
+      "pr": "33.32",
+      "sf": "15.32"
      },
      {
       "rank": 8,
@@ -32836,8 +32866,8 @@
       "class": "4A",
       "record": "8-3",
       "gp": 11,
-      "pr": "32.94",
-      "sf": "14.39"
+      "pr": "32.84",
+      "sf": "14.29"
      },
      {
       "rank": 12,
@@ -32854,26 +32884,26 @@
       "class": "3A",
       "record": "7-5",
       "gp": 12,
-      "pr": "31.82",
-      "sf": "16.57"
+      "pr": "31.74",
+      "sf": "16.49"
      },
      {
       "rank": 14,
-      "team": "Rayne",
-      "class": "4A",
-      "record": "7-2",
-      "gp": 9,
-      "pr": "31.47",
-      "sf": "11.59"
-     },
-     {
-      "rank": 15,
       "team": "Iowa",
       "class": "3A",
       "record": "6-4",
       "gp": 10,
       "pr": "31.40",
       "sf": "16.00"
+     },
+     {
+      "rank": 15,
+      "team": "Rayne",
+      "class": "4A",
+      "record": "7-2",
+      "gp": 9,
+      "pr": "31.26",
+      "sf": "11.37"
      },
      {
       "rank": 16,
@@ -32888,10 +32918,10 @@
       "rank": 17,
       "team": "Broadmoor",
       "class": "4A",
-      "record": "8-5",
-      "gp": 13,
-      "pr": "30.85",
-      "sf": "14.85"
+      "record": "9-5",
+      "gp": 14,
+      "pr": "30.99",
+      "sf": "14.35"
      },
      {
       "rank": 18,
@@ -32908,8 +32938,8 @@
       "class": "4A",
       "record": "5-3",
       "gp": 8,
-      "pr": "30.23",
-      "sf": "14.10"
+      "pr": "30.09",
+      "sf": "13.97"
      },
      {
       "rank": 20,
@@ -32922,6 +32952,15 @@
      },
      {
       "rank": 21,
+      "team": "Franklin Parish",
+      "class": "4A",
+      "record": "4-4",
+      "gp": 8,
+      "pr": "29.77",
+      "sf": "16.52"
+     },
+     {
+      "rank": 22,
       "team": "Lutcher",
       "class": "3A",
       "record": "2-2",
@@ -32930,31 +32969,22 @@
       "sf": "15.75"
      },
      {
-      "rank": 22,
+      "rank": 23,
+      "team": "North Vermilion",
+      "class": "4A",
+      "record": "6-5",
+      "gp": 11,
+      "pr": "29.70",
+      "sf": "15.88"
+     },
+     {
+      "rank": 24,
       "team": "Minden",
       "class": "4A",
       "record": "7-4",
       "gp": 11,
       "pr": "29.68",
       "sf": "13.41"
-     },
-     {
-      "rank": 23,
-      "team": "Franklin Parish",
-      "class": "4A",
-      "record": "4-4",
-      "gp": 8,
-      "pr": "29.67",
-      "sf": "16.42"
-     },
-     {
-      "rank": 24,
-      "team": "North Vermilion",
-      "class": "4A",
-      "record": "6-5",
-      "gp": 11,
-      "pr": "29.66",
-      "sf": "15.84"
      },
      {
       "rank": 25,
@@ -32971,8 +33001,8 @@
       "class": "4A",
       "record": "6-4",
       "gp": 10,
-      "pr": "29.44",
-      "sf": "13.44"
+      "pr": "29.33",
+      "sf": "13.33"
      },
      {
       "rank": 27,
@@ -32980,8 +33010,8 @@
       "class": "3A",
       "record": "4-5",
       "gp": 9,
-      "pr": "29.01",
-      "sf": "17.68"
+      "pr": "29.10",
+      "sf": "17.77"
      },
      {
       "rank": 28,
@@ -32994,15 +33024,6 @@
      },
      {
       "rank": 29,
-      "team": "Breaux Bridge",
-      "class": "4A",
-      "record": "3-5",
-      "gp": 8,
-      "pr": "26.05",
-      "sf": "16.17"
-     },
-     {
-      "rank": 30,
       "team": "Sterlington",
       "class": "3A",
       "record": "5-6",
@@ -33011,13 +33032,22 @@
       "sf": "14.09"
      },
      {
+      "rank": 30,
+      "team": "Breaux Bridge",
+      "class": "4A",
+      "record": "3-5",
+      "gp": 8,
+      "pr": "25.96",
+      "sf": "16.08"
+     },
+     {
       "rank": 31,
       "team": "Erath",
       "class": "3A",
       "record": "6-4",
       "gp": 10,
-      "pr": "25.55",
-      "sf": "10.55"
+      "pr": "25.66",
+      "sf": "10.66"
      },
      {
       "rank": 32,
@@ -33034,8 +33064,8 @@
       "class": "4A",
       "record": "2-3",
       "gp": 5,
-      "pr": "25.26",
-      "sf": "15.26"
+      "pr": "25.43",
+      "sf": "15.43"
      },
      {
       "rank": 34,
@@ -33061,8 +33091,8 @@
       "class": "4A",
       "record": "4-9",
       "gp": 13,
-      "pr": "23.73",
-      "sf": "15.88"
+      "pr": "23.79",
+      "sf": "15.95"
      },
      {
       "rank": 37,
@@ -33075,15 +33105,6 @@
      },
      {
       "rank": 38,
-      "team": "Northwood - Shrev.",
-      "class": "4A",
-      "record": "2-5",
-      "gp": 7,
-      "pr": "22.44",
-      "sf": "14.44"
-     },
-     {
-      "rank": 39,
       "team": "Franklinton",
       "class": "4A",
       "record": "2-10",
@@ -33092,22 +33113,31 @@
       "sf": "16.79"
      },
      {
-      "rank": 40,
+      "rank": 39,
       "team": "Westgate",
       "class": "4A",
       "record": "1-4",
       "gp": 5,
-      "pr": "21.76",
-      "sf": "16.76"
+      "pr": "21.93",
+      "sf": "16.93"
      },
      {
-      "rank": 41,
+      "rank": 40,
       "team": "Morgan City",
       "class": "4A",
       "record": "3-6",
       "gp": 9,
       "pr": "21.70",
       "sf": "13.15"
+     },
+     {
+      "rank": 41,
+      "team": "Northwood - Shrev.",
+      "class": "4A",
+      "record": "2-6",
+      "gp": 8,
+      "pr": "21.68",
+      "sf": "14.68"
      },
      {
       "rank": 42,
@@ -33120,21 +33150,21 @@
      },
      {
       "rank": 43,
-      "team": "North DeSoto",
-      "class": "4A",
-      "record": "2-2",
-      "gp": 4,
-      "pr": "19.55",
-      "sf": "7.05"
-     },
-     {
-      "rank": 44,
       "team": "Livonia",
       "class": "4A",
       "record": "1-10",
       "gp": 11,
-      "pr": "19.50",
-      "sf": "16.68"
+      "pr": "19.38",
+      "sf": "16.56"
+     },
+     {
+      "rank": 44,
+      "team": "North DeSoto",
+      "class": "4A",
+      "record": "2-2",
+      "gp": 4,
+      "pr": "19.31",
+      "sf": "6.81"
      }
     ],
     "Non-Select Division III": [
@@ -33153,8 +33183,8 @@
       "class": "3A",
       "record": "6-5",
       "gp": 11,
-      "pr": "40.17",
-      "sf": "24.35"
+      "pr": "40.24",
+      "sf": "24.42"
      },
      {
       "rank": 3,
@@ -33187,28 +33217,28 @@
       "rank": 6,
       "team": "Abbeville",
       "class": "3A",
-      "record": "6-2",
-      "gp": 8,
-      "pr": "36.18",
-      "sf": "15.93"
+      "record": "7-2",
+      "gp": 9,
+      "pr": "35.72",
+      "sf": "14.95"
      },
      {
       "rank": 7,
-      "team": "Avoyelles",
-      "class": "2A",
-      "record": "8-2",
-      "gp": 10,
-      "pr": "35.48",
-      "sf": "14.48"
-     },
-     {
-      "rank": 8,
       "team": "Kinder",
       "class": "2A",
       "record": "7-3",
       "gp": 10,
       "pr": "35.02",
       "sf": "16.52"
+     },
+     {
+      "rank": 8,
+      "team": "Avoyelles",
+      "class": "2A",
+      "record": "8-3",
+      "gp": 11,
+      "pr": "34.98",
+      "sf": "15.89"
      },
      {
       "rank": 9,
@@ -33223,10 +33253,10 @@
       "rank": 10,
       "team": "Mamou",
       "class": "3A",
-      "record": "6-2",
-      "gp": 8,
-      "pr": "32.58",
-      "sf": "12.58"
+      "record": "7-2",
+      "gp": 9,
+      "pr": "33.39",
+      "sf": "12.39"
      },
      {
       "rank": 11,
@@ -33243,8 +33273,8 @@
       "class": "3A",
       "record": "6-5",
       "gp": 11,
-      "pr": "32.35",
-      "sf": "16.53"
+      "pr": "32.43",
+      "sf": "16.61"
      },
      {
       "rank": 13,
@@ -33270,8 +33300,8 @@
       "class": "2A",
       "record": "6-5",
       "gp": 11,
-      "pr": "30.81",
-      "sf": "14.81"
+      "pr": "30.71",
+      "sf": "14.71"
      },
      {
       "rank": 16,
@@ -33279,8 +33309,8 @@
       "class": "3A",
       "record": "5-6",
       "gp": 11,
-      "pr": "30.27",
-      "sf": "17.63"
+      "pr": "30.42",
+      "sf": "17.78"
      },
      {
       "rank": 17,
@@ -33288,8 +33318,8 @@
       "class": "2A",
       "record": "6-5",
       "gp": 11,
-      "pr": "30.12",
-      "sf": "15.93"
+      "pr": "30.04",
+      "sf": "15.86"
      },
      {
       "rank": 18,
@@ -33297,20 +33327,11 @@
       "class": "3A",
       "record": "7-1",
       "gp": 8,
-      "pr": "29.86",
-      "sf": "7.98"
+      "pr": "29.56",
+      "sf": "7.69"
      },
      {
       "rank": 19,
-      "team": "Port Allen",
-      "class": "3A",
-      "record": "7-2",
-      "gp": 9,
-      "pr": "29.02",
-      "sf": "9.13"
-     },
-     {
-      "rank": 20,
       "team": "Westlake",
       "class": "3A",
       "record": "3-3",
@@ -33319,13 +33340,22 @@
       "sf": "15.75"
      },
      {
+      "rank": 20,
+      "team": "Port Allen",
+      "class": "3A",
+      "record": "7-2",
+      "gp": 9,
+      "pr": "28.88",
+      "sf": "8.99"
+     },
+     {
       "rank": 21,
       "team": "Rosepine",
       "class": "2A",
       "record": "7-5",
       "gp": 12,
-      "pr": "28.57",
-      "sf": "13.48"
+      "pr": "28.48",
+      "sf": "13.39"
      },
      {
       "rank": 22,
@@ -33333,44 +33363,44 @@
       "class": "2A",
       "record": "5-5",
       "gp": 10,
-      "pr": "28.33",
-      "sf": "14.23"
+      "pr": "28.44",
+      "sf": "14.34"
      },
      {
       "rank": 23,
-      "team": "Vidalia",
-      "class": "2A",
-      "record": "3-4",
-      "gp": 7,
-      "pr": "28.09",
-      "sf": "16.80"
-     },
-     {
-      "rank": 24,
       "team": "Bogalusa",
       "class": "3A",
       "record": "3-5",
       "gp": 8,
-      "pr": "27.84",
-      "sf": "17.21"
+      "pr": "27.94",
+      "sf": "17.32"
      },
      {
-      "rank": 25,
+      "rank": 24,
       "team": "Richwood",
       "class": "2A",
       "record": "6-7",
       "gp": 13,
-      "pr": "27.81",
-      "sf": "15.04"
+      "pr": "27.73",
+      "sf": "14.96"
      },
      {
-      "rank": 26,
+      "rank": 25,
       "team": "Mansfield",
       "class": "2A",
       "record": "3-5",
       "gp": 8,
-      "pr": "27.13",
-      "sf": "16.51"
+      "pr": "27.67",
+      "sf": "17.05"
+     },
+     {
+      "rank": 26,
+      "team": "Vidalia",
+      "class": "2A",
+      "record": "3-4",
+      "gp": 7,
+      "pr": "27.46",
+      "sf": "16.18"
      },
      {
       "rank": 27,
@@ -33414,8 +33444,8 @@
       "class": "2A",
       "record": "2-4",
       "gp": 6,
-      "pr": "25.98",
-      "sf": "16.65"
+      "pr": "26.21",
+      "sf": "16.88"
      },
      {
       "rank": 32,
@@ -33423,26 +33453,26 @@
       "class": "3A",
       "record": "2-9",
       "gp": 11,
-      "pr": "24.09",
-      "sf": "18.09"
+      "pr": "24.01",
+      "sf": "18.01"
      },
      {
       "rank": 33,
+      "team": "Loreauville",
+      "class": "2A",
+      "record": "2-6",
+      "gp": 8,
+      "pr": "23.23",
+      "sf": "16.48"
+     },
+     {
+      "rank": 34,
       "team": "Union Parish",
       "class": "2A",
       "record": "1-7",
       "gp": 8,
       "pr": "23.17",
       "sf": "19.30"
-     },
-     {
-      "rank": 34,
-      "team": "Loreauville",
-      "class": "2A",
-      "record": "2-6",
-      "gp": 8,
-      "pr": "22.94",
-      "sf": "16.19"
      },
      {
       "rank": 35,
@@ -33502,10 +33532,10 @@
       "rank": 41,
       "team": "Church Point",
       "class": "3A",
-      "record": "2-6",
-      "gp": 8,
-      "pr": "20.14",
-      "sf": "12.64"
+      "record": "2-7",
+      "gp": 9,
+      "pr": "20.50",
+      "sf": "13.83"
      },
      {
       "rank": 42,
@@ -33531,8 +33561,8 @@
       "class": "3A",
       "record": "1-5",
       "gp": 6,
-      "pr": "17.01",
-      "sf": "12.18"
+      "pr": "16.62",
+      "sf": "11.79"
      },
      {
       "rank": 45,
@@ -33540,8 +33570,8 @@
       "class": "3A",
       "record": "0-11",
       "gp": 11,
-      "pr": "14.09",
-      "sf": "13.00"
+      "pr": "14.01",
+      "sf": "12.92"
      }
     ],
     "Non-Select Division IV": [
@@ -33560,8 +33590,8 @@
       "class": "2A",
       "record": "13-1",
       "gp": 14,
-      "pr": "37.42",
-      "sf": "12.63"
+      "pr": "37.48",
+      "sf": "12.69"
      },
      {
       "rank": 3,
@@ -33569,8 +33599,8 @@
       "class": "1A",
       "record": "6-5",
       "gp": 11,
-      "pr": "36.95",
-      "sf": "18.76"
+      "pr": "37.02",
+      "sf": "18.84"
      },
      {
       "rank": 4,
@@ -33578,8 +33608,8 @@
       "class": "2A",
       "record": "8-2",
       "gp": 10,
-      "pr": "36.64",
-      "sf": "14.24"
+      "pr": "36.75",
+      "sf": "14.35"
      },
      {
       "rank": 5,
@@ -33587,8 +33617,8 @@
       "class": "2A",
       "record": "10-3",
       "gp": 13,
-      "pr": "36.41",
-      "sf": "16.87"
+      "pr": "36.49",
+      "sf": "16.96"
      },
      {
       "rank": 6,
@@ -33596,8 +33626,8 @@
       "class": "1A",
       "record": "10-4",
       "gp": 14,
-      "pr": "34.84",
-      "sf": "14.27"
+      "pr": "34.68",
+      "sf": "14.11"
      },
      {
       "rank": 7,
@@ -33623,8 +33653,8 @@
       "class": "2A",
       "record": "7-4",
       "gp": 11,
-      "pr": "33.31",
-      "sf": "14.31"
+      "pr": "33.21",
+      "sf": "14.21"
      },
      {
       "rank": 10,
@@ -33657,19 +33687,19 @@
       "rank": 13,
       "team": "Lakeview",
       "class": "1A",
-      "record": "5-5",
-      "gp": 10,
-      "pr": "32.27",
-      "sf": "17.77"
+      "record": "6-5",
+      "gp": 11,
+      "pr": "32.66",
+      "sf": "16.84"
      },
      {
       "rank": 14,
       "team": "Northeast",
       "class": "2A",
-      "record": "6-4",
-      "gp": 10,
-      "pr": "30.82",
-      "sf": "13.82"
+      "record": "7-4",
+      "gp": 11,
+      "pr": "31.32",
+      "sf": "13.05"
      },
      {
       "rank": 15,
@@ -33709,15 +33739,6 @@
      },
      {
       "rank": 19,
-      "team": "East Feliciana",
-      "class": "1A",
-      "record": "3-2",
-      "gp": 5,
-      "pr": "27.78",
-      "sf": "10.78"
-     },
-     {
-      "rank": 20,
       "team": "Jonesboro-Hodge",
       "class": "1A",
       "record": "5-3",
@@ -33726,13 +33747,22 @@
       "sf": "10.69"
      },
      {
+      "rank": 20,
+      "team": "East Feliciana",
+      "class": "1A",
+      "record": "3-2",
+      "gp": 5,
+      "pr": "27.21",
+      "sf": "10.21"
+     },
+     {
       "rank": 21,
       "team": "Franklin",
       "class": "2A",
       "record": "2-6",
       "gp": 8,
-      "pr": "27.22",
-      "sf": "17.47"
+      "pr": "27.08",
+      "sf": "17.33"
      },
      {
       "rank": 22,
@@ -33749,20 +33779,11 @@
       "class": "1A",
       "record": "3-7",
       "gp": 10,
-      "pr": "26.58",
-      "sf": "16.88"
+      "pr": "26.50",
+      "sf": "16.80"
      },
      {
       "rank": 24,
-      "team": "Delcambre",
-      "class": "2A",
-      "record": "7-2",
-      "gp": 9,
-      "pr": "26.50",
-      "sf": "6.61"
-     },
-     {
-      "rank": 25,
       "team": "Montgomery",
       "class": "1A",
       "record": "5-7",
@@ -33771,7 +33792,25 @@
       "sf": "14.85"
      },
      {
+      "rank": 25,
+      "team": "Delcambre",
+      "class": "2A",
+      "record": "7-3",
+      "gp": 10,
+      "pr": "25.72",
+      "sf": "7.82"
+     },
+     {
       "rank": 26,
+      "team": "Logansport",
+      "class": "1A",
+      "record": "2-4",
+      "gp": 6,
+      "pr": "25.63",
+      "sf": "14.29"
+     },
+     {
+      "rank": 27,
       "team": "Centerville",
       "class": "1A",
       "record": "3-5",
@@ -33780,7 +33819,7 @@
       "sf": "13.17"
      },
      {
-      "rank": 27,
+      "rank": 28,
       "team": "Haynesville",
       "class": "1A",
       "record": "1-0",
@@ -33789,7 +33828,7 @@
       "sf": "0.00"
      },
      {
-      "rank": 28,
+      "rank": 29,
       "team": "Bell City",
       "class": "2A",
       "record": "3-7",
@@ -33798,7 +33837,7 @@
       "sf": "14.46"
      },
      {
-      "rank": 29,
+      "rank": 30,
       "team": "West St. John",
       "class": "1A",
       "record": "2-3",
@@ -33807,22 +33846,13 @@
       "sf": "11.96"
      },
      {
-      "rank": 30,
+      "rank": 31,
       "team": "DeQuincy",
       "class": "2A",
       "record": "3-7",
       "gp": 10,
       "pr": "23.32",
       "sf": "15.22"
-     },
-     {
-      "rank": 31,
-      "team": "Logansport",
-      "class": "1A",
-      "record": "1-4",
-      "gp": 5,
-      "pr": "23.24",
-      "sf": "15.04"
      },
      {
       "rank": 32,
@@ -33848,8 +33878,8 @@
       "class": "1A",
       "record": "1-9",
       "gp": 10,
-      "pr": "19.95",
-      "sf": "15.85"
+      "pr": "20.03",
+      "sf": "15.93"
      },
      {
       "rank": 35,
@@ -33929,8 +33959,8 @@
       "class": "1A",
       "record": "0-6",
       "gp": 6,
-      "pr": "16.86",
-      "sf": "16.53"
+      "pr": "16.08",
+      "sf": "15.75"
      },
      {
       "rank": 44,
@@ -33938,8 +33968,8 @@
       "class": "1A",
       "record": "0-5",
       "gp": 5,
-      "pr": "13.81",
-      "sf": "12.61"
+      "pr": "13.65",
+      "sf": "12.45"
      },
      {
       "rank": 45,
@@ -33958,8 +33988,8 @@
       "class": "5A",
       "record": "11-1",
       "gp": 12,
-      "pr": "40.83",
-      "sf": "17.91"
+      "pr": "40.90",
+      "sf": "17.98"
      },
      {
       "rank": 2,
@@ -34003,8 +34033,8 @@
       "class": "5A",
       "record": "9-0",
       "gp": 9,
-      "pr": "39.13",
-      "sf": "14.13"
+      "pr": "39.28",
+      "sf": "14.28"
      },
      {
       "rank": 7,
@@ -34012,8 +34042,8 @@
       "class": "5A",
       "record": "5-3",
       "gp": 8,
-      "pr": "37.51",
-      "sf": "21.88"
+      "pr": "37.61",
+      "sf": "21.99"
      },
      {
       "rank": 8,
@@ -34021,8 +34051,8 @@
       "class": "5A",
       "record": "6-3",
       "gp": 9,
-      "pr": "34.89",
-      "sf": "18.22"
+      "pr": "35.08",
+      "sf": "18.41"
      },
      {
       "rank": 9,
@@ -34057,8 +34087,8 @@
       "class": "5A",
       "record": "6-3",
       "gp": 9,
-      "pr": "32.53",
-      "sf": "15.86"
+      "pr": "32.62",
+      "sf": "15.96"
      },
      {
       "rank": 13,
@@ -34066,8 +34096,8 @@
       "class": "5A",
       "record": "10-5",
       "gp": 15,
-      "pr": "32.42",
-      "sf": "15.76"
+      "pr": "32.62",
+      "sf": "15.96"
      },
      {
       "rank": 14,
@@ -34075,8 +34105,8 @@
       "class": "5A",
       "record": "7-4",
       "gp": 11,
-      "pr": "31.43",
-      "sf": "15.52"
+      "pr": "31.23",
+      "sf": "15.32"
      },
      {
       "rank": 15,
@@ -34093,8 +34123,8 @@
       "class": "5A",
       "record": "5-3",
       "gp": 8,
-      "pr": "30.53",
-      "sf": "14.90"
+      "pr": "30.47",
+      "sf": "14.84"
      },
      {
       "rank": 17,
@@ -34102,8 +34132,8 @@
       "class": "5A",
       "record": "5-7",
       "gp": 12,
-      "pr": "30.00",
-      "sf": "19.59"
+      "pr": "29.92",
+      "sf": "19.51"
      },
      {
       "rank": 18,
@@ -34118,13 +34148,22 @@
       "rank": 19,
       "team": "Lafayette",
       "class": "5A",
-      "record": "4-6",
-      "gp": 10,
-      "pr": "28.55",
-      "sf": "18.55"
+      "record": "4-7",
+      "gp": 11,
+      "pr": "28.15",
+      "sf": "19.06"
      },
      {
       "rank": 20,
+      "team": "Liberty",
+      "class": "5A",
+      "record": "5-5",
+      "gp": 10,
+      "pr": "27.83",
+      "sf": "15.33"
+     },
+     {
+      "rank": 21,
       "team": "St. Augustine",
       "class": "5A",
       "record": "4-4",
@@ -34133,7 +34172,7 @@
       "sf": "15.30"
      },
      {
-      "rank": 21,
+      "rank": 22,
       "team": "Ben Franklin",
       "class": "5A",
       "record": "4-8",
@@ -34142,22 +34181,13 @@
       "sf": "19.38"
      },
      {
-      "rank": 22,
+      "rank": 23,
       "team": "Captain Shreve",
       "class": "5A",
       "record": "3-6",
       "gp": 9,
       "pr": "27.34",
       "sf": "19.01"
-     },
-     {
-      "rank": 23,
-      "team": "Liberty",
-      "class": "5A",
-      "record": "4-5",
-      "gp": 9,
-      "pr": "26.86",
-      "sf": "15.75"
      },
      {
       "rank": 24,
@@ -34174,8 +34204,8 @@
       "class": "5A",
       "record": "3-6",
       "gp": 9,
-      "pr": "24.89",
-      "sf": "16.55"
+      "pr": "24.79",
+      "sf": "16.46"
      },
      {
       "rank": 26,
@@ -34190,10 +34220,10 @@
       "rank": 27,
       "team": "Woodlawn - B.R.",
       "class": "5A",
-      "record": "2-9",
-      "gp": 11,
-      "pr": "23.60",
-      "sf": "19.05"
+      "record": "2-10",
+      "gp": 12,
+      "pr": "23.14",
+      "sf": "18.97"
      },
      {
       "rank": 28,
@@ -34226,21 +34256,21 @@
     "Select Division II": [
      {
       "rank": 1,
-      "team": "Northside",
-      "class": "4A",
-      "record": "11-1",
-      "gp": 12,
-      "pr": "41.09",
-      "sf": "18.00"
-     },
-     {
-      "rank": 2,
       "team": "Madison Prep",
       "class": "4A",
       "record": "3-1",
       "gp": 4,
-      "pr": "40.90",
-      "sf": "21.15"
+      "pr": "41.52",
+      "sf": "21.77"
+     },
+     {
+      "rank": 2,
+      "team": "Northside",
+      "class": "4A",
+      "record": "11-1",
+      "gp": 12,
+      "pr": "41.15",
+      "sf": "18.07"
      },
      {
       "rank": 3,
@@ -34248,8 +34278,8 @@
       "class": "4A",
       "record": "12-3",
       "gp": 15,
-      "pr": "39.11",
-      "sf": "18.04"
+      "pr": "39.04",
+      "sf": "17.97"
      },
      {
       "rank": 4,
@@ -34266,8 +34296,8 @@
       "class": "4A",
       "record": "8-3",
       "gp": 11,
-      "pr": "37.27",
-      "sf": "18.36"
+      "pr": "37.17",
+      "sf": "18.26"
      },
      {
       "rank": 6,
@@ -34302,17 +34332,17 @@
       "class": "4A",
       "record": "8-2",
       "gp": 10,
-      "pr": "34.94",
-      "sf": "14.74"
+      "pr": "34.98",
+      "sf": "14.78"
      },
      {
       "rank": 10,
       "team": "Washington-Marion",
       "class": "3A",
-      "record": "7-3",
-      "gp": 10,
-      "pr": "34.62",
-      "sf": "16.72"
+      "record": "8-3",
+      "gp": 11,
+      "pr": "34.22",
+      "sf": "15.49"
      },
      {
       "rank": 11,
@@ -34329,11 +34359,20 @@
       "class": "4A",
       "record": "5-4",
       "gp": 9,
-      "pr": "33.07",
-      "sf": "18.29"
+      "pr": "33.16",
+      "sf": "18.38"
      },
      {
       "rank": 13,
+      "team": "Southwood",
+      "class": "4A",
+      "record": "7-4",
+      "gp": 11,
+      "pr": "32.91",
+      "sf": "16.64"
+     },
+     {
+      "rank": 14,
       "team": "Young Audiences Charter",
       "class": "4A",
       "record": "8-1",
@@ -34342,22 +34381,13 @@
       "sf": "10.40"
      },
      {
-      "rank": 14,
-      "team": "Southwood",
-      "class": "4A",
-      "record": "7-4",
-      "gp": 11,
-      "pr": "32.79",
-      "sf": "16.51"
-     },
-     {
       "rank": 15,
       "team": "Booker T. Washington - N.O.",
       "class": "3A",
       "record": "6-4",
       "gp": 10,
-      "pr": "32.09",
-      "sf": "15.89"
+      "pr": "32.22",
+      "sf": "16.02"
      },
      {
       "rank": 16,
@@ -34374,26 +34404,26 @@
       "class": "4A",
       "record": "4-3",
       "gp": 7,
-      "pr": "31.50",
-      "sf": "15.79"
+      "pr": "31.33",
+      "sf": "15.62"
      },
      {
       "rank": 18,
-      "team": "Lafayette Renaissance Charter Academy",
-      "class": "4A",
-      "record": "5-4",
-      "gp": 9,
-      "pr": "29.69",
-      "sf": "15.58"
-     },
-     {
-      "rank": 19,
       "team": "McKinley",
       "class": "4A",
       "record": "5-5",
       "gp": 10,
-      "pr": "29.60",
-      "sf": "16.10"
+      "pr": "29.77",
+      "sf": "16.27"
+     },
+     {
+      "rank": 19,
+      "team": "Lafayette Renaissance Charter Academy",
+      "class": "4A",
+      "record": "5-4",
+      "gp": 9,
+      "pr": "29.61",
+      "sf": "15.50"
      },
      {
       "rank": 20,
@@ -34410,8 +34440,8 @@
       "class": "4A",
       "record": "7-6",
       "gp": 13,
-      "pr": "27.99",
-      "sf": "14.22"
+      "pr": "28.06",
+      "sf": "14.29"
      },
      {
       "rank": 22,
@@ -34424,6 +34454,15 @@
      },
      {
       "rank": 23,
+      "team": "Belaire",
+      "class": "3A",
+      "record": "5-4",
+      "gp": 9,
+      "pr": "27.12",
+      "sf": "12.79"
+     },
+     {
+      "rank": 24,
       "team": "Sarah T. Reed",
       "class": "3A",
       "record": "3-4",
@@ -34432,22 +34471,13 @@
       "sf": "16.08"
      },
      {
-      "rank": 24,
-      "team": "Belaire",
-      "class": "3A",
-      "record": "5-4",
-      "gp": 9,
-      "pr": "27.05",
-      "sf": "12.71"
-     },
-     {
       "rank": 25,
       "team": "Vandebilt Catholic",
       "class": "3A",
       "record": "6-4",
       "gp": 10,
-      "pr": "25.85",
-      "sf": "10.45"
+      "pr": "25.78",
+      "sf": "10.38"
      },
      {
       "rank": 26,
@@ -34460,15 +34490,6 @@
      },
      {
       "rank": 27,
-      "team": "Tara",
-      "class": "4A",
-      "record": "3-6",
-      "gp": 9,
-      "pr": "24.52",
-      "sf": "15.96"
-     },
-     {
-      "rank": 28,
       "team": "New Orleans Military & Maritime",
       "class": "4A",
       "record": "4-4",
@@ -34477,13 +34498,22 @@
       "sf": "11.21"
      },
      {
+      "rank": 28,
+      "team": "Tara",
+      "class": "4A",
+      "record": "3-7",
+      "gp": 10,
+      "pr": "23.63",
+      "sf": "15.93"
+     },
+     {
       "rank": 29,
       "team": "Booker T. Washington - Shr.",
       "class": "4A",
       "record": "3-5",
       "gp": 8,
-      "pr": "23.84",
-      "sf": "14.21"
+      "pr": "23.60",
+      "sf": "13.97"
      },
      {
       "rank": 30,
@@ -34500,8 +34530,8 @@
       "class": "4A",
       "record": "4-8",
       "gp": 12,
-      "pr": "23.48",
-      "sf": "14.31"
+      "pr": "23.55",
+      "sf": "14.38"
      },
      {
       "rank": 32,
@@ -34509,8 +34539,8 @@
       "class": "3A",
       "record": "3-4",
       "gp": 7,
-      "pr": "22.73",
-      "sf": "11.45"
+      "pr": "22.52",
+      "sf": "11.24"
      },
      {
       "rank": 33,
@@ -34545,8 +34575,8 @@
       "class": "3A",
       "record": "1-8",
       "gp": 9,
-      "pr": "21.21",
-      "sf": "17.99"
+      "pr": "21.42",
+      "sf": "18.20"
      },
      {
       "rank": 37,
@@ -34619,8 +34649,8 @@
       "class": "3A",
       "record": "8-3",
       "gp": 11,
-      "pr": "37.30",
-      "sf": "15.85"
+      "pr": "37.24",
+      "sf": "15.79"
      },
      {
       "rank": 7,
@@ -34633,6 +34663,15 @@
      },
      {
       "rank": 8,
+      "team": "Notre Dame",
+      "class": "2A",
+      "record": "4-0",
+      "gp": 4,
+      "pr": "36.37",
+      "sf": "11.37"
+     },
+     {
+      "rank": 9,
       "team": "D'Arbonne Woods Charter",
       "class": "2A",
       "record": "6-3",
@@ -34641,40 +34680,31 @@
       "sf": "18.39"
      },
      {
-      "rank": 9,
+      "rank": 10,
       "team": "Loyola Prep",
       "class": "3A",
       "record": "6-3",
       "gp": 9,
-      "pr": "35.58",
-      "sf": "17.58"
+      "pr": "35.73",
+      "sf": "17.73"
      },
      {
-      "rank": 10,
+      "rank": 11,
       "team": "St. Louis Catholic",
       "class": "3A",
       "record": "6-4",
       "gp": 10,
-      "pr": "35.11",
-      "sf": "18.71"
+      "pr": "35.00",
+      "sf": "18.60"
      },
      {
-      "rank": 11,
+      "rank": 12,
       "team": "Lafayette Christian",
       "class": "2A",
       "record": "5-2",
       "gp": 7,
-      "pr": "34.32",
-      "sf": "15.61"
-     },
-     {
-      "rank": 12,
-      "team": "Istrouma",
-      "class": "3A",
-      "record": "4-2",
-      "gp": 6,
-      "pr": "33.24",
-      "sf": "14.24"
+      "pr": "34.20",
+      "sf": "15.49"
      },
      {
       "rank": 13,
@@ -34682,26 +34712,26 @@
       "class": "2A",
       "record": "5-5",
       "gp": 10,
-      "pr": "33.17",
-      "sf": "18.67"
+      "pr": "33.26",
+      "sf": "18.76"
      },
      {
       "rank": 14,
-      "team": "Notre Dame",
-      "class": "2A",
-      "record": "3-0",
-      "gp": 3,
-      "pr": "32.88",
-      "sf": "7.88"
-     },
-     {
-      "rank": 15,
       "team": "St. Charles",
       "class": "3A",
       "record": "4-2",
       "gp": 6,
       "pr": "31.70",
       "sf": "14.03"
+     },
+     {
+      "rank": 15,
+      "team": "Istrouma",
+      "class": "3A",
+      "record": "4-3",
+      "gp": 7,
+      "pr": "31.52",
+      "sf": "15.23"
      },
      {
       "rank": 16,
@@ -34795,15 +34825,6 @@
      },
      {
       "rank": 26,
-      "team": "Magnolia School of Excellence",
-      "class": "2A",
-      "record": "5-7",
-      "gp": 12,
-      "pr": "24.16",
-      "sf": "12.25"
-     },
-     {
-      "rank": 27,
       "team": "Beekman Charter",
       "class": "2A",
       "record": "4-7",
@@ -34812,7 +34833,7 @@
       "sf": "14.69"
      },
      {
-      "rank": 28,
+      "rank": 27,
       "team": "Independence",
       "class": "2A",
       "record": "3-5",
@@ -34821,31 +34842,40 @@
       "sf": "12.80"
      },
      {
+      "rank": 28,
+      "team": "Magnolia School of Excellence",
+      "class": "2A",
+      "record": "5-8",
+      "gp": 13,
+      "pr": "23.38",
+      "sf": "12.38"
+     },
+     {
       "rank": 29,
       "team": "Baker",
       "class": "3A",
-      "record": "5-8",
-      "gp": 13,
-      "pr": "22.86",
-      "sf": "12.17"
+      "record": "5-9",
+      "gp": 14,
+      "pr": "22.58",
+      "sf": "12.36"
      },
      {
       "rank": 30,
+      "team": "Helix Mentorship Academy",
+      "class": "3A",
+      "record": "3-7",
+      "gp": 10,
+      "pr": "22.53",
+      "sf": "14.03"
+     },
+     {
+      "rank": 31,
       "team": "Houma Christian",
       "class": "2A",
       "record": "1-4",
       "gp": 5,
       "pr": "22.51",
       "sf": "15.91"
-     },
-     {
-      "rank": 31,
-      "team": "Helix Mentorship Academy",
-      "class": "3A",
-      "record": "3-7",
-      "gp": 10,
-      "pr": "22.44",
-      "sf": "13.94"
      },
      {
       "rank": 32,
@@ -34871,8 +34901,8 @@
       "class": "2A",
       "record": "0-6",
       "gp": 6,
-      "pr": "21.70",
-      "sf": "20.03"
+      "pr": "21.98",
+      "sf": "20.31"
      },
      {
       "rank": 35,
@@ -34880,8 +34910,8 @@
       "class": "3A",
       "record": "1-4",
       "gp": 5,
-      "pr": "20.97",
-      "sf": "15.97"
+      "pr": "21.19",
+      "sf": "16.19"
      },
      {
       "rank": 36,
@@ -34907,8 +34937,8 @@
       "class": "2A",
       "record": "0-8",
       "gp": 8,
-      "pr": "15.56",
-      "sf": "15.06"
+      "pr": "15.66",
+      "sf": "15.16"
      }
     ],
     "Select Division IV": [
@@ -34959,6 +34989,15 @@
      },
      {
       "rank": 6,
+      "team": "Southern Lab",
+      "class": "1A",
+      "record": "8-3",
+      "gp": 11,
+      "pr": "34.52",
+      "sf": "12.88"
+     },
+     {
+      "rank": 7,
       "team": "Westminster Christian - Lafayette",
       "class": "1A",
       "record": "6-3",
@@ -34967,7 +35006,7 @@
       "sf": "16.88"
      },
      {
-      "rank": 7,
+      "rank": 8,
       "team": "Ouachita Christian",
       "class": "1A",
       "record": "7-2",
@@ -34976,22 +35015,13 @@
       "sf": "13.35"
      },
      {
-      "rank": 8,
-      "team": "Southern Lab",
-      "class": "1A",
-      "record": "7-3",
-      "gp": 10,
-      "pr": "33.41",
-      "sf": "12.31"
-     },
-     {
       "rank": 9,
       "team": "Ascension Episcopal",
       "class": "1A",
-      "record": "6-5",
-      "gp": 11,
-      "pr": "31.46",
-      "sf": "16.19"
+      "record": "7-5",
+      "gp": 12,
+      "pr": "32.55",
+      "sf": "16.47"
      },
      {
       "rank": 10,
@@ -35044,8 +35074,8 @@
       "class": "1A",
       "record": "5-5",
       "gp": 10,
-      "pr": "28.87",
-      "sf": "14.77"
+      "pr": "28.65",
+      "sf": "14.55"
      },
      {
       "rank": 16,
@@ -35107,8 +35137,8 @@
       "class": "1A",
       "record": "5-4",
       "gp": 9,
-      "pr": "25.04",
-      "sf": "10.04"
+      "pr": "25.09",
+      "sf": "10.09"
      },
      {
       "rank": 23,
@@ -35116,8 +35146,8 @@
       "class": "1A",
       "record": "4-5",
       "gp": 9,
-      "pr": "24.83",
-      "sf": "12.61"
+      "pr": "24.92",
+      "sf": "12.70"
      },
      {
       "rank": 24,
@@ -35134,8 +35164,8 @@
       "class": "1A",
       "record": "3-8",
       "gp": 11,
-      "pr": "23.88",
-      "sf": "15.24"
+      "pr": "23.96",
+      "sf": "15.32"
      },
      {
       "rank": 26,
@@ -35161,8 +35191,8 @@
       "class": "1A",
       "record": "5-9",
       "gp": 14,
-      "pr": "21.77",
-      "sf": "11.69"
+      "pr": "21.71",
+      "sf": "11.64"
      },
      {
       "rank": 29,
@@ -35188,8 +35218,8 @@
       "class": "1A",
       "record": "1-5",
       "gp": 6,
-      "pr": "20.58",
-      "sf": "15.08"
+      "pr": "20.77",
+      "sf": "15.27"
      },
      {
       "rank": 32,
@@ -35202,15 +35232,6 @@
      },
      {
       "rank": 33,
-      "team": "Catholic - P.C.",
-      "class": "1A",
-      "record": "1-6",
-      "gp": 7,
-      "pr": "18.99",
-      "sf": "13.99"
-     },
-     {
-      "rank": 34,
       "team": "Crescent City",
       "class": "1A",
       "record": "0-9",
@@ -35219,13 +35240,22 @@
       "sf": "14.99"
      },
      {
-      "rank": 35,
+      "rank": 34,
       "team": "Highland Baptist",
       "class": "1A",
       "record": "1-8",
       "gp": 9,
-      "pr": "18.85",
-      "sf": "15.19"
+      "pr": "18.60",
+      "sf": "14.93"
+     },
+     {
+      "rank": 35,
+      "team": "Catholic - P.C.",
+      "class": "1A",
+      "record": "1-6",
+      "gp": 7,
+      "pr": "18.55",
+      "sf": "13.55"
      },
      {
       "rank": 36,
@@ -35233,8 +35263,8 @@
       "class": "1A",
       "record": "1-6",
       "gp": 7,
-      "pr": "18.76",
-      "sf": "13.76"
+      "pr": "18.43",
+      "sf": "13.43"
      },
      {
       "rank": 37,
@@ -35278,8 +35308,8 @@
       "class": "1A",
       "record": "0-13",
       "gp": 13,
-      "pr": "15.12",
-      "sf": "14.66"
+      "pr": "14.94",
+      "sf": "14.48"
      }
     ],
     "Class B": [
@@ -35379,8 +35409,8 @@
       "class": "B",
       "record": "9-9",
       "gp": 18,
-      "pr": "37.72",
-      "sf": "21.38"
+      "pr": "37.56",
+      "sf": "21.22"
      },
      {
       "rank": 12,
@@ -35406,8 +35436,8 @@
       "class": "B",
       "record": "3-11",
       "gp": 14,
-      "pr": "34.69",
-      "sf": "26.12"
+      "pr": "34.60",
+      "sf": "26.03"
      },
      {
       "rank": 15,
@@ -35460,8 +35490,8 @@
       "class": "B",
       "record": "5-13",
       "gp": 18,
-      "pr": "30.19",
-      "sf": "20.86"
+      "pr": "30.03",
+      "sf": "20.70"
      },
      {
       "rank": 21,
@@ -35469,8 +35499,8 @@
       "class": "B",
       "record": "8-12",
       "gp": 20,
-      "pr": "29.81",
-      "sf": "16.91"
+      "pr": "29.83",
+      "sf": "16.93"
      },
      {
       "rank": 22,
@@ -35492,21 +35522,21 @@
      },
      {
       "rank": 24,
+      "team": "Episcopal of Acadiana",
+      "class": "B",
+      "record": "4-13",
+      "gp": 17,
+      "pr": "27.56",
+      "sf": "19.09"
+     },
+     {
+      "rank": 25,
       "team": "Mt. Hermon",
       "class": "B",
       "record": "2-9",
       "gp": 11,
       "pr": "27.54",
       "sf": "20.44"
-     },
-     {
-      "rank": 25,
-      "team": "Episcopal of Acadiana",
-      "class": "B",
-      "record": "4-13",
-      "gp": 17,
-      "pr": "27.47",
-      "sf": "19.00"
      },
      {
       "rank": 26,
@@ -35561,8 +35591,8 @@
       "class": "C",
       "record": "14-3",
       "gp": 17,
-      "pr": "49.39",
-      "sf": "22.33"
+      "pr": "49.59",
+      "sf": "22.53"
      },
      {
       "rank": 2,
@@ -35606,8 +35636,8 @@
       "class": "C",
       "record": "8-7",
       "gp": 15,
-      "pr": "38.39",
-      "sf": "20.79"
+      "pr": "38.51",
+      "sf": "20.91"
      },
      {
       "rank": 7,
@@ -35633,8 +35663,8 @@
       "class": "C",
       "record": "9-6",
       "gp": 15,
-      "pr": "37.04",
-      "sf": "17.97"
+      "pr": "36.96",
+      "sf": "17.89"
      },
      {
       "rank": 10,
@@ -35660,8 +35690,8 @@
       "class": "C",
       "record": "11-4",
       "gp": 15,
-      "pr": "35.23",
-      "sf": "11.76"
+      "pr": "35.32",
+      "sf": "11.86"
      },
      {
       "rank": 13,
@@ -35678,8 +35708,8 @@
       "class": "C",
       "record": "6-6",
       "gp": 12,
-      "pr": "33.62",
-      "sf": "17.46"
+      "pr": "33.38",
+      "sf": "17.21"
      },
      {
       "rank": 15,
@@ -35723,8 +35753,8 @@
       "class": "C",
       "record": "3-12",
       "gp": 15,
-      "pr": "30.14",
-      "sf": "23.34"
+      "pr": "30.05",
+      "sf": "23.25"
      },
      {
       "rank": 20,
@@ -35750,8 +35780,8 @@
       "class": "C",
       "record": "3-11",
       "gp": 14,
-      "pr": "28.53",
-      "sf": "21.10"
+      "pr": "28.91",
+      "sf": "21.49"
      },
      {
       "rank": 23,
@@ -35831,8 +35861,8 @@
       "class": "C",
       "record": "0-11",
       "gp": 11,
-      "pr": "17.22",
-      "sf": "16.31"
+      "pr": "17.12",
+      "sf": "16.21"
      },
      {
       "rank": 32,
@@ -35856,7 +35886,7 @@
    }
   },
   "girls": {
-   "fetched_at": "2026-12-27T03:51:50+00:00",
+   "fetched_at": "2026-12-27T18:30:46+00:00",
    "url": "https://louisianavsallyall.com/girls-basketball/power-ratings/?season=2027",
    "kept": false,
    "divisions": {
@@ -35935,21 +35965,21 @@
      },
      {
       "rank": 9,
+      "team": "Walker",
+      "class": "5A",
+      "record": "10-4",
+      "gp": 14,
+      "pr": "34.49",
+      "sf": "16.63"
+     },
+     {
+      "rank": 10,
       "team": "Slidell",
       "class": "5A",
       "record": "6-4",
       "gp": 10,
       "pr": "34.41",
       "sf": "19.41"
-     },
-     {
-      "rank": 10,
-      "team": "Walker",
-      "class": "5A",
-      "record": "10-4",
-      "gp": 14,
-      "pr": "34.40",
-      "sf": "16.54"
      },
      {
       "rank": 11,
@@ -35975,8 +36005,8 @@
       "class": "5A",
       "record": "10-4",
       "gp": 14,
-      "pr": "33.65",
-      "sf": "15.79"
+      "pr": "33.74",
+      "sf": "15.89"
      },
      {
       "rank": 14,
@@ -36097,6 +36127,15 @@
      },
      {
       "rank": 27,
+      "team": "Southside",
+      "class": "5A",
+      "record": "6-8",
+      "gp": 14,
+      "pr": "27.43",
+      "sf": "16.72"
+     },
+     {
+      "rank": 28,
       "team": "East St. John",
       "class": "5A",
       "record": "4-7",
@@ -36105,22 +36144,13 @@
       "sf": "18.32"
      },
      {
-      "rank": 28,
+      "rank": 29,
       "team": "Barbe",
       "class": "5A",
       "record": "4-10",
       "gp": 14,
       "pr": "27.27",
       "sf": "20.13"
-     },
-     {
-      "rank": 29,
-      "team": "Southside",
-      "class": "5A",
-      "record": "5-8",
-      "gp": 13,
-      "pr": "27.04",
-      "sf": "17.42"
      },
      {
       "rank": 30,
@@ -36164,8 +36194,8 @@
       "class": "5A",
       "record": "3-7",
       "gp": 10,
-      "pr": "24.31",
-      "sf": "16.81"
+      "pr": "24.44",
+      "sf": "16.94"
      },
      {
       "rank": 35,
@@ -36238,8 +36268,8 @@
       "class": "4A",
       "record": "9-2",
       "gp": 11,
-      "pr": "36.90",
-      "sf": "16.26"
+      "pr": "36.96",
+      "sf": "16.32"
      },
      {
       "rank": 7,
@@ -36252,21 +36282,21 @@
      },
      {
       "rank": 8,
+      "team": "North Vermilion",
+      "class": "4A",
+      "record": "6-5",
+      "gp": 11,
+      "pr": "34.85",
+      "sf": "20.85"
+     },
+     {
+      "rank": 9,
       "team": "LaGrange",
       "class": "4A",
       "record": "6-2",
       "gp": 8,
       "pr": "34.82",
       "sf": "15.82"
-     },
-     {
-      "rank": 9,
-      "team": "North Vermilion",
-      "class": "4A",
-      "record": "6-5",
-      "gp": 11,
-      "pr": "34.60",
-      "sf": "20.60"
      },
      {
       "rank": 10,
@@ -36382,8 +36412,8 @@
       "class": "4A",
       "record": "6-7",
       "gp": 13,
-      "pr": "28.95",
-      "sf": "16.33"
+      "pr": "29.14",
+      "sf": "16.52"
      },
      {
       "rank": 23,
@@ -36427,8 +36457,8 @@
       "class": "4A",
       "record": "6-6",
       "gp": 12,
-      "pr": "27.42",
-      "sf": "14.92"
+      "pr": "27.63",
+      "sf": "15.13"
      },
      {
       "rank": 28,
@@ -36436,8 +36466,8 @@
       "class": "4A",
       "record": "7-8",
       "gp": 15,
-      "pr": "27.07",
-      "sf": "15.14"
+      "pr": "27.24",
+      "sf": "15.30"
      },
      {
       "rank": 29,
@@ -36472,8 +36502,8 @@
       "class": "4A",
       "record": "4-3",
       "gp": 7,
-      "pr": "25.50",
-      "sf": "10.93"
+      "pr": "25.69",
+      "sf": "11.12"
      },
      {
       "rank": 33,
@@ -36490,8 +36520,8 @@
       "class": "4A",
       "record": "4-10",
       "gp": 14,
-      "pr": "24.62",
-      "sf": "16.91"
+      "pr": "24.67",
+      "sf": "16.95"
      },
      {
       "rank": 35,
@@ -36499,8 +36529,8 @@
       "class": "3A",
       "record": "4-7",
       "gp": 11,
-      "pr": "23.94",
-      "sf": "14.85"
+      "pr": "24.13",
+      "sf": "15.04"
      },
      {
       "rank": 36,
@@ -36508,8 +36538,8 @@
       "class": "4A",
       "record": "3-10",
       "gp": 13,
-      "pr": "23.59",
-      "sf": "17.20"
+      "pr": "23.69",
+      "sf": "17.30"
      },
      {
       "rank": 37,
@@ -36517,7 +36547,7 @@
       "class": "3A",
       "record": "4-7",
       "gp": 11,
-      "pr": "21.94",
+      "pr": "21.93",
       "sf": "12.66"
      },
      {
@@ -36562,8 +36592,8 @@
       "class": "4A",
       "record": "1-6",
       "gp": 7,
-      "pr": "17.57",
-      "sf": "13.72"
+      "pr": "17.67",
+      "sf": "13.81"
      },
      {
       "rank": 43,
@@ -36580,8 +36610,8 @@
       "class": "4A",
       "record": "0-10",
       "gp": 10,
-      "pr": "15.26",
-      "sf": "14.86"
+      "pr": "15.30",
+      "sf": "14.90"
      }
     ],
     "Non-Select Division III": [
@@ -36663,8 +36693,8 @@
       "class": "3A",
       "record": "7-2",
       "gp": 9,
-      "pr": "35.21",
-      "sf": "14.66"
+      "pr": "35.11",
+      "sf": "14.56"
      },
      {
       "rank": 10,
@@ -36726,8 +36756,8 @@
       "class": "3A",
       "record": "8-3",
       "gp": 11,
-      "pr": "32.38",
-      "sf": "14.02"
+      "pr": "32.25",
+      "sf": "13.89"
      },
      {
       "rank": 17,
@@ -36758,21 +36788,21 @@
      },
      {
       "rank": 20,
-      "team": "Church Point",
-      "class": "3A",
-      "record": "7-5",
-      "gp": 12,
-      "pr": "30.08",
-      "sf": "13.50"
-     },
-     {
-      "rank": 21,
       "team": "Marksville",
       "class": "3A",
       "record": "7-6",
       "gp": 13,
-      "pr": "30.02",
-      "sf": "16.10"
+      "pr": "30.07",
+      "sf": "16.15"
+     },
+     {
+      "rank": 21,
+      "team": "Church Point",
+      "class": "3A",
+      "record": "7-5",
+      "gp": 12,
+      "pr": "29.99",
+      "sf": "13.41"
      },
      {
       "rank": 22,
@@ -36780,8 +36810,8 @@
       "class": "3A",
       "record": "10-2",
       "gp": 12,
-      "pr": "29.80",
-      "sf": "8.13"
+      "pr": "29.73",
+      "sf": "8.06"
      },
      {
       "rank": 23,
@@ -36812,6 +36842,15 @@
      },
      {
       "rank": 26,
+      "team": "Vidalia",
+      "class": "2A",
+      "record": "5-4",
+      "gp": 9,
+      "pr": "26.00",
+      "sf": "11.67"
+     },
+     {
+      "rank": 27,
       "team": "Abbeville",
       "class": "3A",
       "record": "3-8",
@@ -36820,25 +36859,7 @@
       "sf": "16.52"
      },
      {
-      "rank": 27,
-      "team": "Mamou",
-      "class": "3A",
-      "record": "4-7",
-      "gp": 11,
-      "pr": "25.44",
-      "sf": "15.98"
-     },
-     {
       "rank": 28,
-      "team": "Vidalia",
-      "class": "2A",
-      "record": "5-4",
-      "gp": 9,
-      "pr": "25.38",
-      "sf": "11.04"
-     },
-     {
-      "rank": 29,
       "team": "Green Oaks",
       "class": "2A",
       "record": "4-8",
@@ -36847,13 +36868,22 @@
       "sf": "15.29"
      },
      {
-      "rank": 30,
+      "rank": 29,
       "team": "St. Martinville",
       "class": "3A",
       "record": "3-4",
       "gp": 7,
       "pr": "25.09",
       "sf": "13.24"
+     },
+     {
+      "rank": 30,
+      "team": "Mamou",
+      "class": "3A",
+      "record": "4-8",
+      "gp": 12,
+      "pr": "25.06",
+      "sf": "16.39"
      },
      {
       "rank": 31,
@@ -36893,6 +36923,15 @@
      },
      {
       "rank": 35,
+      "team": "Avoyelles",
+      "class": "2A",
+      "record": "3-6",
+      "gp": 9,
+      "pr": "23.51",
+      "sf": "14.73"
+     },
+     {
+      "rank": 36,
       "team": "Jewel Sumner",
       "class": "3A",
       "record": "6-5",
@@ -36901,25 +36940,7 @@
       "sf": "8.34"
      },
      {
-      "rank": 36,
-      "team": "Avoyelles",
-      "class": "2A",
-      "record": "2-6",
-      "gp": 8,
-      "pr": "21.36",
-      "sf": "14.61"
-     },
-     {
       "rank": 37,
-      "team": "Kaplan",
-      "class": "3A",
-      "record": "2-5",
-      "gp": 7,
-      "pr": "21.21",
-      "sf": "13.78"
-     },
-     {
-      "rank": 38,
       "team": "Lakeside",
       "class": "2A",
       "record": "4-8",
@@ -36928,13 +36949,22 @@
       "sf": "11.92"
      },
      {
-      "rank": 39,
+      "rank": 38,
       "team": "North Webster",
       "class": "3A",
       "record": "2-7",
       "gp": 9,
       "pr": "20.75",
       "sf": "14.09"
+     },
+     {
+      "rank": 39,
+      "team": "Kaplan",
+      "class": "3A",
+      "record": "2-6",
+      "gp": 8,
+      "pr": "20.67",
+      "sf": "13.67"
      },
      {
       "rank": 40,
@@ -36951,8 +36981,8 @@
       "class": "3A",
       "record": "3-9",
       "gp": 12,
-      "pr": "19.35",
-      "sf": "12.27"
+      "pr": "19.47",
+      "sf": "12.39"
      },
      {
       "rank": 42,
@@ -37007,8 +37037,8 @@
       "class": "2A",
       "record": "10-1",
       "gp": 11,
-      "pr": "40.91",
-      "sf": "15.82"
+      "pr": "41.03",
+      "sf": "15.94"
      },
      {
       "rank": 4,
@@ -37025,8 +37055,8 @@
       "class": "2A",
       "record": "10-2",
       "gp": 12,
-      "pr": "40.23",
-      "sf": "17.73"
+      "pr": "40.15",
+      "sf": "17.65"
      },
      {
       "rank": 6,
@@ -37052,17 +37082,17 @@
       "class": "2A",
       "record": "8-3",
       "gp": 11,
-      "pr": "36.06",
-      "sf": "16.42"
+      "pr": "36.18",
+      "sf": "16.54"
      },
      {
       "rank": 9,
       "team": "North Central",
       "class": "1A",
-      "record": "9-4",
-      "gp": 13,
-      "pr": "34.66",
-      "sf": "14.74"
+      "record": "10-4",
+      "gp": 14,
+      "pr": "35.01",
+      "sf": "14.58"
      },
      {
       "rank": 10,
@@ -37124,8 +37154,8 @@
       "class": "2A",
       "record": "8-5",
       "gp": 13,
-      "pr": "29.77",
-      "sf": "13.61"
+      "pr": "29.96",
+      "sf": "13.81"
      },
      {
       "rank": 17,
@@ -37133,8 +37163,8 @@
       "class": "1A",
       "record": "7-3",
       "gp": 10,
-      "pr": "29.57",
-      "sf": "11.07"
+      "pr": "29.47",
+      "sf": "10.97"
      },
      {
       "rank": 18,
@@ -37151,8 +37181,8 @@
       "class": "1A",
       "record": "5-5",
       "gp": 10,
-      "pr": "28.42",
-      "sf": "14.52"
+      "pr": "28.36",
+      "sf": "14.46"
      },
      {
       "rank": 20,
@@ -37223,8 +37253,8 @@
       "class": "2A",
       "record": "7-5",
       "gp": 12,
-      "pr": "26.48",
-      "sf": "10.73"
+      "pr": "26.47",
+      "sf": "10.72"
      },
      {
       "rank": 28,
@@ -37237,24 +37267,6 @@
      },
      {
       "rank": 29,
-      "team": "Delcambre",
-      "class": "2A",
-      "record": "4-3",
-      "gp": 7,
-      "pr": "24.46",
-      "sf": "9.89"
-     },
-     {
-      "rank": 30,
-      "team": "Welsh",
-      "class": "2A",
-      "record": "2-7",
-      "gp": 9,
-      "pr": "23.87",
-      "sf": "16.10"
-     },
-     {
-      "rank": 31,
       "team": "Jonesboro-Hodge",
       "class": "1A",
       "record": "1-8",
@@ -37263,7 +37275,16 @@
       "sf": "19.47"
      },
      {
-      "rank": 32,
+      "rank": 30,
+      "team": "Welsh",
+      "class": "2A",
+      "record": "2-7",
+      "gp": 9,
+      "pr": "23.75",
+      "sf": "15.98"
+     },
+     {
+      "rank": 31,
       "team": "Franklin",
       "class": "2A",
       "record": "1-6",
@@ -37272,7 +37293,7 @@
       "sf": "16.62"
      },
      {
-      "rank": 33,
+      "rank": 32,
       "team": "Homer",
       "class": "2A",
       "record": "1-5",
@@ -37281,7 +37302,7 @@
       "sf": "16.52"
      },
      {
-      "rank": 34,
+      "rank": 33,
       "team": "Delhi",
       "class": "1A",
       "record": "4-10",
@@ -37290,13 +37311,22 @@
       "sf": "14.01"
      },
      {
-      "rank": 35,
+      "rank": 34,
       "team": "Varnado",
       "class": "1A",
       "record": "1-5",
       "gp": 6,
       "pr": "23.15",
       "sf": "14.65"
+     },
+     {
+      "rank": 35,
+      "team": "Delcambre",
+      "class": "2A",
+      "record": "4-4",
+      "gp": 8,
+      "pr": "22.66",
+      "sf": "9.91"
      },
      {
       "rank": 36,
@@ -37354,21 +37384,21 @@
      },
      {
       "rank": 42,
-      "team": "Gueydan",
-      "class": "1A",
-      "record": "0-5",
-      "gp": 5,
-      "pr": "15.67",
-      "sf": "15.67"
-     },
-     {
-      "rank": 43,
       "team": "Vinton",
       "class": "2A",
       "record": "1-8",
       "gp": 9,
       "pr": "15.66",
       "sf": "12.66"
+     },
+     {
+      "rank": 43,
+      "team": "Gueydan",
+      "class": "1A",
+      "record": "0-5",
+      "gp": 5,
+      "pr": "14.81",
+      "sf": "14.81"
      },
      {
       "rank": 44,
@@ -37668,8 +37698,8 @@
       "class": "4A",
       "record": "8-2",
       "gp": 10,
-      "pr": "36.79",
-      "sf": "15.79"
+      "pr": "36.92",
+      "sf": "15.92"
      },
      {
       "rank": 5,
@@ -37677,8 +37707,8 @@
       "class": "4A",
       "record": "9-2",
       "gp": 11,
-      "pr": "36.68",
-      "sf": "15.32"
+      "pr": "36.87",
+      "sf": "15.51"
      },
      {
       "rank": 6,
@@ -37686,8 +37716,8 @@
       "class": "3A",
       "record": "10-2",
       "gp": 12,
-      "pr": "36.63",
-      "sf": "14.96"
+      "pr": "36.65",
+      "sf": "14.99"
      },
      {
       "rank": 7,
@@ -37704,8 +37734,8 @@
       "class": "4A",
       "record": "6-3",
       "gp": 9,
-      "pr": "34.84",
-      "sf": "18.17"
+      "pr": "34.78",
+      "sf": "18.11"
      },
      {
       "rank": 9,
@@ -37731,8 +37761,8 @@
       "class": "4A",
       "record": "8-2",
       "gp": 10,
-      "pr": "31.16",
-      "sf": "10.96"
+      "pr": "31.37",
+      "sf": "11.17"
      },
      {
       "rank": 12,
@@ -37776,8 +37806,8 @@
       "class": "4A",
       "record": "7-5",
       "gp": 12,
-      "pr": "29.13",
-      "sf": "14.38"
+      "pr": "29.31",
+      "sf": "14.56"
      },
      {
       "rank": 17,
@@ -37821,8 +37851,8 @@
       "class": "4A",
       "record": "6-4",
       "gp": 10,
-      "pr": "26.87",
-      "sf": "11.67"
+      "pr": "26.83",
+      "sf": "11.63"
      },
      {
       "rank": 22,
@@ -38347,8 +38377,8 @@
       "class": "1A",
       "record": "11-2",
       "gp": 13,
-      "pr": "41.30",
-      "sf": "17.22"
+      "pr": "41.28",
+      "sf": "17.20"
      },
      {
       "rank": 3,
@@ -38401,8 +38431,8 @@
       "class": "1A",
       "record": "7-1",
       "gp": 8,
-      "pr": "31.30",
-      "sf": "7.18"
+      "pr": "31.03",
+      "sf": "6.91"
      },
      {
       "rank": 9,
@@ -38410,8 +38440,8 @@
       "class": "1A",
       "record": "5-5",
       "gp": 10,
-      "pr": "30.63",
-      "sf": "15.93"
+      "pr": "30.54",
+      "sf": "15.84"
      },
      {
       "rank": 10,
@@ -38442,21 +38472,21 @@
      },
      {
       "rank": 13,
-      "team": "Vermilion Catholic",
-      "class": "1A",
-      "record": "3-5",
-      "gp": 8,
-      "pr": "29.03",
-      "sf": "16.15"
-     },
-     {
-      "rank": 14,
       "team": "Rapides",
       "class": "2A",
       "record": "5-4",
       "gp": 9,
-      "pr": "29.02",
-      "sf": "14.02"
+      "pr": "29.09",
+      "sf": "14.09"
+     },
+     {
+      "rank": 14,
+      "team": "Vermilion Catholic",
+      "class": "1A",
+      "record": "4-5",
+      "gp": 9,
+      "pr": "29.00",
+      "sf": "14.78"
      },
      {
       "rank": 15,
@@ -38491,26 +38521,26 @@
       "class": "2A",
       "record": "7-4",
       "gp": 11,
-      "pr": "28.07",
-      "sf": "11.61"
+      "pr": "28.02",
+      "sf": "11.56"
      },
      {
       "rank": 19,
+      "team": "Westminster Christian",
+      "class": "1A",
+      "record": "2-4",
+      "gp": 6,
+      "pr": "25.92",
+      "sf": "16.25"
+     },
+     {
+      "rank": 20,
       "team": "Capitol",
       "class": "1A",
       "record": "4-7",
       "gp": 11,
       "pr": "25.74",
       "sf": "14.10"
-     },
-     {
-      "rank": 20,
-      "team": "Westminster Christian",
-      "class": "1A",
-      "record": "2-4",
-      "gp": 6,
-      "pr": "25.57",
-      "sf": "15.90"
      },
      {
       "rank": 21,
@@ -38527,8 +38557,8 @@
       "class": "1A",
       "record": "3-6",
       "gp": 9,
-      "pr": "24.62",
-      "sf": "13.62"
+      "pr": "24.77",
+      "sf": "13.77"
      },
      {
       "rank": 23,
@@ -38554,26 +38584,26 @@
       "class": "1A",
       "record": "2-6",
       "gp": 8,
-      "pr": "22.50",
-      "sf": "14.25"
+      "pr": "22.39",
+      "sf": "14.14"
      },
      {
       "rank": 26,
-      "team": "St. Edmund",
-      "class": "1A",
-      "record": "1-6",
-      "gp": 7,
-      "pr": "22.47",
-      "sf": "17.76"
-     },
-     {
-      "rank": 27,
       "team": "Glenbrook",
       "class": "1A",
       "record": "3-6",
       "gp": 9,
       "pr": "21.28",
       "sf": "12.06"
+     },
+     {
+      "rank": 27,
+      "team": "St. Edmund",
+      "class": "1A",
+      "record": "1-7",
+      "gp": 8,
+      "pr": "21.22",
+      "sf": "17.09"
      },
      {
       "rank": 28,
@@ -38595,12 +38625,12 @@
      },
      {
       "rank": 30,
-      "team": "Ascension Episcopal",
+      "team": "Northwood - Lena",
       "class": "1A",
-      "record": "0-4",
-      "gp": 4,
-      "pr": "18.99",
-      "sf": "17.49"
+      "record": "3-7",
+      "gp": 10,
+      "pr": "19.14",
+      "sf": "10.44"
      },
      {
       "rank": 31,
@@ -38622,12 +38652,12 @@
      },
      {
       "rank": 33,
-      "team": "Northwood - Lena",
+      "team": "Ascension Episcopal",
       "class": "1A",
-      "record": "3-7",
-      "gp": 10,
-      "pr": "18.89",
-      "sf": "10.19"
+      "record": "0-4",
+      "gp": 4,
+      "pr": "18.46",
+      "sf": "16.96"
      },
      {
       "rank": 34,
@@ -38640,21 +38670,21 @@
      },
      {
       "rank": 35,
-      "team": "Highland Baptist",
-      "class": "1A",
-      "record": "0-7",
-      "gp": 7,
-      "pr": "18.31",
-      "sf": "17.17"
-     },
-     {
-      "rank": 36,
       "team": "Delhi Charter",
       "class": "2A",
       "record": "5-7",
       "gp": 12,
       "pr": "18.29",
       "sf": "7.87"
+     },
+     {
+      "rank": 36,
+      "team": "Highland Baptist",
+      "class": "1A",
+      "record": "0-7",
+      "gp": 7,
+      "pr": "18.01",
+      "sf": "16.86"
      },
      {
       "rank": 37,
@@ -38945,8 +38975,8 @@
       "class": "C",
       "record": "12-6",
       "gp": 18,
-      "pr": "42.57",
-      "sf": "20.68"
+      "pr": "42.53",
+      "sf": "20.64"
      },
      {
       "rank": 5,
@@ -39044,8 +39074,8 @@
       "class": "C",
       "record": "6-4",
       "gp": 10,
-      "pr": "33.14",
-      "sf": "14.14"
+      "pr": "32.85",
+      "sf": "13.85"
      },
      {
       "rank": 16,
@@ -39067,21 +39097,21 @@
      },
      {
       "rank": 18,
+      "team": "St. Joseph's - Plaucheville",
+      "class": "C",
+      "record": "3-9",
+      "gp": 12,
+      "pr": "30.06",
+      "sf": "20.90"
+     },
+     {
+      "rank": 19,
       "team": "Plainview",
       "class": "C",
       "record": "4-7",
       "gp": 11,
       "pr": "29.99",
       "sf": "17.81"
-     },
-     {
-      "rank": 19,
-      "team": "St. Joseph's - Plaucheville",
-      "class": "C",
-      "record": "3-9",
-      "gp": 12,
-      "pr": "29.99",
-      "sf": "20.82"
      },
      {
       "rank": 20,

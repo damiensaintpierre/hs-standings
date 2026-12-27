@@ -1,5 +1,5 @@
 {
- "scraped_at": "2026-12-26T16:28:37+00:00",
+ "scraped_at": "2026-12-27T03:45:52+00:00",
  "season": "2026-27",
  "source": "LHSAA (lhsaaonline.org)",
  "boys": {
@@ -877,7 +877,7 @@
      ]
     }
    ],
-   "html_len": 50721,
+   "html_len": 50720,
    "school_id": "67",
    "record": {
     "w": 11,
@@ -1609,7 +1609,7 @@
      ]
     }
    ],
-   "html_len": 42252,
+   "html_len": 42251,
    "school_id": "305",
    "record": {
     "w": 2,
@@ -1981,6 +1981,36 @@
      ]
     },
     {
+     "date": "2026-12-26",
+     "time": "4:00 PM",
+     "dow": "Sat",
+     "opponent": "John Ehret",
+     "opp_class": "8-5A",
+     "flag": "T",
+     "tournament": "Plaquemine 12/26/26 - 12/29/26 (59595 Belleview Dr Plaquemine, LA 70764)",
+     "ha": "A",
+     "result": "W",
+     "ot": "No",
+     "score": "59-46",
+     "pts_for": 59,
+     "pts_against": 46,
+     "raw": [
+      "13.",
+      "Thibodaux",
+      "7-5A",
+      "12/26/2026 4:00:00 PM Sat",
+      "John Ehret",
+      "8-5A",
+      "T",
+      "Plaquemine 12/26/26 - 12/29/26 (59595 Belleview Dr Plaquemine, LA 70764)",
+      "1",
+      "A",
+      "W",
+      "No",
+      "59-46"
+     ]
+    },
+    {
      "date": "2027-01-05",
      "time": "6:30 PM",
      "dow": "Tue",
@@ -1995,7 +2025,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "13.",
+      "14.",
       "Thibodaux",
       "7-5A",
       "1/5/2027 6:30:00 PM Tue",
@@ -2025,7 +2055,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "14.",
+      "15.",
       "Thibodaux",
       "7-5A",
       "1/11/2027 6:30:00 PM Mon",
@@ -2055,7 +2085,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "15.",
+      "16.",
       "Thibodaux",
       "7-5A",
       "1/12/2027 6:00:00 PM Tue",
@@ -2085,7 +2115,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "16.",
+      "17.",
       "Thibodaux",
       "7-5A",
       "1/15/2027 7:00:00 PM Fri",
@@ -2115,7 +2145,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "17.",
+      "18.",
       "Thibodaux",
       "7-5A",
       "1/20/2027 6:00:00 PM Wed",
@@ -2145,7 +2175,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "18.",
+      "19.",
       "Thibodaux",
       "7-5A",
       "1/22/2027 6:00:00 PM Fri",
@@ -2175,7 +2205,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "19.",
+      "20.",
       "Thibodaux",
       "7-5A",
       "1/26/2027 7:30:00 PM Tue",
@@ -2205,7 +2235,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "20.",
+      "21.",
       "Thibodaux",
       "7-5A",
       "1/28/2027 7:00:00 PM Thu",
@@ -2235,7 +2265,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "21.",
+      "22.",
       "Thibodaux",
       "7-5A",
       "2/2/2027 7:00:00 PM Tue",
@@ -2265,7 +2295,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "22.",
+      "23.",
       "Thibodaux",
       "7-5A",
       "2/5/2027 7:00:00 PM Fri",
@@ -2295,7 +2325,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "23.",
+      "24.",
       "Thibodaux",
       "7-5A",
       "2/8/2027 7:00:00 PM Mon",
@@ -2325,7 +2355,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "24.",
+      "25.",
       "Thibodaux",
       "7-5A",
       "2/12/2027 7:30:00 PM Fri",
@@ -2355,7 +2385,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "25.",
+      "26.",
       "Thibodaux",
       "7-5A",
       "2/16/2027 7:00:00 PM Tue",
@@ -2385,7 +2415,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "26.",
+      "27.",
       "Thibodaux",
       "7-5A",
       "2/18/2027 5:30:00 PM Thu",
@@ -2401,10 +2431,10 @@
      ]
     }
    ],
-   "html_len": 46637,
+   "html_len": 48198,
    "school_id": "341",
    "record": {
-    "w": 6,
+    "w": 7,
     "l": 6,
     "other_results": 0
    }
@@ -3103,7 +3133,7 @@
      ]
     }
    ],
-   "html_len": 40833,
+   "html_len": 40832,
    "school_id": "365",
    "record": {
     "w": 1,
@@ -3745,7 +3775,7 @@
      ]
     }
    ],
-   "html_len": 40186,
+   "html_len": 40185,
    "school_id": "112",
    "record": {
     "w": 6,
@@ -4537,7 +4567,7 @@
      ]
     }
    ],
-   "html_len": 47942,
+   "html_len": 47941,
    "school_id": "41",
    "record": {
     "w": 6,
@@ -5149,7 +5179,7 @@
      ]
     }
    ],
-   "html_len": 36434,
+   "html_len": 36433,
    "school_id": "307",
    "record": {
     "w": 3,
@@ -5821,7 +5851,7 @@
      ]
     }
    ],
-   "html_len": 40161,
+   "html_len": 40160,
    "school_id": "339",
    "record": {
     "w": 3,
@@ -6140,12 +6170,12 @@
      "opp_class": "7-1A",
      "flag": "T",
      "tournament": "Vermilion Catholic 12/26/26 - 12/30/26 (425 Park Ave Abbeville, LA 70510)",
-     "ha": "A",
-     "result": null,
+     "ha": "H",
+     "result": "W",
      "ot": "No",
-     "score": null,
-     "pts_for": null,
-     "pts_against": null,
+     "score": "65-15",
+     "pts_for": 65,
+     "pts_against": 15,
      "raw": [
       "11.",
       "Vandebilt Catholic",
@@ -6156,10 +6186,10 @@
       "T",
       "Vermilion Catholic 12/26/26 - 12/30/26 (425 Park Ave Abbeville, LA 70510)",
       "1",
-      "A",
-      "",
+      "H",
+      "W",
       "No",
-      ""
+      "65-15"
      ]
     },
     {
@@ -6553,10 +6583,10 @@
      ]
     }
    ],
-   "html_len": 45082,
+   "html_len": 45087,
    "school_id": "344",
    "record": {
-    "w": 6,
+    "w": 7,
     "l": 4,
     "other_results": 0
    }
@@ -7135,7 +7165,7 @@
      ]
     }
    ],
-   "html_len": 34369,
+   "html_len": 34368,
    "school_id": "167",
    "record": {
     "w": 1,
@@ -7777,7 +7807,7 @@
      ]
     }
    ],
-   "html_len": 38561,
+   "html_len": 38560,
    "school_id": "399",
    "record": {
     "w": 4,
@@ -8539,7 +8569,7 @@
      ]
     }
    ],
-   "html_len": 43554,
+   "html_len": 43553,
    "school_id": "31",
    "record": {
     "w": 7,
@@ -9151,7 +9181,7 @@
      ]
     }
    ],
-   "html_len": 36979,
+   "html_len": 36978,
    "school_id": "63",
    "record": {
     "w": 3,
@@ -9403,6 +9433,36 @@
      ]
     },
     {
+     "date": "2026-12-26",
+     "time": "5:30 PM",
+     "dow": "Sat",
+     "opponent": "Cecilia",
+     "opp_class": "5-4A",
+     "flag": "T",
+     "tournament": "St. Martinville 12/26/26 - 12/29/26 (762 N Main Street St. Martinville, LA 70582)",
+     "ha": "A",
+     "result": "L",
+     "ot": "No",
+     "score": "45-51",
+     "pts_for": 45,
+     "pts_against": 51,
+     "raw": [
+      "9.",
+      "Franklin",
+      "8-2A",
+      "12/26/2026 5:30:00 PM Sat",
+      "Cecilia",
+      "5-4A",
+      "T",
+      "St. Martinville 12/26/26 - 12/29/26 (762 N Main Street St. Martinville, LA 70582)",
+      "1",
+      "A",
+      "L",
+      "No",
+      "45-51"
+     ]
+    },
+    {
      "date": "2027-01-05",
      "time": "6:00 PM",
      "dow": "Tue",
@@ -9417,7 +9477,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "9.",
+      "10.",
       "Franklin",
       "8-2A",
       "1/5/2027 6:00:00 PM Tue",
@@ -9447,7 +9507,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "10.",
+      "11.",
       "Franklin",
       "8-2A",
       "1/8/2027 6:00:00 PM Fri",
@@ -9477,7 +9537,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "11.",
+      "12.",
       "Franklin",
       "8-2A",
       "1/12/2027 7:00:00 PM Tue",
@@ -9507,7 +9567,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "12.",
+      "13.",
       "Franklin",
       "8-2A",
       "1/22/2027 7:00:00 PM Fri",
@@ -9537,7 +9597,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "13.",
+      "14.",
       "Franklin",
       "8-2A",
       "1/26/2027 6:00:00 PM Tue",
@@ -9567,7 +9627,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "14.",
+      "15.",
       "Franklin",
       "8-2A",
       "1/29/2027 5:30:00 PM Fri",
@@ -9597,7 +9657,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "15.",
+      "16.",
       "Franklin",
       "8-2A",
       "2/5/2027 6:00:00 PM Fri",
@@ -9627,7 +9687,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "16.",
+      "17.",
       "Franklin",
       "8-2A",
       "2/9/2027 7:00:00 PM Tue",
@@ -9657,7 +9717,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "17.",
+      "18.",
       "Franklin",
       "8-2A",
       "2/12/2027 5:30:00 PM Fri",
@@ -9687,7 +9747,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "18.",
+      "19.",
       "Franklin",
       "8-2A",
       "2/16/2027 6:00:00 PM Tue",
@@ -9717,7 +9777,7 @@
      "pts_for": null,
      "pts_against": null,
      "raw": [
-      "19.",
+      "20.",
       "Franklin",
       "8-2A",
       "2/19/2027 5:30:00 PM Fri",
@@ -9733,11 +9793,11 @@
      ]
     }
    ],
-   "html_len": 36112,
+   "html_len": 37678,
    "school_id": "132",
    "record": {
     "w": 2,
-    "l": 6,
+    "l": 7,
     "other_results": 0
    }
   },
@@ -10465,7 +10525,7 @@
      ]
     }
    ],
-   "html_len": 41652,
+   "html_len": 41651,
    "school_id": "226",
    "record": {
     "w": 3,
@@ -11197,7 +11257,7 @@
      ]
     }
    ],
-   "html_len": 43515,
+   "html_len": 43514,
    "school_id": "256",
    "record": {
     "w": 6,
@@ -11929,7 +11989,7 @@
      ]
     }
    ],
-   "html_len": 44254,
+   "html_len": 44253,
    "school_id": "359",
    "record": {
     "w": 7,
@@ -12511,7 +12571,7 @@
      ]
     }
    ],
-   "html_len": 36627,
+   "html_len": 36626,
    "school_id": "66",
    "record": {
     "w": 3,
@@ -13123,7 +13183,7 @@
      ]
     }
    ],
-   "html_len": 35936,
+   "html_len": 35935,
    "school_id": "153",
    "record": {
     "w": 1,
@@ -13675,7 +13735,7 @@
      ]
     }
    ],
-   "html_len": 32594,
+   "html_len": 32593,
    "school_id": "526",
    "record": {
     "w": 0,
@@ -14347,7 +14407,7 @@
      ]
     }
    ],
-   "html_len": 40405,
+   "html_len": 40404,
    "school_id": "92",
    "record": {
     "w": 7,
@@ -15049,7 +15109,7 @@
      ]
     }
    ],
-   "html_len": 41266,
+   "html_len": 41265,
    "school_id": "150",
    "record": {
     "w": 5,
@@ -15781,7 +15841,7 @@
      ]
     }
    ],
-   "html_len": 42226,
+   "html_len": 42225,
    "school_id": "16",
    "record": {
     "w": 6,
@@ -16575,7 +16635,7 @@
      ]
     }
    ],
-   "html_len": 44473,
+   "html_len": 44472,
    "school_id": "289",
    "record": {
     "w": 5,
@@ -17337,7 +17397,7 @@
      ]
     }
    ],
-   "html_len": 44533,
+   "html_len": 44532,
    "school_id": "521",
    "record": {
     "w": 9,
@@ -18189,7 +18249,7 @@
      ]
     }
    ],
-   "html_len": 50312,
+   "html_len": 50311,
    "school_id": "557",
    "record": {
     "w": 10,
@@ -18861,7 +18921,7 @@
      ]
     }
    ],
-   "html_len": 40518,
+   "html_len": 40517,
    "school_id": "582",
    "record": {
     "w": 8,
@@ -19503,7 +19563,7 @@
      ]
     }
    ],
-   "html_len": 37806,
+   "html_len": 37805,
    "school_id": "334",
    "record": {
     "w": 1,
@@ -20205,7 +20265,7 @@
      ]
     }
    ],
-   "html_len": 42307,
+   "html_len": 42306,
    "school_id": "265",
    "record": {
     "w": 4,
@@ -20877,7 +20937,7 @@
      ]
     }
    ],
-   "html_len": 39394,
+   "html_len": 39393,
    "school_id": "523",
    "record": {
     "w": 7,
@@ -21519,7 +21579,7 @@
      ]
     }
    ],
-   "html_len": 38845,
+   "html_len": 38844,
    "school_id": "555",
    "record": {
     "w": 6,
@@ -22251,7 +22311,7 @@
      ]
     }
    ],
-   "html_len": 43127,
+   "html_len": 43126,
    "school_id": "561",
    "record": {
     "w": 2,
@@ -22623,7 +22683,7 @@
      ]
     }
    ],
-   "html_len": 23958,
+   "html_len": 23957,
    "school_id": "619",
    "record": {
     "w": 3,
@@ -23355,7 +23415,7 @@
      ]
     }
    ],
-   "html_len": 43091,
+   "html_len": 43090,
    "school_id": "622",
    "record": {
     "w": 5,
@@ -24267,7 +24327,7 @@
      ]
     }
    ],
-   "html_len": 51203,
+   "html_len": 51202,
    "school_id": "256",
    "record": {
     "w": 10,
@@ -24909,7 +24969,7 @@
      ]
     }
    ],
-   "html_len": 36970,
+   "html_len": 36969,
    "school_id": "692",
    "record": {
     "w": 0,
@@ -25521,7 +25581,7 @@
      ]
     }
    ],
-   "html_len": 35490,
+   "html_len": 35489,
    "school_id": "353",
    "record": {
     "w": 1,
@@ -26223,7 +26283,7 @@
      ]
     }
    ],
-   "html_len": 40297,
+   "html_len": 40296,
    "school_id": "441",
    "record": {
     "w": 1,
@@ -26955,7 +27015,7 @@
      ]
     }
    ],
-   "html_len": 41511,
+   "html_len": 41510,
    "school_id": "472",
    "record": {
     "w": 6,
@@ -27477,7 +27537,7 @@
      ]
     }
    ],
-   "html_len": 31450,
+   "html_len": 31449,
    "school_id": "576",
    "record": {
     "w": 1,
@@ -28089,7 +28149,7 @@
      ]
     }
    ],
-   "html_len": 36483,
+   "html_len": 36482,
    "school_id": "288",
    "record": {
     "w": 3,
@@ -28701,7 +28761,7 @@
      ]
     }
    ],
-   "html_len": 35910,
+   "html_len": 35909,
    "school_id": "373",
    "record": {
     "w": 7,
@@ -29583,7 +29643,7 @@
      ]
     }
    ],
-   "html_len": 51033,
+   "html_len": 51032,
    "school_id": "313",
    "record": {
     "w": 8,
@@ -30255,7 +30315,7 @@
      ]
     }
    ],
-   "html_len": 40534,
+   "html_len": 40533,
    "school_id": "370",
    "record": {
     "w": 10,
@@ -30957,7 +31017,7 @@
      ]
     }
    ],
-   "html_len": 39992,
+   "html_len": 39991,
    "school_id": "241",
    "record": {
     "w": 5,
@@ -30979,7 +31039,7 @@
     "school_id": "305"
    },
    "Thibodaux": {
-    "w": 6,
+    "w": 7,
     "l": 6,
     "school_id": "341"
    },
@@ -31009,7 +31069,7 @@
     "school_id": "339"
    },
    "Vandebilt Catholic": {
-    "w": 6,
+    "w": 7,
     "l": 4,
     "school_id": "344"
    },
@@ -31035,7 +31095,7 @@
    },
    "Franklin": {
     "w": 2,
-    "l": 6,
+    "l": 7,
     "school_id": "132"
    },
    "Morgan City": {
@@ -31188,6 +31248,11 @@
     "l": 6,
     "school_id": "314"
    },
+   "John Ehret": {
+    "w": 9,
+    "l": 3,
+    "school_id": "110"
+   },
    "Ascension Catholic": {
     "w": 1,
     "l": 3,
@@ -31270,7 +31335,7 @@
    },
    "Beau Chene": {
     "w": 4,
-    "l": 9,
+    "l": 10,
     "school_id": "25"
    },
    "Westgate": {
@@ -31285,16 +31350,16 @@
    },
    "Lafayette": {
     "w": 5,
-    "l": 6,
+    "l": 7,
     "school_id": "190"
    },
    "St. Martinville": {
     "w": 2,
-    "l": 9,
+    "l": 10,
     "school_id": "324"
    },
    "Plaquemine": {
-    "w": 5,
+    "w": 6,
     "l": 3,
     "school_id": "268"
    },
@@ -31370,12 +31435,12 @@
    },
    "New Iberia": {
     "w": 1,
-    "l": 5,
+    "l": 6,
     "school_id": "231"
    },
    "Vermilion Catholic": {
     "w": 0,
-    "l": 7,
+    "l": 8,
     "school_id": "346"
    },
    "West St. John": {
@@ -31395,7 +31460,7 @@
    },
    "Tara": {
     "w": 3,
-    "l": 6,
+    "l": 7,
     "school_id": "336"
    },
    "Ascension Christian": {
@@ -31460,7 +31525,7 @@
    },
    "Delcambre": {
     "w": 7,
-    "l": 2,
+    "l": 3,
     "school_id": "85"
    },
    "Dunham": {
@@ -31489,12 +31554,12 @@
     "school_id": "527"
    },
    "Ascension Episcopal": {
-    "w": 6,
+    "w": 7,
     "l": 5,
     "school_id": "14"
    },
    "Rayne": {
-    "w": 7,
+    "w": 8,
     "l": 2,
     "school_id": "277"
    },
@@ -31508,9 +31573,14 @@
     "l": 4,
     "school_id": "322"
    },
+   "Cecilia": {
+    "w": 3,
+    "l": 3,
+    "school_id": "61"
+   },
    "Loreauville": {
     "w": 2,
-    "l": 6,
+    "l": 7,
     "school_id": "203"
    },
    "Lafayette Christian": {
@@ -31535,7 +31605,7 @@
    },
    "LaGrange": {
     "w": 4,
-    "l": 8,
+    "l": 9,
     "school_id": "191"
    },
    "David Thibodaux": {
@@ -31554,7 +31624,7 @@
     "school_id": "524"
    },
    "Washington-Marion": {
-    "w": 8,
+    "w": 9,
     "l": 3,
     "school_id": "352"
    },
@@ -31574,7 +31644,7 @@
     "school_id": "528"
    },
    "Abbeville": {
-    "w": 6,
+    "w": 7,
     "l": 2,
     "school_id": "384"
    },
@@ -31585,7 +31655,7 @@
    },
    "Kaplan": {
     "w": 1,
-    "l": 5,
+    "l": 6,
     "school_id": "182"
    },
    "South Cameron": {
@@ -31635,7 +31705,7 @@
    },
    "Woodlawn - B.R.": {
     "w": 2,
-    "l": 9,
+    "l": 10,
     "school_id": "367"
    },
    "Huntington": {
@@ -31674,7 +31744,7 @@
     "school_id": "11"
    },
    "Northeast": {
-    "w": 6,
+    "w": 7,
     "l": 4,
     "school_id": "238"
    },
@@ -31685,7 +31755,7 @@
    },
    "Baker": {
     "w": 5,
-    "l": 8,
+    "l": 9,
     "school_id": "21"
    },
    "Ponchatoula": {
@@ -31695,7 +31765,7 @@
    },
    "Istrouma": {
     "w": 4,
-    "l": 2,
+    "l": 3,
     "school_id": "416"
    },
    "South Plaquemines": {
@@ -31921,7 +31991,7 @@
     "school_id": "327"
    },
    "Southside": {
-    "w": 5,
+    "w": 6,
     "l": 9,
     "school_id": "697"
    },
@@ -32026,7 +32096,7 @@
     "school_id": "306"
    },
    "Westgate": {
-    "w": 4,
+    "w": 5,
     "l": 3,
     "school_id": "577"
    },
@@ -32202,7 +32272,7 @@
    },
    "Delcambre": {
     "w": 4,
-    "l": 3,
+    "l": 4,
     "school_id": "307"
    },
    "The Willow School": {
@@ -32236,7 +32306,7 @@
     "school_id": "392"
    },
    "Vermilion Catholic": {
-    "w": 3,
+    "w": 5,
     "l": 5,
     "school_id": "563"
    },
@@ -32247,7 +32317,7 @@
    },
    "St. Martinville": {
     "w": 3,
-    "l": 4,
+    "l": 5,
     "school_id": "540"
    },
    "Lafayette Christian": {
@@ -32267,7 +32337,7 @@
    },
    "Acadiana Renaissance Charter": {
     "w": 7,
-    "l": 5,
+    "l": 6,
     "school_id": "710"
    },
    "North Iberville": {
@@ -32339,7 +32409,7 @@
   "source": "Louisiana vs. All Y'all",
   "season": 2027,
   "boys": {
-   "fetched_at": "2026-12-26T16:35:01+00:00",
+   "fetched_at": "2026-12-27T03:51:50+00:00",
    "url": "https://louisianavsallyall.com/boys-basketball/power-ratings/?season=2027",
    "kept": false,
    "divisions": {
@@ -35786,7 +35856,7 @@
    }
   },
   "girls": {
-   "fetched_at": "2026-12-26T16:35:01+00:00",
+   "fetched_at": "2026-12-27T03:51:50+00:00",
    "url": "https://louisianavsallyall.com/girls-basketball/power-ratings/?season=2027",
    "kept": false,
    "divisions": {

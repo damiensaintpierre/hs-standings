@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "Dec 27, 2026, 12:24 PM CT",
+  "updated": "Dec 28, 2026, 10:44 AM CT",
   "season": "2026-27"
  },
  "data": {
@@ -529,6 +529,45 @@
       "10-3"
      ],
      [
+      "2026-12-28",
+      "6:00 PM",
+      "Parkview Baptist",
+      "",
+      "A",
+      "",
+      "",
+      0,
+      "T",
+      "E.D. White 12/28/26 - 12/30/26 (555 Cardinal Dr. Thibodaux, LA 70301)",
+      "9-2"
+     ],
+     [
+      "2026-12-29",
+      "6:00 PM",
+      "Patterson",
+      "",
+      "A",
+      "",
+      "",
+      0,
+      "T",
+      "E.D. White 12/28/26 - 12/30/26 (555 Cardinal Dr. Thibodaux, LA 70301)",
+      "6-5"
+     ],
+     [
+      "2026-12-30",
+      "6:00 PM",
+      "Jesuit",
+      "",
+      "A",
+      "",
+      "",
+      0,
+      "T",
+      "E.D. White 12/28/26 - 12/30/26 (555 Cardinal Dr. Thibodaux, LA 70301)",
+      "11-2"
+     ],
+     [
       "2027-01-07",
       "6:00 PM",
       "Hahnville",
@@ -552,7 +591,7 @@
       0,
       "",
       "",
-      "8-1"
+      "8-2"
      ],
      [
       "2027-01-12",
@@ -795,7 +834,7 @@
       0,
       "T",
       "East Ascension 12/10/26 - 12/12/26 (612 East Worthy Street Gonzales, LA 70737)",
-      "5-5"
+      "7-5"
      ],
      [
       "2026-12-11",
@@ -1324,7 +1363,7 @@
       0,
       "",
       "",
-      "8-1"
+      "8-2"
      ],
      [
       "2027-02-12",
@@ -1502,7 +1541,7 @@
       0,
       "T",
       "Southside 12/17/26 - 12/19/26 (312 Almonaster Rd. Youngsville, LA 70592)",
-      "5-7"
+      "6-7"
      ],
      [
       "2026-12-18",
@@ -1515,7 +1554,7 @@
       0,
       "T",
       "Southside 12/17/26 - 12/19/26 (312 Almonaster Rd. Youngsville, LA 70592)",
-      "2-10"
+      "3-10"
      ],
      [
       "2026-12-23",
@@ -2361,7 +2400,7 @@
       0,
       "T",
       "Centerville 12/09/26 - 12/11/26 (9225 HWY 182 Centerville, LA 70522)",
-      "3-7"
+      "3-8"
      ],
      [
       "2026-12-15",
@@ -2669,7 +2708,7 @@
       0,
       "T",
       "Teurlings Catholic 12/17/26 - 12/19/26 (139 Teurlings Dr Lafayette, LA 70501)",
-      "1-6"
+      "1-7"
      ],
      [
       "2026-12-18",
@@ -2682,7 +2721,7 @@
       0,
       "T",
       "Teurlings Catholic 12/17/26 - 12/19/26 (139 Teurlings Dr Lafayette, LA 70501)",
-      "3-7"
+      "3-8"
      ],
      [
       "2026-12-19",
@@ -2838,7 +2877,7 @@
       0,
       "D",
       "",
-      "8-1"
+      "8-2"
      ],
      [
       "2027-02-02",
@@ -2912,7 +2951,7 @@
       0,
       "",
       "",
-      "3-7"
+      "3-8"
      ],
      [
       "2026-12-04",
@@ -3055,7 +3094,7 @@
       0,
       "",
       "",
-      "8-1"
+      "8-2"
      ],
      [
       "2027-01-26",
@@ -3437,7 +3476,7 @@
     "p": "St. Mary",
     "c": "9-3A",
     "w": 8,
-    "l": 1,
+    "l": 2,
     "g": [
      [
       "2026-12-01",
@@ -3555,6 +3594,19 @@
       "T",
       "St. Martinville 12/26/26 - 12/29/26 (762 N Main Street St. Martinville, LA 70582)",
       "3-3"
+     ],
+     [
+      "2026-12-27",
+      "4:00 PM",
+      "Cecilia",
+      "",
+      "A",
+      "L",
+      "38-49",
+      0,
+      "T",
+      "St. Martinville 12/26/26 - 12/29/26 (762 N Main Street St. Martinville, LA 70582)",
+      "4-3"
      ],
      [
       "2027-01-05",
@@ -3862,7 +3914,7 @@
       0,
       "",
       "",
-      "8-1"
+      "8-2"
      ],
      [
       "2026-12-17",
@@ -4018,7 +4070,7 @@
       0,
       "",
       "",
-      "8-1"
+      "8-2"
      ],
      [
       "2027-02-16",
@@ -4066,7 +4118,7 @@
       0,
       "T",
       "Acadiana 12/03/26 - 12/05/26 (315 Rue de Belier Lafayette, LA 70506)",
-      "8-2"
+      "9-2"
      ],
      [
       "2026-12-04",
@@ -4092,7 +4144,7 @@
       0,
       "T",
       "Acadiana 12/03/26 - 12/05/26 (315 Rue de Belier Lafayette, LA 70506)",
-      "5-7"
+      "6-7"
      ],
      [
       "2026-12-10",
@@ -4151,13 +4203,13 @@
       "11:30 PM",
       "McKinley",
       "",
-      "A",
+      "H",
       "L",
       "30-57",
       0,
       "T",
       "Southside 12/17/26 - 12/19/26 (312 Almonaster Rd. Youngsville, LA 70592)",
-      "5-5"
+      "7-5"
      ],
      [
       "2026-12-26",
@@ -4170,7 +4222,7 @@
       0,
       "T",
       "St. Martinville 12/26/26 - 12/29/26 (762 N Main Street St. Martinville, LA 70582)",
-      "3-3"
+      "4-3"
      ],
      [
       "2027-01-05",
@@ -4209,7 +4261,7 @@
       0,
       "",
       "",
-      "1-6"
+      "1-7"
      ],
      [
       "2027-01-22",
@@ -4235,7 +4287,7 @@
       0,
       "",
       "",
-      "2-10"
+      "3-10"
      ],
      [
       "2027-01-29",
@@ -4261,7 +4313,7 @@
       0,
       "D",
       "",
-      "2-7"
+      "2-8"
      ],
      [
       "2027-02-09",
@@ -4478,7 +4530,7 @@
       0,
       "",
       "",
-      "3-7"
+      "3-8"
      ],
      [
       "2027-01-11",
@@ -4504,7 +4556,7 @@
       0,
       "",
       "",
-      "8-1"
+      "8-2"
      ],
      [
       "2027-01-15",
@@ -4517,7 +4569,7 @@
       0,
       "",
       "",
-      "2-7"
+      "2-8"
      ],
      [
       "2027-01-22",
@@ -4682,7 +4734,7 @@
       0,
       "T",
       "Opelousas 11/23/26 - 11/25/26 (1014 Judson Walsh Opelousas, LA 70570)",
-      "5-4"
+      "6-4"
      ],
      [
       "2026-12-01",
@@ -4734,7 +4786,7 @@
       0,
       "T",
       "Centerville 12/09/26 - 12/11/26 (9225 HWY 182 Centerville, LA 70522)",
-      "3-7"
+      "3-8"
      ],
      [
       "2026-12-15",
@@ -4786,7 +4838,20 @@
       0,
       "T",
       "Lafayette Renaissance Charter Academy 12/18/26 - 12/20/26 (306 Acadian Hills Lane Lafayette, LA 70507)",
-      "9-3"
+      "9-4"
+     ],
+     [
+      "2026-12-29",
+      "6:00 PM",
+      "South Lafourche",
+      "",
+      "A",
+      "",
+      "",
+      0,
+      "T",
+      "E.D. White 12/28/26 - 12/30/26 (555 Cardinal Dr. Thibodaux, LA 70301)",
+      "2-8"
      ],
      [
       "2027-01-05",
@@ -4916,7 +4981,7 @@
       0,
       "D",
       "",
-      "8-1"
+      "8-2"
      ],
      [
       "2027-02-12",
@@ -4977,7 +5042,7 @@
       0,
       "T",
       "Acadiana 12/03/26 - 12/05/26 (315 Rue de Belier Lafayette, LA 70506)",
-      "2-10"
+      "3-10"
      ],
      [
       "2026-12-04",
@@ -4990,7 +5055,7 @@
       0,
       "T",
       "Acadiana 12/03/26 - 12/05/26 (315 Rue de Belier Lafayette, LA 70506)",
-      "5-7"
+      "6-7"
      ],
      [
       "2026-12-05",
@@ -5042,7 +5107,7 @@
       0,
       "T",
       "Centerville 12/09/26 - 12/11/26 (9225 HWY 182 Centerville, LA 70522)",
-      "3-7"
+      "3-8"
      ],
      [
       "2026-12-14",
@@ -5120,7 +5185,7 @@
       0,
       "",
       "",
-      "1-6"
+      "1-7"
      ],
      [
       "2027-01-08",
@@ -5172,7 +5237,7 @@
       0,
       "",
       "",
-      "7-2"
+      "7-3"
      ],
      [
       "2027-01-26",
@@ -5263,7 +5328,7 @@
       0,
       "D",
       "",
-      "2-7"
+      "2-8"
      ],
      [
       "2027-02-19",
@@ -5350,7 +5415,7 @@
       0,
       "T",
       "Hanson Memorial 12/16/26 - 12/19/26 (903 Anderson Street Franklin, LA 70538)",
-      "8-1"
+      "8-2"
      ],
      [
       "2026-12-19",
@@ -5376,7 +5441,7 @@
       0,
       "",
       "",
-      "2-10"
+      "3-10"
      ],
      [
       "2027-01-05",
@@ -5632,7 +5697,7 @@
       0,
       "T",
       "Hanson Memorial 12/16/26 - 12/19/26 (903 Anderson Street Franklin, LA 70538)",
-      "8-1"
+      "8-2"
      ],
      [
       "2026-12-29",
@@ -5658,7 +5723,7 @@
       0,
       "",
       "",
-      "8-1"
+      "8-2"
      ],
      [
       "2027-01-08",
@@ -5671,7 +5736,7 @@
       0,
       "",
       "",
-      "2-7"
+      "2-8"
      ],
      [
       "2027-01-12",
@@ -5862,7 +5927,7 @@
       0,
       "",
       "",
-      "8-1"
+      "8-2"
      ],
      [
       "2026-12-08",
@@ -6118,7 +6183,7 @@
       0,
       "T",
       "East Ascension 12/10/26 - 12/12/26 (612 East Worthy Street Gonzales, LA 70737)",
-      "5-5"
+      "7-5"
      ],
      [
       "2026-12-17",
@@ -6400,7 +6465,7 @@
       0,
       "",
       "",
-      "2-10"
+      "2-11"
      ],
      [
       "2026-12-18",
@@ -6413,7 +6478,7 @@
       0,
       "T",
       "Madison Prep 12/17/26 - 12/19/26 (1555 Madison Avenue Baton Rouge, LA 70802)",
-      "5-5"
+      "7-5"
      ],
      [
       "2026-12-19",
@@ -6669,7 +6734,7 @@
       0,
       "",
       "",
-      "7-4"
+      "7-5"
      ],
      [
       "2026-12-02",
@@ -6825,7 +6890,7 @@
       0,
       "",
       "",
-      "3-7"
+      "3-8"
      ],
      [
       "2027-01-19",
@@ -6877,7 +6942,7 @@
       0,
       "",
       "",
-      "4-3"
+      "5-3"
      ],
      [
       "2027-01-27",
@@ -9077,6 +9142,32 @@
       "6-8"
      ],
      [
+      "2026-12-29",
+      "3:00 PM",
+      "North Vermilion",
+      "",
+      "A",
+      "",
+      "",
+      0,
+      "T",
+      "Central Catholic 12/28/26 - 12/30/26 (2100 Cedar St. Morgan City, LA 70380)",
+      "6-5"
+     ],
+     [
+      "2026-12-30",
+      "3:00 PM",
+      "Patterson",
+      "",
+      "A",
+      "",
+      "",
+      0,
+      "T",
+      "Central Catholic 12/28/26 - 12/30/26 (2100 Cedar St. Morgan City, LA 70380)",
+      "6-5"
+     ],
+     [
       "2027-01-05",
       "5:30 PM",
       "Franklin",
@@ -11048,7 +11139,7 @@
       0,
       "",
       "",
-      "3-5"
+      "4-5"
      ],
      [
       "2026-12-14",
@@ -11100,7 +11191,7 @@
       0,
       "",
       "",
-      "3-5"
+      "4-5"
      ],
      [
       "2027-01-08",
@@ -11704,6 +11795,19 @@
       "",
       "",
       "3-6"
+     ],
+     [
+      "2026-12-30",
+      "3:00 PM",
+      "South Terrebonne",
+      "",
+      "A",
+      "",
+      "",
+      0,
+      "T",
+      "Central Catholic 12/28/26 - 12/30/26 (2100 Cedar St. Morgan City, LA 70380)",
+      "7-4"
      ],
      [
       "2027-01-05",
@@ -13637,14 +13741,14 @@
  },
  "power": {
   "boys": {
-   "fetched_at": "2026-12-27T18:30:46+00:00",
+   "fetched_at": "2026-12-28T16:50:02+00:00",
    "kept": false,
    "available": true,
    "teams": {
     "Central Lafourche": {
      "div": "Non-Select Division I",
      "rank": 10,
-     "pr": "34.34",
+     "pr": "34.44",
      "of": 36,
      "rec": "11-3",
      "gp": 14,
@@ -13653,15 +13757,15 @@
       "size": 28,
       "opponent": {
        "seed": 23,
-       "team": "Denham Springs",
-       "pr": "29.25"
+       "team": "West Monroe",
+       "pr": "29.49"
       }
      }
     },
     "South Lafourche": {
      "div": "Non-Select Division II",
      "rank": 34,
-     "pr": "24.31",
+     "pr": "24.53",
      "of": 44,
      "rec": "2-8",
      "gp": 10,
@@ -13673,18 +13777,18 @@
     },
     "Thibodaux": {
      "div": "Non-Select Division I",
-     "rank": 25,
-     "pr": "28.89",
+     "rank": 21,
+     "pr": "30.51",
      "of": 36,
-     "rec": "5-6",
-     "gp": 11,
+     "rec": "6-6",
+     "gp": 12,
      "proj": {
       "status": "away",
       "size": 28,
       "opponent": {
-       "seed": 8,
-       "team": "Prairieville",
-       "pr": "37.33"
+       "seed": 12,
+       "team": "Hahnville",
+       "pr": "33.45"
       }
      }
     },
@@ -13703,8 +13807,8 @@
     },
     "A.J. Ellender": {
      "div": "Non-Select Division II",
-     "rank": 26,
-     "pr": "29.33",
+     "rank": 25,
+     "pr": "29.34",
      "of": 44,
      "rec": "6-4",
      "gp": 10,
@@ -13712,15 +13816,15 @@
       "status": "away",
       "size": 28,
       "opponent": {
-       "seed": 7,
+       "seed": 8,
        "team": "Assumption",
-       "pr": "33.32"
+       "pr": "33.47"
       }
      }
     },
     "H.L. Bourgeois": {
      "div": "Non-Select Division I",
-     "rank": 16,
+     "rank": 15,
      "pr": "32.14",
      "of": 36,
      "rec": "6-6",
@@ -13729,9 +13833,9 @@
       "status": "home",
       "size": 28,
       "opponent": {
-       "seed": 17,
-       "team": "Mandeville",
-       "pr": "32.00"
+       "seed": 18,
+       "team": "Sam Houston",
+       "pr": "31.20"
       }
      }
     },
@@ -13750,8 +13854,8 @@
     },
     "Terrebonne": {
      "div": "Non-Select Division I",
-     "rank": 33,
-     "pr": "22.62",
+     "rank": 34,
+     "pr": "22.52",
      "of": 36,
      "rec": "3-7",
      "gp": 10,
@@ -13764,10 +13868,10 @@
     "Vandebilt Catholic": {
      "div": "Select Division II",
      "rank": 25,
-     "pr": "25.78",
+     "pr": "25.54",
      "of": 38,
-     "rec": "6-4",
-     "gp": 10,
+     "rec": "7-4",
+     "gp": 11,
      "proj": {
       "status": "out",
       "size": 24,
@@ -13813,25 +13917,25 @@
     },
     "Berwick": {
      "div": "Non-Select Division III",
-     "rank": 18,
-     "pr": "29.56",
+     "rank": 17,
+     "pr": "30.72",
      "of": 45,
-     "rec": "7-1",
-     "gp": 8,
+     "rec": "8-1",
+     "gp": 9,
      "proj": {
       "status": "away",
       "size": 28,
       "opponent": {
-       "seed": 15,
-       "team": "Green Oaks",
-       "pr": "30.71"
+       "seed": 16,
+       "team": "Ville Platte",
+       "pr": "31.18"
       }
      }
     },
     "Centerville": {
      "div": "Non-Select Division IV",
-     "rank": 27,
-     "pr": "25.55",
+     "rank": 25,
+     "pr": "25.74",
      "of": 45,
      "rec": "3-5",
      "gp": 8,
@@ -13839,33 +13943,33 @@
       "status": "away",
       "size": 28,
       "opponent": {
-       "seed": 6,
-       "team": "North Central",
-       "pr": "34.68"
+       "seed": 8,
+       "team": "Ringgold",
+       "pr": "33.93"
       }
      }
     },
     "Franklin": {
      "div": "Non-Select Division IV",
-     "rank": 21,
-     "pr": "27.08",
+     "rank": 22,
+     "pr": "26.52",
      "of": 45,
-     "rec": "2-6",
-     "gp": 8,
+     "rec": "2-7",
+     "gp": 9,
      "proj": {
       "status": "away",
       "size": 28,
       "opponent": {
-       "seed": 12,
-       "team": "Lake Arthur",
-       "pr": "32.70"
+       "seed": 11,
+       "team": "East Beauregard",
+       "pr": "32.86"
       }
      }
     },
     "Morgan City": {
      "div": "Non-Select Division II",
-     "rank": 40,
-     "pr": "21.70",
+     "rank": 41,
+     "pr": "21.49",
      "of": 44,
      "rec": "3-6",
      "gp": 9,
@@ -13878,7 +13982,7 @@
     "Patterson": {
      "div": "Non-Select Division III",
      "rank": 12,
-     "pr": "32.43",
+     "pr": "32.19",
      "of": 45,
      "rec": "6-5",
      "gp": 11,
@@ -13895,7 +13999,7 @@
     "West St. Mary": {
      "div": "Non-Select Division IV",
      "rank": 9,
-     "pr": "33.21",
+     "pr": "33.26",
      "of": 45,
      "rec": "7-4",
      "gp": 11,
@@ -13904,15 +14008,15 @@
       "size": 28,
       "opponent": {
        "seed": 24,
-       "team": "Montgomery",
-       "pr": "26.43"
+       "team": "White Castle",
+       "pr": "26.02"
       }
      }
     },
     "Central Catholic": {
      "div": "Select Division IV",
-     "rank": 19,
-     "pr": "26.52",
+     "rank": 18,
+     "pr": "26.40",
      "of": 41,
      "rec": "3-4",
      "gp": 7,
@@ -13920,16 +14024,16 @@
       "status": "away",
       "size": 24,
       "opponent": {
-       "seed": 14,
-       "team": "Glenmora",
-       "pr": "28.88"
+       "seed": 15,
+       "team": "Westminster Christian",
+       "pr": "28.87"
       }
      }
     },
     "Hanson Memorial": {
      "div": "Select Division IV",
      "rank": 36,
-     "pr": "18.43",
+     "pr": "18.49",
      "of": 41,
      "rec": "1-6",
      "gp": 7,
@@ -13942,7 +14046,7 @@
     "V.B. Glencoe Charter": {
      "div": "Class B",
      "rank": 30,
-     "pr": "16.93",
+     "pr": "16.87",
      "of": 30,
      "rec": "0-7",
      "gp": 7,
@@ -13964,15 +14068,15 @@
       "size": 28,
       "opponent": {
        "seed": 24,
-       "team": "Benton",
-       "pr": "29.05"
+       "team": "Denham Springs",
+       "pr": "29.47"
       }
      }
     },
     "Hahnville": {
      "div": "Non-Select Division I",
-     "rank": 11,
-     "pr": "33.75",
+     "rank": 12,
+     "pr": "33.45",
      "of": 36,
      "rec": "5-2",
      "gp": 7,
@@ -13980,16 +14084,16 @@
       "status": "home",
       "size": 28,
       "opponent": {
-       "seed": 22,
-       "team": "West Monroe",
-       "pr": "29.40"
+       "seed": 21,
+       "team": "Thibodaux",
+       "pr": "30.51"
       }
      }
     },
     "Assumption": {
      "div": "Non-Select Division II",
-     "rank": 7,
-     "pr": "33.32",
+     "rank": 8,
+     "pr": "33.47",
      "of": 44,
      "rec": "6-3",
      "gp": 9,
@@ -13997,9 +14101,9 @@
       "status": "home",
       "size": 28,
       "opponent": {
-       "seed": 26,
+       "seed": 25,
        "team": "A.J. Ellender",
-       "pr": "29.33"
+       "pr": "29.34"
       }
      }
     }
@@ -14028,17 +14132,17 @@
     "Class B": 30,
     "Class C": 33
    },
-   "stamp": "Dec 27, 2026, 12:30 PM CT"
+   "stamp": "Dec 28, 2026, 10:50 AM CT"
   },
   "girls": {
-   "fetched_at": "2026-12-27T18:30:46+00:00",
+   "fetched_at": "2026-12-28T16:50:02+00:00",
    "kept": false,
    "available": true,
    "teams": {
     "Central Lafourche": {
      "div": "Non-Select Division I",
      "rank": 32,
-     "pr": "25.40",
+     "pr": "25.45",
      "of": 36,
      "rec": "5-5",
      "gp": 10,
@@ -14062,7 +14166,7 @@
        {
         "seed": 14,
         "team": "Northwest",
-        "pr": "32.56"
+        "pr": "32.51"
        },
        {
         "seed": 19,
@@ -14091,24 +14195,24 @@
     },
     "E.D. White": {
      "div": "Select Division II",
-     "rank": 4,
-     "pr": "36.92",
+     "rank": 3,
+     "pr": "37.93",
      "of": 37,
-     "rec": "8-2",
-     "gp": 10,
+     "rec": "9-2",
+     "gp": 11,
      "proj": {
       "status": "bye",
       "size": 24,
       "plays": [
        {
-        "seed": 13,
-        "team": "Haynes Academy",
-        "pr": "30.77"
+        "seed": 14,
+        "team": "Sarah T. Reed",
+        "pr": "30.75"
        },
        {
-        "seed": 20,
-        "team": "McKinley",
-        "pr": "27.40"
+        "seed": 19,
+        "team": "George Washington Carver",
+        "pr": "28.27"
        }
       ]
      }
@@ -14116,7 +14220,7 @@
     "A.J. Ellender": {
      "div": "Non-Select Division II",
      "rank": 40,
-     "pr": "19.36",
+     "pr": "19.52",
      "of": 44,
      "rec": "1-9",
      "gp": 10,
@@ -14205,8 +14309,8 @@
     },
     "Covenant Christian": {
      "div": "Select Division IV",
-     "rank": 11,
-     "pr": "29.88",
+     "rank": 12,
+     "pr": "29.75",
      "of": 39,
      "rec": "5-6",
      "gp": 11,
@@ -14214,33 +14318,33 @@
       "status": "home",
       "size": 24,
       "opponent": {
-       "seed": 22,
-       "team": "Central Catholic",
-       "pr": "24.77"
+       "seed": 21,
+       "team": "Ascension Christian",
+       "pr": "25.11"
       }
      }
     },
     "Berwick": {
      "div": "Non-Select Division III",
      "rank": 22,
-     "pr": "29.73",
+     "pr": "29.49",
      "of": 44,
-     "rec": "10-2",
-     "gp": 12,
+     "rec": "10-3",
+     "gp": 13,
      "proj": {
       "status": "away",
       "size": 28,
       "opponent": {
        "seed": 11,
        "team": "Rosepine",
-       "pr": "33.97"
+       "pr": "34.03"
       }
      }
     },
     "Centerville": {
      "div": "Non-Select Division IV",
      "rank": 38,
-     "pr": "19.31",
+     "pr": "19.07",
      "of": 45,
      "rec": "0-8",
      "gp": 8,
@@ -14253,7 +14357,7 @@
     "Franklin": {
      "div": "Non-Select Division IV",
      "rank": 31,
-     "pr": "23.62",
+     "pr": "23.47",
      "of": 45,
      "rec": "1-6",
      "gp": 7,
@@ -14266,7 +14370,7 @@
     "Morgan City": {
      "div": "Non-Select Division II",
      "rank": 43,
-     "pr": "17.24",
+     "pr": "17.02",
      "of": 44,
      "rec": "1-8",
      "gp": 9,
@@ -14279,7 +14383,7 @@
     "Patterson": {
      "div": "Non-Select Division III",
      "rank": 24,
-     "pr": "27.28",
+     "pr": "27.43",
      "of": 44,
      "rec": "6-5",
      "gp": 11,
@@ -14289,14 +14393,14 @@
       "opponent": {
        "seed": 9,
        "team": "Ville Platte",
-       "pr": "35.11"
+       "pr": "35.09"
       }
      }
     },
     "West St. Mary": {
      "div": "Non-Select Division IV",
      "rank": 39,
-     "pr": "18.61",
+     "pr": "18.40",
      "of": 45,
      "rec": "1-8",
      "gp": 9,
@@ -14309,7 +14413,7 @@
     "Central Catholic": {
      "div": "Select Division IV",
      "rank": 22,
-     "pr": "24.77",
+     "pr": "24.40",
      "of": 39,
      "rec": "3-6",
      "gp": 9,
@@ -14318,8 +14422,8 @@
       "size": 24,
       "opponent": {
        "seed": 11,
-       "team": "Covenant Christian",
-       "pr": "29.88"
+       "team": "Kentwood",
+       "pr": "30.02"
       }
      }
     },
@@ -14337,7 +14441,7 @@
        {
         "seed": 9,
         "team": "Sacred Heart",
-        "pr": "30.54"
+        "pr": "30.61"
        },
        {
         "seed": 24,
@@ -14350,7 +14454,7 @@
     "Destrehan": {
      "div": "Non-Select Division I",
      "rank": 14,
-     "pr": "33.10",
+     "pr": "33.14",
      "of": 36,
      "rec": "8-5",
      "gp": 13,
@@ -14384,7 +14488,7 @@
     "Assumption": {
      "div": "Non-Select Division II",
      "rank": 25,
-     "pr": "27.90",
+     "pr": "27.95",
      "of": 44,
      "rec": "5-4",
      "gp": 9,
@@ -14394,7 +14498,7 @@
       "opponent": {
        "seed": 8,
        "team": "North Vermilion",
-       "pr": "34.85"
+       "pr": "35.11"
       }
      }
     }
@@ -14423,7 +14527,7 @@
     "Class B": 25,
     "Class C": 28
    },
-   "stamp": "Dec 27, 2026, 12:30 PM CT"
+   "stamp": "Dec 28, 2026, 10:50 AM CT"
   }
  }
 }

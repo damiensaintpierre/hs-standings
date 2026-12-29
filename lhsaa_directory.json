@@ -818,6 +818,10 @@
    "name": "Harlan - TX - UIL"
   },
   {
+   "id": "856",
+   "name": "Harmony Grove - AR - AAA"
+  },
+  {
    "id": "707",
    "name": "Harrison Central - MS - MHSAA"
   },
@@ -1066,6 +1070,14 @@
    "name": "Lake Charles College Prep"
   },
   {
+   "id": "854",
+   "name": "Lake Highlands - TX - UIL"
+  },
+  {
+   "id": "855",
+   "name": "Lake Highlands - TX - UIL"
+  },
+  {
    "id": "801",
    "name": "Lakehill Prep - TX - TAPPS"
   },
@@ -1132,6 +1144,10 @@
   {
    "id": "410",
    "name": "Lincoln Preparatory School"
+  },
+  {
+   "id": "853",
+   "name": "Little Rock Central - AR - AAA"
   },
   {
    "id": "199",
@@ -1444,6 +1460,10 @@
   {
    "id": "719",
    "name": "Parish Episcopal - TX - TAPPS"
+  },
+  {
+   "id": "852",
+   "name": "Parkers Chapel - AR - AAA"
   },
   {
    "id": "254",
